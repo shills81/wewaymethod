@@ -1,0 +1,208 @@
+# The WEWay Method: a formal model of ME and WE
+
+Nov 29, 2026 · @Shills
+
+*Draft. Author: Michelle Farkas (Shills). The WEWay Method is the original work of Michelle Farkas (Shills).*
+
+## Abstract
+
+The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximises (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximises the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behaviour is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. All 25 results are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is planned.
+
+## 1. Introduction
+
+The WE Way™ begins with one question, What's in it for WE?®, and one principle, WE > ME™: before speaking, creating or deciding, a person asks what benefits the group as well as themselves. Michelle Farkas (Shills) developed the method through practice between 2018 and 2022, presented it in public as a product cycle in 2023 (the "3 D's of digital": Design, Develop, Deliver, with customer research at every stage; see the Appendix), and has taught it since through the WE Reset™ and The WE Way™ Leadership Assessment.
+
+This paper asks what the method looks like as mathematics. We model "how much WE" as a single number, the WE weight α, and study games in which each person maximises a WE payoff. The paper makes six contributions:
+
+1. **The 50/50 theorem (Section 3).** α = 1/2 is the unique WE weight at which a person's choice always maximises the joint payoff. This is the formal content of the method's central claim that too much ME and too much WE both fail.
+2. **A master threshold (Section 4).** One inequality governs when WE behaviour is stable, whether the deciding quantity is the WE weight, patience, or a group's return on shared effort.
+3. **Listening (Section 5).** From Shills' 3 D's of digital: when what WE needs must be learned, the 50/50 split needs research to work, and research on every pass of the 3 D's loop drives the loss to zero.
+4. **Limits (Section 6).** Raising α below 1/2 can make the worst stable outcome worse, even in symmetric games, so the method's balance point matters.
+5. **Spread (Section 7).** On a grid, exactly n people are needed for WE to reach everyone: Energy Always Finds Its People™.
+6. **Machine verification (Section 8).** Every result is checked in Lean 4.
+
+The results are elementary in technique. Their value is in stating the method's claims precisely enough that they can be proved, refuted, and verified.
+
+## 2. The model
+
+**WE weight and WE payoff.** In a game with n ≥ 2 people, person i receives an ordinary (ME) payoff uᵢ from each outcome. Person i has a WE weight α ∈ \[0, 1\] and evaluates outcomes by the WE payoff
+
+```latex
+W_i \;=\; (1-\alpha)\,u_i \;+\; \frac{\alpha}{n-1}\sum_{j\neq i} u_j .
+```
+
+For two people this is W = (1 − α)·ME + α·WE, where ME is one's own payoff and WE the other person's. The value α = 0 is pure self-interest, α = 1 pure other-regard, and α = 1/2 equal standing.
+
+**WE equilibrium.** An outcome is a WE equilibrium if no person can raise their own WE payoff by changing only their own action. This is a Nash equilibrium of the game with payoffs Wᵢ.
+
+**Joint payoff.** The joint payoff (welfare) of an outcome is the sum of all ME payoffs.
+
+**Notation.** Shills writes the method's aggregation as a single Σ formed from the letters themselves: turning the M and W of ME and WE on their sides gives Σ, and stacking WE over Σ over ME reads as the sum from ME up to WE. The WE payoff above is exactly such a sum.
+
+![WE over Σ over ME, hand-drawn by Michelle Farkas (Shills), 11/29/2026](../images/stack-as-drawn.png)
+
+*The WE-over-Σ-over-ME stack, created by Michelle Farkas (Shills), 11/29/2026: the sum from ME up to WE.*
+
+**The sign of The WE Way™ math (created by Michelle Farkas (Shills), 11/29/2026).** Two sigmas with one vertical bar between them; the first is drawn mirrored, and the second is turned inward to face the bar. It reads as ME's sum and WE's sum on either side of a single line, the balance point α = 1/2 (Theorem 6). Unicode has no mirrored sigma, so the sign is shown as a drawing, not typed. It is notation and a symbol for the method; the proofs are the theorems below.
+
+![The sign of The WE Way™ math, hand-drawn by Michelle Farkas (Shills), 11/29/2026. A mirrored sigma (like a 3) and a Σ back to back at the bar.](../images/sign-as-drawn.png)
+
+## 3. Main result: only the 50/50 split works
+
+Consider one person choosing between options. Option o gives the chooser mₒ (ME) and the other person wₒ (WE). The chooser picks to maximise V\_α(o) = (1 − α) mₒ + α wₒ.
+
+**Theorem 6 (the 50/50 theorem).** The following are equivalent:
+
+1. For every pair of options, an option that maximises the joint payoff m + w also maximises V\_α.
+2. α = 1/2.
+
+*Proof.* (2 ⇒ 1) At α = 1/2, V is half the joint payoff, so the two have the same maximisers.
+
+(1 ⇒ 2) Suppose α < 1/2 (too much ME). Let option A give (m, w) = (0, 1) and option B give (t, 0) with t = 1/(2(1 − α)). Since α < 1/2, t < 1, so A has the larger joint payoff. But V(A) = α < 1/2 = (1 − α)t = V(B), so the chooser takes B and the pair loses 1 − t > 0. Symmetrically, suppose α > 1/2 (too much WE). Let A give (1, 0) and B give (0, t) with t = 1/(2α) < 1. A has the larger joint payoff, but V(A) = 1 − α < 1/2 = αt = V(B), so the chooser gives too much away. Either way (1) fails. ∎
+
+The theorem says precisely what the WEWay Method claims: grabbing and over-giving are both failures, and equal standing between ME and WE is the only weight that never fails. It is verified in Lean as `only_fifty_fifty`.
+
+**Corollary (ME is WE upside down).** For two people, V\_α(ME, WE) = V\_{1−α}(WE, ME): the WE payoff is unchanged when α is reflected and the roles are swapped. The only weight fixed by this reflection is α = 1/2 (`me_is_we_upside_down`, `balance_point_unique`).
+
+**Corollary (ME is WE).** With n people and α = (n − 1)/n, which gives every person, oneself included, weight 1/n, each person's WE payoff equals the joint payoff divided by n. Every person then wants exactly what the group wants, and every joint-payoff maximiser is a WE equilibrium (`equal_standing_is_average`, `welfare_max_is_stable`). For two people this is again α = 1/2.
+
+## 4. Supporting results
+
+**Lemma (master threshold).** For real numbers with fallback < grab,
+
+```latex
+(1-x)\,\text{grab} + x\,\text{fallback} \le \text{together} \iff x \ge \frac{\text{grab}-\text{together}}{\text{grab}-\text{fallback}} .
+```
+
+*Proof.* The left side equals grab − x(grab − fallback); rearrange and divide by grab − fallback > 0. ∎
+
+The next three results are instances of this lemma.
+
+**Theorem 1 (cooperation).** In the Prisoner's Dilemma with payoffs T > R > P > S, mutual cooperation is a WE equilibrium if and only if α ≥ (T − R)/(T − S). (Lemma with grab = T, together = R, fallback = S, x = α.) If 2R ≥ T + S, any α ≥ 1/2 suffices.
+
+**Theorem 5 (WE works even with ME intentions).** Let a purely self-interested person (α = 0) face the Prisoner's Dilemma repeatedly without end, discounting the future by δ ∈ \[0, 1), against a partner who stops cooperating after a betrayal. Cooperating forever is worth R/(1 − δ); betraying is worth T + δP/(1 − δ). Cooperating is better if and only if δ ≥ (T − R)/(T − P). (Lemma with x = δ.) Patience plays the role the WE weight played in Theorem 1. This is the formal content of Shills' principle that the WEWay Method is infinite: the result needs a relationship with no last round.
+
+**Shared pot.** In an n-person public-goods game where contributions are multiplied by r (1 < r < n) and shared equally, everyone contributing is a WE equilibrium if and only if α ≥ 1 − r/n. (Lemma with x = α.) Larger groups and weaker returns demand more WE.
+
+**Theorem 3 (Offer before Ask).** If a person's WE weight responds to what they receive, α\_B = α₀ + βb with β > 0, then a request needing weight α\* is granted if and only if the offer satisfies b ≥ (α\* − α₀)/β. A large enough offer made first always turns a refusal into agreement.
+
+**Theorem 4 (the ME converts).** If each time WE is reached the weight updates as αₜ₊₁ = αₜ + γ(1 − αₜ) with γ ∈ \[0, 1\], and α₀ starts at or above a threshold θ and at most 1, then for all t: θ ≤ αₜ ≤ 1 and αₜ ≤ αₜ₊₁. Once achieved, WE is a one-way door.
+
+## 5. Listening: the behavioral layer from the 3 D's
+
+The 3 D's of digital by Michelle Farkas (Shills) (presented April 3, 2023; see the Appendix) put customer research and customer analytics on every stage of a loop: problem statement, design, develop, deliver, customer satisfaction, and back to the next problem. The model so far assumes the chooser knows exactly what WE receives. The 3 D's do not assume this: what WE needs is learned by listening. This section adds that to the model.
+
+**Research gap.** The chooser acts on an estimate ŵₒ of the WE payoff, and the research gap ε ≥ 0 bounds the error: |ŵₒ − wₒ| ≤ ε for every option o. Accessibility and inclusivity (A11y in the 3 D's) require the estimate to count everyone; anyone left out is part of the gap.
+
+**Theorem 7 (research closes the gap).** If the chooser picks x to maximise ½mₒ + ½ŵₒ, then for every option y, m\_y + w\_y ≤ m\_x + w\_x + 2ε. With full research (ε = 0), the 50/50 choice maximises the joint payoff.
+
+*Proof.* m\_y + w\_y ≤ m\_y + ŵ\_y + ε ≤ m\_x + ŵ\_x + ε ≤ m\_x + w\_x + 2ε. ∎
+
+**Example (guessing can fail).** The split alone is not enough. Option A gives (m, w) = (1, 0) and option B gives (0, 2), and the chooser guesses that WE gets 0 either way. The 50/50 choice on the guess is A, with joint payoff 1, while B gives 2.
+
+**Theorem 8 (the WEWay loop).** Suppose each pass through the 3 D's loop closes a share ρ ∈ (0, 1\] of the research gap: εₜ₊₁ ≤ (1 − ρ)εₜ. Then εₜ ≤ (1 − ρ)ᵗε₀ → 0, and on pass t the 50/50 choice loses at most 2(1 − ρ)ᵗε₀ in joint payoff. The loop has no last pass, so the loss goes to zero.
+
+Together with Theorem 6 this says the method needs both halves. The split without listening can fail (the Example), and listening without the split can fail (Theorem 6 holds even with perfect information). A simple companion lemma records the 3 D's "$$ savings" at the sketch and tech-analysis stages: if the cost of fixing a problem rises with the stage at which it is found, finding it at the stage where it appears is cheapest (`early_listening_saves`).
+
+## 6. Limits: Expand the Circle
+
+The WE Reset™ asks people to expand the circle of those they consider. A natural conjecture is that raising α toward 1/2 never makes the worst WE equilibrium's joint payoff lower. It is false.
+
+**Proposition 1.** In the 2×2 game where person 0 receives 8, 8, 9, 9 and person 1 receives 5, 7, 9, 0 at action pairs (0,0), (0,1), (1,0), (1,1), the only WE equilibrium at α = 1/10 has joint payoff 18, while at α = 1/4 there is a WE equilibrium with joint payoff 15 (`expand_circle_naive_false`).
+
+**Proposition 2.** The claim fails for symmetric games too. If person 0 receives 4, 1, 5, 8 at the same action pairs and person 1 the mirror image, the only WE equilibrium at α = 0 has joint payoff 16, while at α = 1/4 a WE equilibrium with joint payoff 8 appears (`expand_circle_symmetric_false`).
+
+Both counterexamples occur strictly below the balance point, consistent with Theorem 6: moving α partway toward 1/2 does not guarantee improvement, while at α = 1/2 the best joint outcome is always among the WE equilibria (Section 3). Note that α = 1/2 does not rule out other, worse equilibria; it guarantees that the best one is stable. Characterising the games in which raising α is monotone is open.
+
+## 7. Spread: Energy Always Finds Its People™
+
+On an n × n grid, a person adopts WE once at least two of their neighbours (left, right, up, down) have.
+
+**Theorem 9.** For n ≥ 1, the smallest starting group from which WE reaches everyone has exactly n people.
+
+*Proof sketch.* n people suffice: start on the diagonal. After k rounds everyone within distance k of the diagonal has adopted, because a person at distance k + 1 has two neighbours at distance k. Fewer never suffice: the perimeter of the WE group (the edges leaving it, counting the grid's border) never grows, because each new adopter has at least two edges into the group. The full grid has perimeter 4n, and a starting group of m people has perimeter at most 4m, so m ≥ n. ∎
+
+The statement is the classical two-dimensional case of smallest percolating sets in bootstrap percolation (the general d-dimensional case is proved by Przykucki and Shelton). It is included because it is the model of Shills' principle Energy Always Finds Its People™: WE spreads from a small group that is placed well, and no smaller group can do it. The full proof is verified in Lean (`energy_finds_its_people_grid`).
+
+## 8. Machine verification
+
+All 25 results were formalised in Lean 4 with Mathlib, in the style of the formal-conjectures project, in four files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean), and checked on 2026-11-29. The grid proof was completed by an automated proof search working lemma by lemma from a written plan, then checked in full. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
+
+| Result | Lean name | Status |
+| --- | --- | --- |
+| Theorem 6, the 50/50 theorem | `only_fifty_fifty` | Verified |
+| ME is WE upside down | `me_is_we_upside_down` | Verified |
+| Unique balance point | `balance_point_unique` | Verified |
+| Theorem 1, cooperation threshold | `pd_cooperation_stable_iff` | Verified |
+| Theorem 1, half suffices | `pd_cooperation_stable_of_half` | Verified |
+| Equal standing is the average | `equal_standing_is_average` | Verified |
+| Joint maximum is stable | `welfare_max_is_stable` | Verified |
+| Shared pot threshold | `shared_pot_threshold` | Verified |
+| Theorem 3, Offer before Ask | `offer_before_ask` | Verified |
+| Theorem 4, the ME converts | `one_way_door` | Verified |
+| Theorem 5, works with ME intentions | `we_way_works_for_me` | Verified |
+| Proposition 1 | `expand_circle_naive_false` | Verified |
+| Proposition 2 | `expand_circle_symmetric_false` | Verified |
+| Master threshold lemma | `weway_threshold` | Verified 2026-11-29 |
+| Master threshold corollaries (Theorems 1, 5 and the shared pot) | `pd_cooperation_from_master, we_way_works_for_me_from_master, shared_pot_from_master` | Verified |
+| Theorem 7, research closes the gap | `research_closes_the_gap` | Verified |
+| Full research: the 50/50 choice is best | `full_research_fifty_fifty_is_best` | Verified |
+| Example, guessing can fail | `guessing_can_fail` | Verified |
+| Loop bound | `three_ds_loop_bound` | Verified |
+| Loop converges | `three_ds_loop_converges` | Verified |
+| Theorem 8, the WEWay loop | `weway_loop` | Verified |
+| Early listening saves | `early_listening_saves` | Verified |
+| Theorem 9, Energy Always Finds Its People™ | `energy_finds_its_people_grid` | Verified |
+
+## 9. Scope, discussion and open problems
+
+**Scope.** Every theorem here is a statement about a mathematical model of the WEWay Method, and each proof is complete and machine-checked for that model. The theorems do not by themselves show that people behave as the model says. The real-world test is a planned, pre-registered study using The WE Way™ Leadership Assessment, whose four archetype bands map onto ranges of α; its core prediction, which could fail, is that joint outcomes peak near α = 1/2 and fall off toward ME and toward WE. Until that study is run, the results should be read as precise, proved statements of what the method claims.
+
+Open problems:
+
+1. **Expand the Circle.** Characterise the games in which raising α within \[0, 1/2\] never lowers the worst WE equilibrium's joint payoff.
+2. **Mixed weights.** Extend Theorem 6 and the shared-pot threshold to groups whose members hold different α.
+3. **Offer before Ask over time.** Give the exact patience threshold for reciprocal play as a function of both δ and α.
+
+## Appendix: public record
+
+Michelle Farkas (Shills) has named and explained the method in public since 2023. A record compiled on 2026-11-29 lists 61 dated public X posts by Shills that name the method, from Nov 28, 2024 to Nov 16, 2026, plus 22 posts by supporters, each with a link. We re-checked 13 of the quotes against the live posts on Nov 29, 2026, and all 13 matched. We could not open X from our own environment. Items marked *(live-checked)* rest on that re-check; the others rest on that record's archive search.
+
+**Earliest verified, dated evidence: the 3 D's of digital, March 31, 2023** *(checked by us)*. A public LinkedIn post by Shills, posted on March 31, 2023 at 18:00 UTC (the date is encoded in the post's link), announces “my concept for the "3 D's of Digital: Design\_Develop\_Deliver"” with “DATA is at the center of everything that we do”, to be presented at the Mortgage Bankers Association's annual Technology Solutions conference in Silicon Valley (#MBATECH23) on Monday, April 3, 2023. A senior federal housing official replied that it “was such a great session”. ([linkedin.com/feed/update/urn:li:activity:7047628671959920641](https://www.linkedin.com/feed/update/urn:li:activity:7047628671959920641/)) The post is marked as edited, so the wording could have changed after posting; the date and the talk are fixed by the link and the conference. This is the earlier form of the method that the behavioral layer (research at every stage, the 3 D's loop) is built from.
+
+**Offer before Ask, stated in public on Sep 1, 2025** *(live-checked)*. This is the dated public form of Theorem 3:
+
+> Definition of What’s in it for WE? An empathy first framework that requires asking: “What’s in it for the other party?” before making a request. By reframing communication around mutual benefit whether tangible or intangible it transforms self focused goals into shared success. ([x.com/Shills\_81/status/1962559396900229293](https://x.com/Shills_81/status/1962559396900229293))
+
+The same day, the brand account wrote that the method “is founded on the principle that true success is achieved by prioritizing the benefits to others before seeking personal gain” *(live-checked)* ([x.com/whatsinitforwe/status/1962572148809105685](https://x.com/whatsinitforwe/status/1962572148809105685)).
+
+**LinkedIn, exact date pending.** A public LinkedIn post by Shills, shown as “1yr” old on Nov 29, 2026 (so roughly between late 2024 and late 2025), reads: “"What's in it for WE?” theory focuses on prioritizing others' benefits first. “Flip ME into WE”, for a culture of cooperation, empathy, and shared success.” It also says “Years of refining my methods to help others succeed”. “Flip ME into WE” is an early form of Turn ME into WE™. The post's link and exact date are still to be recorded.
+
+**First public uses of each term on X:**
+
+| Term | First seen | Post |
+| --- | --- | --- |
+| Lift each other up | Nov 28, 2024 | [link](https://x.com/Shills_81/status/1862250102309499255) |
+| What’s in it for WE?® and Turn ME into WE™ | Aug 2, 2025 | [link](https://x.com/Shills_81/status/1951712336861184055) |
+| The WE Way™ | Jan 19, 2026 | [link](https://x.com/Shills_81/status/2013281587626963404) |
+| WE > ME™ | Jan 27, 2026 | [link](https://x.com/Shills_81/status/2016195671297011972) |
+
+**What supporters said** *(all live-checked)*:
+
+> “She's representing WE > ME so well!” (@aida\_boldeanu, Sep 30, 2026, [link](https://x.com/aida_boldeanu/status/2105394080175841422))
+
+> “This is exactly the WE Way™ — no competition, no comparison, just presence, support, and choosing each other even when it’s hard.” (@DanYellsNFTs\_, Jan 30, 2026, [link](https://x.com/DanYellsNFTs_/status/2017309152742375705))
+
+> “Donation alert 🌱 €3,402.72 raised … WE > ME” (@MagicForestLand, Jul 11, 2026, [link](https://x.com/MagicForestLand/status/2075978678853333473))
+
+**Honest gaps.** The claimed first use on November 15, 2023, a LinkedIn post, is Shills' own statement, made in public on Sep 1, 2025. It has not yet been independently verified; finding and archiving that LinkedIn post would close the gap. X search also misses some posts, so the counts are a floor, not a total. The posts show that the method was named and practised in public on these dates. They are not evidence that the theorems hold for real people; that is what the study design is for.
+
+## References
+
+- R. Axelrod, *The Evolution of Cooperation*, Basic Books, New York, 1984.
+- P.-A. Chen, B. de Keijzer, D. Kempe, G. Schäfer, "Altruism and its impact on the price of anarchy", *ACM Transactions on Economics and Computation* 2(4), 2014.
+- J. W. Friedman, "A non-cooperative equilibrium for supergames", *Review of Economic Studies* 38(1), 1–12, 1971.
+- M. Przykucki, T. Shelton, "Smallest percolating sets in bootstrap percolation on grids", *Electronic Journal of Combinatorics* 27(4), P4.34, 2020. [arXiv:1907.01940](https://arxiv.org/abs/1907.01940)
+- L. de Moura, S. Ullrich, "The Lean 4 theorem prover and programming language", in *Automated Deduction – CADE 28*, LNCS 12699, Springer, 2021, 625–635. [doi:10.1007/978-3-030-79876-5\_37](https://doi.org/10.1007/978-3-030-79876-5_37)
+- The mathlib Community, "The Lean mathematical library", in *Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)*, 367–381, 2020. [arXiv:1910.09336](https://arxiv.org/abs/1910.09336)
+- Google DeepMind, *formal-conjectures* (GitHub repository), for the formal statement conventions used here. [github.com/google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)
