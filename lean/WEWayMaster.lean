@@ -1,5 +1,5 @@
 /-
-The WEWay Method is the original work of Shills. Planned home: WE Way Labs.
+The WEWay Method is the original work of Michelle Farkas (Shills). Planned home: WE Way Labs.
 WE > ME™ and The WE Way™ are trademarks; used here exactly as listed.
 
 The WEWay master threshold: one equation underneath Theorem 1 (cooperation),

@@ -1,5 +1,5 @@
 /-
-Copyright 2026 Shills. The WEWay Method is the original work of Shills.
+Copyright 2026 Michelle Farkas (Shills). The WEWay Method is the original work of Michelle Farkas (Shills).
 Planned home: WE Way Labs.
 
 WE > ME™, The WE Way™, What's in it for WE?®, Turn ME into WE™, WE before ME™,

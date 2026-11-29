@@ -126,7 +126,7 @@ The statement is the classical two-dimensional case of smallest percolating sets
 
 ## 8. Machine verification
 
-All 25 results were formalised in Lean 4 with Mathlib, in the style of the formal-conjectures project, in four files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean), and checked on 2026-11-29. The grid proof was completed by an automated proof search working lemma by lemma from a written plan, then checked in full. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
+The results were formalised in Lean 4 with Mathlib, in the style of the formal-conjectures project, in six files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean, WEWayLetters.lean, WEWayLettersD4.lean), 68 theorems and lemmas in all, and checked on 2026-11-29. The grid proof was completed by an automated proof search working lemma by lemma from a written plan, then checked in full. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
 
 | Result | Lean name | Status |
 | --- | --- | --- |
@@ -153,6 +153,8 @@ All 25 results were formalised in Lean 4 with Mathlib, in the style of the forma
 | Theorem 8, the WEWay loop | `weway_loop` | Verified |
 | Early listening saves | `early_listening_saves` | Verified |
 | Theorem 9, Energy Always Finds Its People™ | `energy_finds_its_people_grid` | Verified |
+| ME is WE upside down, as letters | `me_upside_down_is_we`, `we_upside_down_is_me` | Verified |
+| All the letters fit: E on E, W on M | `me_lands_on_we`, `flip_M_is_W`, `flip_E_is_E` | Verified |
 
 ## 9. Scope, discussion and open problems
 
