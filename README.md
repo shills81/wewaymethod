@@ -10,6 +10,8 @@
 
 This repository turns the method into precise mathematics and checks every proof by machine in [Lean 4](https://lean-lang.org/) with [Mathlib](https://github.com/leanprover-community/mathlib4).
 
+> **Status: work in progress.** 68 theorems and lemmas by Michelle Farkas (Shills) are verified in Lean so far, with no `sorry`. More is being formalised and checked in Lean now: which games [Expand the Circle always helps](https://github.com/shills81/wewaymethod/issues/2), [mixed WE weights](https://github.com/shills81/wewaymethod/issues/3), [Offer before Ask over many rounds](https://github.com/shills81/wewaymethod/issues/4), and [WE spreading through a network](https://github.com/shills81/wewaymethod/issues/5). The paper is a draft and has not been peer reviewed. A [real-world study](https://github.com/shills81/wewaymethod/issues/6) is planned. See all [open issues](https://github.com/shills81/wewaymethod/issues).
+
 ## Check it yourself
 
 Don't take our word for it. Lean checks every proof, and you can run that check on your own machine. Install [git](https://git-scm.com/) and [elan](https://github.com/leanprover/elan) (the Lean installer), then:
