@@ -83,7 +83,7 @@ Around it:
 
 ## What "proved" means here
 
-Every theorem is a statement about a **mathematical model** of the WEWay Method, and every proof is complete and checked by Lean for that model, using only Lean's standard axioms. The theorems do not by themselves show that real people behave as the model says. That needs a real-world study, which is planned (Section 9 of the paper). The paper has not yet been peer reviewed.
+Every theorem is a statement about a **mathematical model** of the WEWay Method, and every proof is complete and checked by Lean for that model, using only Lean's standard axioms. The theorems do not by themselves show that real people behave as the model says. That needs a real-world study, which is being planned (Section 9 of the paper). The paper has not yet been peer reviewed.
 
 ## Repository layout
 
