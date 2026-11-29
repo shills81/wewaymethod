@@ -10,6 +10,8 @@
 
 This repository turns the method into precise mathematics and checks every proof by machine in [Lean 4](https://lean-lang.org/) with [Mathlib](https://github.com/leanprover-community/mathlib4).
 
+> **Status: work in progress.** 68 theorems and lemmas by Michelle Farkas (Shills) are verified in Lean so far, with no `sorry`. More is being formalised and checked in Lean now: which games [Expand the Circle always helps](https://github.com/shills81/wewaymethod/issues/2), [mixed WE weights](https://github.com/shills81/wewaymethod/issues/3), [Offer before Ask over many rounds](https://github.com/shills81/wewaymethod/issues/4), and [WE spreading through a network](https://github.com/shills81/wewaymethod/issues/5). The paper is a draft and has not been peer reviewed. The [real-world study](https://github.com/shills81/wewaymethod/issues/6) is being planned. See all [open issues](https://github.com/shills81/wewaymethod/issues).
+
 ## Check it yourself
 
 Don't take our word for it. Lean checks every proof, and you can run that check on your own machine. Install [git](https://git-scm.com/) and [elan](https://github.com/leanprover/elan) (the Lean installer), then:
@@ -81,7 +83,7 @@ Around it:
 
 ## What "proved" means here
 
-Every theorem is a statement about a **mathematical model** of the WEWay Method, and every proof is complete and checked by Lean for that model, using only Lean's standard axioms. The theorems do not by themselves show that real people behave as the model says. That needs a real-world study, which is planned (Section 9 of the paper). The paper has not yet been peer reviewed.
+Every theorem is a statement about a **mathematical model** of the WEWay Method, and every proof is complete and checked by Lean for that model, using only Lean's standard axioms. The theorems do not by themselves show that real people behave as the model says. That needs a real-world study, which is being planned (Section 9 of the paper). The paper has not yet been peer reviewed.
 
 ## Repository layout
 
