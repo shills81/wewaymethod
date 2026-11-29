@@ -1,7 +1,7 @@
 /-
-The WEWay Method is the original work of Michelle L. Clark (Shills). Planned home: WE Way Labs.
+The WEWay Method is the original work of Michelle Farkas (Shills). Planned home: WE Way Labs.
 
-All the letters fit (Michelle L. Clark (Shills), 11/29/2026): "turn all the letters of WE
+All the letters fit (Michelle Farkas (Shills), 11/29/2026): "turn all the letters of WE
 and ME ... depending on the hand writing, you'll find all the letters fit", and
 "WE and ME, E on E or W on M".
 

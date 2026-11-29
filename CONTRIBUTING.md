@@ -1,6 +1,6 @@
 # Prove it, break it, build on it
 
-The WEWay Method is the original work of Michelle L. Clark (Shills). This repository states it as mathematics and proves it in Lean 4. The goal is simple: **we want other people to check it.** Every kind of independent check helps, including the ones that find problems.
+The WEWay Method is the original work of Michelle Farkas (Shills). This repository states it as mathematics and proves it in Lean 4. The goal is simple: **we want other people to check it.** Every kind of independent check helps, including the ones that find problems.
 
 ## 1. Re-check the proofs
 
@@ -40,7 +40,7 @@ Every theorem here is true **in the model**. Whether people behave as the model 
 
 ## Ground rules
 
-- Credit **Michelle L. Clark (Shills)** for the WEWay Method in anything you publish that uses or builds on it.
+- Credit **Michelle Farkas (Shills)** for the WEWay Method in anything you publish that uses or builds on it.
 - Text, docs and drawings are CC BY 4.0. Lean code is Apache 2.0. By contributing, you agree that your contribution is licensed the same way.
 - The marks ("WE > ME"™, "The WE Way"™, "What's in it for WE?"®, "Turn ME into WE"™, "WE before ME"™, Energy Always Finds Its People™, WE Reset™) are not licensed. Write them exactly as shown. See [TRADEMARKS.md](TRADEMARKS.md).
 - Be kind and specific. Disagree with claims, not people. That is The WE Way™.

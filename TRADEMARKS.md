@@ -1,6 +1,6 @@
 # Marks
 
-The following are marks of Michelle L. Clark (Shills), used in this repository exactly as written:
+The following are marks of Michelle Farkas (Shills), used in this repository exactly as written:
 
 - "WE > ME"™
 - "The WE Way"™

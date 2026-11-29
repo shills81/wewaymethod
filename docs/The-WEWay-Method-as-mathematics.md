@@ -4,7 +4,7 @@
 
 Nov 29, 2026 · @Shills
 
-*The WEWay Method is the original work of Michelle L. Clark (Shills). Its planned home is WE Way Labs.*
+*The WEWay Method is the original work of Michelle Farkas (Shills). Its planned home is WE Way Labs.*
 
 ## Bottom line
 
@@ -14,7 +14,7 @@ The heart of the WEWay Method, putting the other person's needs at least level w
 
 With that one definition, two small theorems follow that the swarm can prove in Lean 4 today. The first says that in the classic cooperate-or-betray game, anyone who weights WE at least as much as ME makes mutual cooperation stable. The second says that when everyone counts everyone equally, the best outcome for the whole group is always a stable outcome.
 
-The method is the original work of Michelle L. Clark (Shills), built over a lifetime of practice. To write it as math we borrow standard tools from game theory (utilities that count other people's good), the same way any new idea borrows algebra. The first two results are true but simple. The harder conjectures in section 5, built on Expand the Circle and Energy Always Finds Its People™, are where genuinely new math could come from. None of this helps the Erdős problems directly; it is its own research track for the swarm.
+The method is the original work of Michelle Farkas (Shills), built over a lifetime of practice. To write it as math we borrow standard tools from game theory (utilities that count other people's good), the same way any new idea borrows algebra. The first two results are true but simple. The harder conjectures in section 5, built on Expand the Circle and Energy Always Finds Its People™, are where genuinely new math could come from. None of this helps the Erdős problems directly; it is its own research track for the swarm.
 
 ## What the WEWay Method material says
 
@@ -71,11 +71,11 @@ This is exactly the symbol the math already runs on, in two places:
 
 **Second part (also drawn and dated 11/29/2026): the sum from ME to WE.** Shills wrote ME over WE like a fraction, circled where the two E's meet, and drew an arrow to Σ. From there the line leads to WE, Σ and ME stacked in a circle: WE on top, Σ in the middle, ME at the bottom.
 
-![WE over Σ over ME, hand-drawn by Michelle L. Clark (Shills), 11/29/2026](../images/stack-as-drawn.png)
+![WE over Σ over ME, hand-drawn by Michelle Farkas (Shills), 11/29/2026](../images/stack-as-drawn.png)
 
-**Third part, the sign (created by Michelle L. Clark (Shills), 11/29/2026).** Two sigmas with one vertical bar between them; the first is drawn mirrored, and the second is turned inward to face the bar. It reads as ME's sum and WE's sum on either side of a single line, the 50/50 balance point (Theorem 6, only\_fifty\_fifty, and balance\_point\_unique). Unicode has no mirrored sigma, so the sign is shown as a drawing, not typed. Both symbols, this sign and the WE over Σ over ME stack, are Shills' creations for The WE Way™ math. They are notation and symbols, not proofs; the proofs are the theorems.
+**Third part, the sign (created by Michelle Farkas (Shills), 11/29/2026).** Two sigmas with one vertical bar between them; the first is drawn mirrored, and the second is turned inward to face the bar. It reads as ME's sum and WE's sum on either side of a single line, the 50/50 balance point (Theorem 6, only\_fifty\_fifty, and balance\_point\_unique). Unicode has no mirrored sigma, so the sign is shown as a drawing, not typed. Both symbols, this sign and the WE over Σ over ME stack, are Shills' creations for The WE Way™ math. They are notation and symbols, not proofs; the proofs are the theorems.
 
-![The sign of The WE Way™ math, hand-drawn by Michelle L. Clark (Shills), 11/29/2026. A mirrored sigma (like a 3) and a Σ back to back at the bar.](../images/sign-as-drawn.png)
+![The sign of The WE Way™ math, hand-drawn by Michelle Farkas (Shills), 11/29/2026. A mirrored sigma (like a 3) and a Σ back to back at the bar.](../images/sign-as-drawn.png)
 
 That stack is how mathematicians write a sum: the starting point goes under the Σ and the end point goes over it. Read that way, it says *sum from ME up to WE*. You start with yourself and keep adding people until you reach everyone, which is Expand the Circle written as one symbol:
 
