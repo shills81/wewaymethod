@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="images/sign-as-drawn.png" alt="The sign of The WE Way math, hand-drawn by Michelle L. Clark (Shills)" width="360">
+  <img src="images/sign-as-drawn.png" alt="The sign of The WE Way math, hand-drawn by Michelle Farkas (Shills)" width="360">
 </p>
 
-<p align="center">*The sign of The WE Way™ math, drawn by hand by Michelle L. Clark (Shills), 11/29/2026: a mirrored sigma (like a 3) and a Σ back to back, with one bar between them. Small version on the left, large on the right.*</p>
+<p align="center">*The sign of The WE Way™ math, drawn by hand by Michelle Farkas (Shills), 11/29/2026: a mirrored sigma (like a 3) and a Σ back to back, with one bar between them. Small version on the left, large on the right.*</p>
 
 # The WEWay Method as mathematics
 
-**The WEWay Method is the original work of Michelle L. Clark (Shills).** She built it through practice from 2018 to 2022, presented its earlier form, the 3 D's of digital, in public in 2023, and has taught it since as The WE Way™.
+**The WEWay Method is the original work of Michelle Farkas (Shills).** She built it through practice from 2018 to 2022, presented its earlier form, the 3 D's of digital, in public in 2023, and has taught it since as The WE Way™.
 
 This repository turns the method into precise mathematics and checks every proof by machine in [Lean 4](https://lean-lang.org/) with [Mathlib](https://github.com/leanprover-community/mathlib4).
 
@@ -20,7 +20,7 @@ Everything here is free for you to **read, check and build on**:
 
 ## Then the ask
 
-- Credit **Michelle L. Clark (Shills)** when you use or build on this work.
+- Credit **Michelle Farkas (Shills)** when you use or build on this work.
 - If you find a mistake, open an issue. A refuted claim is a result too.
 - If you can run the real-world study (Section 9 of the paper), get in touch through an issue.
 
@@ -75,7 +75,7 @@ Every theorem is a statement about a **mathematical model** of the WEWay Method,
 paper/    The paper
 docs/     Companion notes: how The WE Way™ framework maps onto the math
 lean/     The six Lean 4 files, all verified 2026-11-29
-images/   Hand drawings by Michelle L. Clark (Shills): the sign and the notation
+images/   Hand drawings by Michelle Farkas (Shills): the sign and the notation
 ```
 
 ## Check the proofs yourself
@@ -100,29 +100,29 @@ On Windows, use the same commands in PowerShell. The Mathlib cache needs a few G
 
 ## Notation
 
-<p align="center"><img src="images/stack-as-drawn.png" alt="WE over Σ over ME, hand-drawn by Michelle L. Clark (Shills)" width="160"></p>
+<p align="center"><img src="images/stack-as-drawn.png" alt="WE over Σ over ME, hand-drawn by Michelle Farkas (Shills)" width="160"></p>
 
-<p align="center"><em>WE over Σ over ME, drawn by hand by Michelle L. Clark (Shills), 11/29/2026.</em></p>
+<p align="center"><em>WE over Σ over ME, drawn by hand by Michelle Farkas (Shills), 11/29/2026.</em></p>
 
-<p align="center"><img src="images/notation-as-drawn.png" alt="ME over WE turning into Σ, hand-drawn by Michelle L. Clark (Shills)" width="420"> <img src="images/me-we-sigma-as-drawn.png" alt="The letters of ME and WE turned in, two halves mirrored across one vertical bar, hand-drawn by Michelle L. Clark (Shills)" width="300"></p>
+<p align="center"><img src="images/notation-as-drawn.png" alt="ME over WE turning into Σ, hand-drawn by Michelle Farkas (Shills)" width="420"> <img src="images/me-we-sigma-as-drawn.png" alt="The letters of ME and WE turned in, two halves mirrored across one vertical bar, hand-drawn by Michelle Farkas (Shills)" width="300"></p>
 
-<p align="center"><em>Left: ME over WE, with the letters turning into Σ and the WE over Σ over ME stack. Right: the letters of ME and WE turned in, two halves mirrored across one vertical bar. Both drawn by hand by Michelle L. Clark (Shills), 11/29/2026.</em></p>
+<p align="center"><em>Left: ME over WE, with the letters turning into Σ and the WE over Σ over ME stack. Right: the letters of ME and WE turned in, two halves mirrored across one vertical bar. Both drawn by hand by Michelle Farkas (Shills), 11/29/2026.</em></p>
 
-Michelle L. Clark (Shills) writes the method's sum as WE over Σ over ME: the sum from ME up to WE. Turn the M of ME and the W of WE on their sides and each becomes a Σ. The sign at the top of this page is a mirrored sigma and a Σ back to back with one bar between them: ME's sum and WE's sum on either side of the 50/50 line. These are notation and symbols for the method; the proofs are the theorems.
+Michelle Farkas (Shills) writes the method's sum as WE over Σ over ME: the sum from ME up to WE. Turn the M of ME and the W of WE on their sides and each becomes a Σ. The sign at the top of this page is a mirrored sigma and a Σ back to back with one bar between them: ME's sum and WE's sum on either side of the 50/50 line. These are notation and symbols for the method; the proofs are the theorems.
 
 ## License
 
-- Paper, docs and drawings: [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Credit: Michelle L. Clark (Shills).
+- Paper, docs and drawings: [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Credit: Michelle Farkas (Shills).
 - Lean code: [Apache License 2.0](LICENSE-APACHE-2.0.txt), the same license as formal-conjectures.
 
 Neither license grants any right to the marks below. See [TRADEMARKS.md](TRADEMARKS.md).
 
 ## Marks
 
-"WE > ME"™, "The WE Way"™, "What's in it for WE?"®, "Turn ME into WE"™, "WE before ME"™, Energy Always Finds Its People™ and WE Reset™ are marks of Michelle L. Clark (Shills). Planned home: WE Way Labs.
+"WE > ME"™, "The WE Way"™, "What's in it for WE?"®, "Turn ME into WE"™, "WE before ME"™, Energy Always Finds Its People™ and WE Reset™ are marks of Michelle Farkas (Shills). Planned home: WE Way Labs.
 
 ## Cite
 
 See [CITATION.cff](CITATION.cff), or:
 
-> Michelle L. Clark (Shills). *The WEWay Method: a formal model of ME and WE.* 2026. https://github.com/shills81/wewaymethod
+> Michelle Farkas (Shills). *The WEWay Method: a formal model of ME and WE.* 2026. https://github.com/shills81/wewaymethod

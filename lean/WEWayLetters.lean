@@ -1,7 +1,7 @@
 /-
-The WEWay Method is the original work of Michelle L. Clark (Shills). Planned home: WE Way Labs.
+The WEWay Method is the original work of Michelle Farkas (Shills). Planned home: WE Way Labs.
 
-ME is WE upside down, as letters (Michelle L. Clark (Shills), 11/29/2026).
+ME is WE upside down, as letters (Michelle Farkas (Shills), 11/29/2026).
 
 The letters are drawn on a grid of height 2 as straight strokes (lists of corner points):
 
