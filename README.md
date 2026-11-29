@@ -2,13 +2,27 @@
   <img src="images/sign-as-drawn.png" alt="The sign of The WE Way math, hand-drawn by Michelle L. Clark (Shills)" width="360">
 </p>
 
-<p align="center">*The sign of The WE Way™ math, drawn by hand by Michelle L. Clark (Shills), 11/29/2026: a mirrored sigma (like a 3) and a Σ back to back, with one bar between them. Small version on the left, large on the right.*</p>
+<p align="center"><em>The sign of The WE Way™ math, drawn by hand by Michelle L. Clark (Shills), 11/29/2026: a mirrored sigma (like a 3) and a Σ back to back, with one bar between them. Small version on the left, large on the right.</em></p>
 
 # The WEWay Method as mathematics
 
 **The WEWay Method is the original work of Michelle L. Clark (Shills).** She built it through practice from 2018 to 2022, presented its earlier form, the 3 D's of digital, in public in 2023, and has taught it since as The WE Way™.
 
 This repository turns the method into precise mathematics and checks every proof by machine in [Lean 4](https://lean-lang.org/) with [Mathlib](https://github.com/leanprover-community/mathlib4).
+
+## Check it yourself
+
+Don't take our word for it. Lean checks every proof, and you can run that check on your own machine. Install [git](https://git-scm.com/) and [elan](https://github.com/leanprover/elan) (the Lean installer), then:
+
+```sh
+git clone https://github.com/shills81/wewaymethod.git
+cd wewaymethod
+./verify.sh          # on Windows PowerShell: .\verify.ps1
+```
+
+The script downloads formal-conjectures and the prebuilt Mathlib cache (a few GB), builds all six files, and checks that none contains `sorry`. It ends with "All WEWay Method files built with no errors and no sorry", or with the exact error Lean found.
+
+**Then try to break it.** Look for a statement that says less than the paper claims, a hidden assumption, or a model choice you disagree with. Every open question has an issue labelled [help wanted](https://github.com/shills81/wewaymethod/labels/help%20wanted), and [CONTRIBUTING.md](CONTRIBUTING.md) explains how to help.
 
 ## Offer first
 
@@ -22,7 +36,7 @@ Everything here is free for you to **read, check and build on**:
 
 - Credit **Michelle L. Clark (Shills)** when you use or build on this work.
 - If you find a mistake, open an issue. A refuted claim is a result too.
-- If you can run the real-world study (Section 9 of the paper), get in touch through an issue.
+- Prove one of the open problems, extend the model, or run the real-world study (Section 9 of the paper). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## The idea in one line
 
@@ -75,10 +89,14 @@ Every theorem is a statement about a **mathematical model** of the WEWay Method,
 paper/    The paper
 docs/     Companion notes: how The WE Way™ framework maps onto the math
 lean/     The six Lean 4 files, all verified 2026-11-29
+verify.sh, verify.ps1   Re-check every proof with one command
+CONTRIBUTING.md         How to re-check, challenge and extend the work
 images/   Hand drawings by Michelle L. Clark (Shills): the sign and the notation
 ```
 
-## Check the proofs yourself
+## Check the proofs by hand
+
+The `verify` scripts above do these steps for you.
 
 The Lean files are written in the style of Google DeepMind's [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) project and import its helpers, so the simplest way to build them is inside a checkout of that project.
 
