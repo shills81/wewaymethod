@@ -60,6 +60,10 @@ Around it:
 | Early listening saves | `early_listening_saves` | `WEWay3Ds.lean` |
 | Energy Always Finds Its People™: exactly n people spread WE to an n × n grid (Theorem 9) | `energy_finds_its_people_grid` | `WEWayGrid.lean` |
 | ME and WE are the same letters, mirrored | `me_upside_down_is_we`, `we_upside_down_is_me` | `WEWayLetters.lean` |
+| All the letters fit: E on E and W on M, so flipping sends ME onto WE letter by letter | `me_lands_on_we`, `flip_M_is_W`, `flip_E_is_E` | `WEWayLettersD4.lean` |
+| Σ turned a quarter turn is W, the other way M; Σ mirrored is the mirrored sigma | `sigma_quarter_turn_is_W`, `sigma_three_quarter_turn_is_M`, `sigma_mirror_is_mirrored_sigma` | `WEWayLettersD4.lean` |
+| E turned a quarter turn is the square W, the other way the square M | `E_quarter_turn_is_square_W`, `E_three_quarter_turn_is_square_M` | `WEWayLettersD4.lean` |
+| Honest limits: which letters fit depends on the handwriting | `E_never_block_W`, `sigma_never_E`, `sigma_never_square_W` | `WEWayLettersD4.lean` |
 
 ## What "proved" means here
 
@@ -70,7 +74,7 @@ Every theorem is a statement about a **mathematical model** of the WEWay Method,
 ```
 paper/    The paper
 docs/     Companion notes: how The WE Way™ framework maps onto the math
-lean/     The five Lean 4 files, verified 2026-11-29
+lean/     The six Lean 4 files, all verified 2026-11-29
 images/   Hand drawings by Michelle L. Clark (Shills): the sign and the notation
 ```
 
@@ -85,10 +89,10 @@ The Lean files are written in the style of Google DeepMind's [formal-conjectures
    cd formal-conjectures
    lake exe cache get
    ```
-3. Copy the five files from this repo's `lean/` folder into `formal-conjectures/FormalConjectures/Other/`.
+3. Copy the six files from this repo's `lean/` folder into `formal-conjectures/FormalConjectures/Other/`.
 4. Build them (WEWayMethod imports WEWayGrid, so let Lake build them together):
    ```sh
-   lake build FormalConjectures.Other.WEWayGrid FormalConjectures.Other.WEWayMethod FormalConjectures.Other.WEWayMaster FormalConjectures.Other.WEWay3Ds FormalConjectures.Other.WEWayLetters
+   lake build FormalConjectures.Other.WEWayGrid FormalConjectures.Other.WEWayMethod FormalConjectures.Other.WEWayMaster FormalConjectures.Other.WEWay3Ds FormalConjectures.Other.WEWayLetters FormalConjectures.Other.WEWayLettersD4
    ```
    A successful build with no errors means every proof checked. None of the files contains `sorry`. To see which axioms a theorem uses, add a line such as `#print axioms WEWay.only_fifty_fifty` at the end of a file and build again.
 
