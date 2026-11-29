@@ -6,8 +6,8 @@ WE > ME™, The WE Way™, What's in it for WE?®, Turn ME into WE™, WE before
 Energy Always Finds Its People™ and WE Reset™ are trademarks; used here exactly as listed.
 
 Formal statements of the WEWay Method as mathematics, written in the style of
-google-deepmind/formal-conjectures. Source write-up:
-https://claude.ai/artifact/N6VPW7cbatTozV4FwZAtLC
+google-deepmind/formal-conjectures. Source write-up: paper/ in
+https://github.com/shills81/wewaymethod
 
 Status: verified 2026-11-29. Compiles in Lean 4 with Mathlib (formal-conjectures); every
 theorem depends only on the standard axioms (propext, Classical.choice, Quot.sound); no sorry.
