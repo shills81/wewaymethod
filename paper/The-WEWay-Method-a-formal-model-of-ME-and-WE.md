@@ -2,15 +2,15 @@
 
 Nov 29, 2026 · @Shills
 
-*Draft. Author: Michelle L. Clark (Shills). The WEWay Method is the original work of Michelle L. Clark (Shills).*
+*Draft. Author: Michelle Farkas (Shills). The WEWay Method is the original work of Michelle Farkas (Shills).*
 
 ## Abstract
 
-The WEWay Method, developed by Michelle L. Clark (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximises (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximises the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behaviour is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. All 25 results are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is planned.
+The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximises (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximises the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behaviour is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. All 25 results are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is planned.
 
 ## 1. Introduction
 
-The WE Way™ begins with one question, What's in it for WE?®, and one principle, WE > ME™: before speaking, creating or deciding, a person asks what benefits the group as well as themselves. Michelle L. Clark (Shills) developed the method through practice between 2018 and 2022, presented it in public as a product cycle in 2023 (the "3 D's of digital": Design, Develop, Deliver, with customer research at every stage; see the Appendix), and has taught it since through the WE Reset™ and The WE Way™ Leadership Assessment.
+The WE Way™ begins with one question, What's in it for WE?®, and one principle, WE > ME™: before speaking, creating or deciding, a person asks what benefits the group as well as themselves. Michelle Farkas (Shills) developed the method through practice between 2018 and 2022, presented it in public as a product cycle in 2023 (the "3 D's of digital": Design, Develop, Deliver, with customer research at every stage; see the Appendix), and has taught it since through the WE Reset™ and The WE Way™ Leadership Assessment.
 
 This paper asks what the method looks like as mathematics. We model "how much WE" as a single number, the WE weight α, and study games in which each person maximises a WE payoff. The paper makes six contributions:
 
@@ -39,13 +39,13 @@ For two people this is W = (1 − α)·ME + α·WE, where ME is one's own payoff
 
 **Notation.** Shills writes the method's aggregation as a single Σ formed from the letters themselves: turning the M and W of ME and WE on their sides gives Σ, and stacking WE over Σ over ME reads as the sum from ME up to WE. The WE payoff above is exactly such a sum.
 
-![WE over Σ over ME, hand-drawn by Michelle L. Clark (Shills), 11/29/2026](../images/stack-as-drawn.png)
+![WE over Σ over ME, hand-drawn by Michelle Farkas (Shills), 11/29/2026](../images/stack-as-drawn.png)
 
-*The WE-over-Σ-over-ME stack, created by Michelle L. Clark (Shills), 11/29/2026: the sum from ME up to WE.*
+*The WE-over-Σ-over-ME stack, created by Michelle Farkas (Shills), 11/29/2026: the sum from ME up to WE.*
 
-**The sign of The WE Way™ math (created by Michelle L. Clark (Shills), 11/29/2026).** Two sigmas with one vertical bar between them; the first is drawn mirrored, and the second is turned inward to face the bar. It reads as ME's sum and WE's sum on either side of a single line, the balance point α = 1/2 (Theorem 6). Unicode has no mirrored sigma, so the sign is shown as a drawing, not typed. It is notation and a symbol for the method; the proofs are the theorems below.
+**The sign of The WE Way™ math (created by Michelle Farkas (Shills), 11/29/2026).** Two sigmas with one vertical bar between them; the first is drawn mirrored, and the second is turned inward to face the bar. It reads as ME's sum and WE's sum on either side of a single line, the balance point α = 1/2 (Theorem 6). Unicode has no mirrored sigma, so the sign is shown as a drawing, not typed. It is notation and a symbol for the method; the proofs are the theorems below.
 
-![The sign of The WE Way™ math, hand-drawn by Michelle L. Clark (Shills), 11/29/2026. A mirrored sigma (like a 3) and a Σ back to back at the bar.](../images/sign-as-drawn.png)
+![The sign of The WE Way™ math, hand-drawn by Michelle Farkas (Shills), 11/29/2026. A mirrored sigma (like a 3) and a Σ back to back at the bar.](../images/sign-as-drawn.png)
 
 ## 3. Main result: only the 50/50 split works
 
@@ -90,7 +90,7 @@ The next three results are instances of this lemma.
 
 ## 5. Listening: the behavioral layer from the 3 D's
 
-The 3 D's of digital by Michelle L. Clark (Shills) (presented April 3, 2023; see the Appendix) put customer research and customer analytics on every stage of a loop: problem statement, design, develop, deliver, customer satisfaction, and back to the next problem. The model so far assumes the chooser knows exactly what WE receives. The 3 D's do not assume this: what WE needs is learned by listening. This section adds that to the model.
+The 3 D's of digital by Michelle Farkas (Shills) (presented April 3, 2023; see the Appendix) put customer research and customer analytics on every stage of a loop: problem statement, design, develop, deliver, customer satisfaction, and back to the next problem. The model so far assumes the chooser knows exactly what WE receives. The 3 D's do not assume this: what WE needs is learned by listening. This section adds that to the model.
 
 **Research gap.** The chooser acts on an estimate ŵₒ of the WE payoff, and the research gap ε ≥ 0 bounds the error: |ŵₒ − wₒ| ≤ ε for every option o. Accessibility and inclusivity (A11y in the 3 D's) require the estimate to count everyone; anyone left out is part of the gap.
 
@@ -166,7 +166,7 @@ Open problems:
 
 ## Appendix: public record
 
-Michelle L. Clark (Shills) has named and explained the method in public since 2023. A record compiled on 2026-11-29 lists 61 dated public X posts by Shills that name the method, from Nov 28, 2024 to Nov 16, 2026, plus 22 posts by supporters, each with a link. We re-checked 13 of the quotes against the live posts on Nov 29, 2026, and all 13 matched. We could not open X from our own environment. Items marked *(live-checked)* rest on that re-check; the others rest on that record's archive search.
+Michelle Farkas (Shills) has named and explained the method in public since 2023. A record compiled on 2026-11-29 lists 61 dated public X posts by Shills that name the method, from Nov 28, 2024 to Nov 16, 2026, plus 22 posts by supporters, each with a link. We re-checked 13 of the quotes against the live posts on Nov 29, 2026, and all 13 matched. We could not open X from our own environment. Items marked *(live-checked)* rest on that re-check; the others rest on that record's archive search.
 
 **Earliest verified, dated evidence: the 3 D's of digital, March 31, 2023** *(checked by us)*. A public LinkedIn post by Shills, posted on March 31, 2023 at 18:00 UTC (the date is encoded in the post's link), announces “my concept for the "3 D's of Digital: Design\_Develop\_Deliver"” with “DATA is at the center of everything that we do”, to be presented at the Mortgage Bankers Association's annual Technology Solutions conference in Silicon Valley (#MBATECH23) on Monday, April 3, 2023. A senior federal housing official replied that it “was such a great session”. ([linkedin.com/feed/update/urn:li:activity:7047628671959920641](https://www.linkedin.com/feed/update/urn:li:activity:7047628671959920641/)) The post is marked as edited, so the wording could have changed after posting; the date and the talk are fixed by the link and the conference. This is the earlier form of the method that the behavioral layer (research at every stage, the 3 D's loop) is built from.
 
