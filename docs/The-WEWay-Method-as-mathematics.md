@@ -93,7 +93,7 @@ This is notation, a visual identity that matches the Σ the model runs on. It is
 
 The framework already has the structure of a model. Its three layers (the Question, the Shift, the Practice) become the WE payoff, the change in α, and the repeated round, as below.
 
-*(Diagram: The WE Way™ three layers and the math each becomes. Shown in the [live version of this doc](https://claude.ai/artifact/N6VPW7cbatTozV4FwZAtLC).)*
+*(Diagram: The WE Way™ three layers and the math each becomes. Not included in this repository.)*
 
 The Question sets what each person scores, the Shift changes how much they weigh others, and the Practice repeats it until the change holds.
 
@@ -108,7 +108,7 @@ Each of the six steps is one move in a single round. Repeating the WE Reset™ i
 5. **Build Connection.** Make an offer before you ask (the Offer before Ask section).
 6. **Embody WE.** Update α upward when WE was reached (When you achieve WE, the ME converts).
 
-*(Diagram: The WE Reset™ · six steps, one loop. Shown in the [live version of this doc](https://claude.ai/artifact/N6VPW7cbatTozV4FwZAtLC).)*
+*(Diagram: The WE Reset™ · six steps, one loop. Not included in this repository.)*
 
 Step 6 feeds the next round: each pass through the WE Reset™ starts from a higher WE weight.
 
@@ -123,7 +123,7 @@ A proposed calibration, which is my assumption and yours to change: map an asses
 | Emerging WE | 2.7 to 3.3 | about 0.57 to 0.80 |
 | Full-Spectrum WE | 3.4 to 4.0 | 0.80 to 1 |
 
-*(Diagram: The four archetypes on the WE weight scale. Shown in the [live version of this doc](https://claude.ai/artifact/N6VPW7cbatTozV4FwZAtLC).)*
+*(Diagram: The four archetypes on the WE weight scale. Not included in this repository.)*
 
 Two things fall out. The balance point α = 1/2 (ME is WE upside down) sits at a score of 2.5, inside Transitioning, which fits the framework's description of that stage as aware of WE but defaulting to ME under pressure. And with the textbook numbers in Theorem 1, cooperation becomes stable at α = 0.4, a score of 2.2. Each of the six dimensions can have its own α the same way, so a person is really a profile of six WE weights, not one.
 
@@ -131,7 +131,7 @@ Two things fall out. The balance point α = 1/2 (ME is WE upside down) sits at a
 
 Each layer of the Movement Map is the same idea at a larger circle, and each has its own result in this doc:
 
-*(Diagram: The WE Way™ Movement Map as nested circles. Shown in the [live version of this doc](https://claude.ai/artifact/N6VPW7cbatTozV4FwZAtLC).)*
+*(Diagram: The WE Way™ Movement Map as nested circles. Not included in this repository.)*
 
 | Movement Map layer | Who is in the circle | Math in this doc |
 | --- | --- | --- |
@@ -167,7 +167,7 @@ Standard game theory assumes everyone already knows what everyone else needs. Sh
 
 This is what makes the model Shills' own: it needs **both** halves of the method. The 50/50 split alone fails without listening, and listening alone fails without the 50/50 split (Theorem 6). Only together do they reach the best result for the pair.
 
-*(Diagram: The 3 D's of digital (Design, Develop, Deliver), redrawn and mapped to the WE Reset™. Shown in the [live version of this doc](https://claude.ai/artifact/N6VPW7cbatTozV4FwZAtLC).)*
+*(Diagram: The 3 D's of digital (Design, Develop, Deliver), redrawn and mapped to the WE Reset™. Not included in this repository.)*
 
 Three features line up with the model. Customer research and analytics on every stage is step 2, Pause and Reflect: you keep learning the other side's payoff instead of guessing it, and the A/B test literally measures it. Accessibility and inclusivity sitting on the research stage is Expand the Circle. And the savings appear only after the customer gains, which is the same order as Offer before Ask and the same promise as Theorem 4: when the customer wins first, the company wins too. The diagram also loops, a new problem statement starting the next round, which is the WE Reset™ repeated.
 

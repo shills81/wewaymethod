@@ -1,0 +1,23 @@
+The WEWay Method as mathematics
+Copyright 2026 Michelle Farkas (Shills). All rights in the marks reserved.
+
+The WEWay Method is the original work of Michelle Farkas (Shills), developed
+2018-2022, presented in public in 2023, and first published in this repository
+on 2026-11-29. Planned home: WE Way Labs.
+
+The paper, docs and drawings are licensed under CC BY 4.0 (LICENSE-CC-BY-4.0.txt).
+The Lean code in lean/ is licensed under the Apache License 2.0
+(LICENSE-APACHE-2.0.txt). Anyone who uses, shares or builds on this work must
+credit Michelle Farkas (Shills).
+
+The hand drawings in images/ were drawn by Michelle Farkas (Shills) on
+2026-11-29 and are cropped from photographs without redrawing.
+
+Trademark notice: "WE > ME"(TM), "The WE Way"(TM), "What's in it for WE?"(R),
+"Turn ME into WE"(TM), "WE before ME"(TM), Energy Always Finds Its People(TM)
+and WE Reset(TM) are marks of Michelle Farkas (Shills). The open licenses
+above do not grant any right to use these marks or the sign of The WE Way(TM)
+math as a mark. See TRADEMARKS.md.
+
+The Lean files build on Mathlib and the formal-conjectures project by Google
+DeepMind (Apache License 2.0); neither is included here.
