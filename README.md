@@ -1,0 +1,124 @@
+<p align="center">
+  <img src="images/sign-as-drawn.png" alt="The sign of The WE Way math, hand-drawn by Michelle L. Clark (Shills)" width="360">
+</p>
+
+<p align="center">*The sign of The WE Way™ math, drawn by hand by Michelle L. Clark (Shills), 11/29/2026: a mirrored sigma (like a 3) and a Σ back to back, with one bar between them. Small version on the left, large on the right.*</p>
+
+# The WEWay Method as mathematics
+
+**The WEWay Method is the original work of Michelle L. Clark (Shills).** She built it through practice from 2018 to 2022, presented its earlier form, the 3 D's of digital, in public in 2023, and has taught it since as The WE Way™.
+
+This repository turns the method into precise mathematics and checks every proof by machine in [Lean 4](https://lean-lang.org/) with [Mathlib](https://github.com/leanprover-community/mathlib4).
+
+## Offer first
+
+Everything here is free for you to **read, check and build on**:
+
+- **Read** the paper, [*The WEWay Method: a formal model of ME and WE*](paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md).
+- **Check** every result yourself. The Lean files in [`lean/`](lean/) compile on your own machine in a few minutes (steps below), and Lean will tell you if any proof is wrong.
+- **Build on** it. Use the definitions, extend the theorems, attack the open problems, or test the predictions with real people.
+
+## Then the ask
+
+- Credit **Michelle L. Clark (Shills)** when you use or build on this work.
+- If you find a mistake, open an issue. A refuted claim is a result too.
+- If you can run the real-world study (Section 9 of the paper), get in touch through an issue.
+
+## The idea in one line
+
+Each person carries a **WE weight** α between 0 and 1 and weighs their own good (ME) by 1 − α and everyone else's good (WE) by α:
+
+```
+W = (1 − α) · ME + α · WE
+```
+
+"WE > ME"™ means α is at least 1/2.
+
+## The main result: only the 50/50 split works
+
+**Theorem 6 (`only_fifty_fifty`).** α = 1/2 is the one and only WE weight at which a person's choice always gives the best result for the pair. Lean toward ME and there is a situation where grabbing shrinks the total. Lean toward WE and there is a situation where over-giving shrinks the total. Too much ME or too much WE both break it.
+
+Around it:
+
+| Result | Lean name | File |
+| --- | --- | --- |
+| Only the 50/50 split works (Theorem 6) | `only_fifty_fifty` | `WEWayMethod.lean` |
+| ME is WE upside down | `me_is_we_upside_down` | `WEWayMethod.lean` |
+| 1/2 is the unique balance point | `balance_point_unique` | `WEWayMethod.lean` |
+| Cooperation is stable iff α ≥ (T − R)/(T − S) (Theorem 1) | `pd_cooperation_stable_iff` | `WEWayMethod.lean` |
+| α ≥ 1/2 suffices for cooperation | `pd_cooperation_stable_of_half` | `WEWayMethod.lean` |
+| Equal standing: everyone wants what the group wants | `equal_standing_is_average`, `welfare_max_is_stable` | `WEWayMethod.lean` |
+| Shared pot: all contribute iff α ≥ 1 − r/n | `shared_pot_threshold` | `WEWayMethod.lean` |
+| Offer before Ask (Theorem 3) | `offer_before_ask` | `WEWayMethod.lean` |
+| When you achieve WE, the ME converts (Theorem 4) | `one_way_door` | `WEWayMethod.lean` |
+| The WE Way™ works even with ME intentions (Theorem 5) | `we_way_works_for_me` | `WEWayMethod.lean` |
+| Naive "Expand the Circle" is false (two counterexamples) | `expand_circle_naive_false`, `expand_circle_symmetric_false` | `WEWayMethod.lean` |
+| One master threshold behind Theorems 1, 5 and the shared pot | `weway_threshold` + 3 corollaries | `WEWayMaster.lean` |
+| Listening: research closes the gap (Theorem 7) | `research_closes_the_gap` | `WEWay3Ds.lean` |
+| The 50/50 split alone can fail without listening | `guessing_can_fail` | `WEWay3Ds.lean` |
+| The WEWay loop drives the loss to zero (Theorem 8) | `weway_loop` | `WEWay3Ds.lean` |
+| Early listening saves | `early_listening_saves` | `WEWay3Ds.lean` |
+| Energy Always Finds Its People™: exactly n people spread WE to an n × n grid (Theorem 9) | `energy_finds_its_people_grid` | `WEWayGrid.lean` |
+| ME and WE are the same letters, mirrored | `me_upside_down_is_we`, `we_upside_down_is_me` | `WEWayLetters.lean` |
+
+## What "proved" means here
+
+Every theorem is a statement about a **mathematical model** of the WEWay Method, and every proof is complete and checked by Lean for that model, using only Lean's standard axioms. The theorems do not by themselves show that real people behave as the model says. That needs a real-world study, which is planned (Section 9 of the paper). The paper has not yet been peer reviewed.
+
+## Repository layout
+
+```
+paper/    The paper
+docs/     Companion notes: how The WE Way™ framework maps onto the math
+lean/     The five Lean 4 files, verified 2026-11-29
+images/   Hand drawings by Michelle L. Clark (Shills): the sign and the notation
+```
+
+## Check the proofs yourself
+
+The Lean files are written in the style of Google DeepMind's [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) project and import its helpers, so the simplest way to build them is inside a checkout of that project.
+
+1. Install Lean with [elan](https://github.com/leanprover/elan) (one command; see its README).
+2. Get formal-conjectures and the prebuilt Mathlib cache:
+   ```sh
+   git clone https://github.com/google-deepmind/formal-conjectures.git
+   cd formal-conjectures
+   lake exe cache get
+   ```
+3. Copy the five files from this repo's `lean/` folder into `formal-conjectures/FormalConjectures/Other/`.
+4. Build them (WEWayMethod imports WEWayGrid, so let Lake build them together):
+   ```sh
+   lake build FormalConjectures.Other.WEWayGrid FormalConjectures.Other.WEWayMethod FormalConjectures.Other.WEWayMaster FormalConjectures.Other.WEWay3Ds FormalConjectures.Other.WEWayLetters
+   ```
+   A successful build with no errors means every proof checked. None of the files contains `sorry`. To see which axioms a theorem uses, add a line such as `#print axioms WEWay.only_fifty_fifty` at the end of a file and build again.
+
+On Windows, use the same commands in PowerShell. The Mathlib cache needs a few GB of disk.
+
+## Notation
+
+<p align="center"><img src="images/stack-as-drawn.png" alt="WE over Σ over ME, hand-drawn by Michelle L. Clark (Shills)" width="160"></p>
+
+<p align="center"><em>WE over Σ over ME, drawn by hand by Michelle L. Clark (Shills), 11/29/2026.</em></p>
+
+<p align="center"><img src="images/notation-as-drawn.png" alt="ME over WE turning into Σ, hand-drawn by Michelle L. Clark (Shills)" width="420"> <img src="images/me-we-sigma-as-drawn.png" alt="The letters of ME and WE turned in, two halves mirrored across one vertical bar, hand-drawn by Michelle L. Clark (Shills)" width="300"></p>
+
+<p align="center"><em>Left: ME over WE, with the letters turning into Σ and the WE over Σ over ME stack. Right: the letters of ME and WE turned in, two halves mirrored across one vertical bar. Both drawn by hand by Michelle L. Clark (Shills), 11/29/2026.</em></p>
+
+Michelle L. Clark (Shills) writes the method's sum as WE over Σ over ME: the sum from ME up to WE. Turn the M of ME and the W of WE on their sides and each becomes a Σ. The sign at the top of this page is a mirrored sigma and a Σ back to back with one bar between them: ME's sum and WE's sum on either side of the 50/50 line. These are notation and symbols for the method; the proofs are the theorems.
+
+## License
+
+- Paper, docs and drawings: [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Credit: Michelle L. Clark (Shills).
+- Lean code: [Apache License 2.0](LICENSE-APACHE-2.0.txt), the same license as formal-conjectures.
+
+Neither license grants any right to the marks below. See [TRADEMARKS.md](TRADEMARKS.md).
+
+## Marks
+
+"WE > ME"™, "The WE Way"™, "What's in it for WE?"®, "Turn ME into WE"™, "WE before ME"™, Energy Always Finds Its People™ and WE Reset™ are marks of Michelle L. Clark (Shills). Planned home: WE Way Labs.
+
+## Cite
+
+See [CITATION.cff](CITATION.cff), or:
+
+> Michelle L. Clark (Shills). *The WEWay Method: a formal model of ME and WE.* 2026. https://github.com/shills81/wewaymethod
