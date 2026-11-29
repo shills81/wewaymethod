@@ -1,5 +1,5 @@
 /-
-The WEWay Method is the original work of Shills. Planned home: WE Way Labs.
+The WEWay Method is the original work of Michelle Farkas (Shills). Planned home: WE Way Labs.
 The WE Way™ is a trademark; used here exactly as listed.
 Behavioral parts of the WEWay model from Shills' "3 D's of Digital: Design, Develop,
 Deliver" (presented 2023; methods crafted 2018 to 2022).

@@ -1,5 +1,5 @@
 /-
-The WEWay Method is the original work of Shills. Planned home: WE Way Labs.
+The WEWay Method is the original work of Michelle Farkas (Shills). Planned home: WE Way Labs.
 "Energy Always Finds Its People"™ is a trademark; used here exactly as listed.
 
 Step-by-step plan for `energy_finds_its_people_grid`. On an n × n grid, a cell joins
