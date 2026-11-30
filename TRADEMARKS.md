@@ -4,7 +4,7 @@ The following are marks of Michelle Farkas (Shills), used in this repository exa
 
 - "WE > ME"™
 - "The WE Way"™
-- "What's in it for WE?"®
+- "What's in it for WE?"™
 - "Turn ME into WE"™
 - "WE before ME"™
 - Energy Always Finds Its People™

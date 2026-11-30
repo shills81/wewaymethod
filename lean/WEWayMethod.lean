@@ -2,7 +2,7 @@
 Copyright 2026 Michelle Farkas (Shills). The WEWay Method is the original work of Michelle Farkas (Shills).
 Planned home: WE Way Labs.
 
-WE > ME™, The WE Way™, What's in it for WE?®, Turn ME into WE™, WE before ME™,
+WE > ME™, The WE Way™, What's in it for WE?™, Turn ME into WE™, WE before ME™,
 Energy Always Finds Its People™ and WE Reset™ are trademarks; used here exactly as listed.
 
 Formal statements of the WEWay Method as mathematics, written in the style of
