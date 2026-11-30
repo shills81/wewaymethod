@@ -8,18 +8,18 @@ Version 1.0 · November 30, 2026
 
 ## Abstract
 
-The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximises (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximises the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behaviour is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. We then answer three questions the method raised: mixed weights (every person must reach the balance point; an average of 1/2 is not enough), Offer before Ask over many rounds (an exact patience threshold in both patience and WE weight, which falls as WE rises), and exactly which symmetric games Expand the Circle always helps. For every two-person game we prove that as WE grows each choice turns from ME to WE at most once and never back. All results, 108 theorems and lemmas in all, are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is being planned.
+The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximizes (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximizes the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behavior is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. We then answer three questions the method raised: mixed weights (every person must reach the balance point; an average of 1/2 is not enough), Offer before Ask over many rounds (an exact patience threshold in both patience and WE weight, which falls as WE rises), and exactly which symmetric games Expand the Circle always helps. For every two-person game we prove that as WE grows each choice turns from ME to WE at most once and never back. All results, 108 theorems and lemmas in all, are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is being planned.
 
 ## 1. Introduction
 
 The WE Way™ begins with one question, What's in it for WE?™, and one principle, WE > ME™: before speaking, creating or deciding, a person asks what benefits the group as well as themselves. Michelle Farkas (Shills) developed the method through practice between 2018 and 2022, presented it in public as a product cycle in 2023 (the "3 D's of digital": Design, Develop, Deliver, with customer research at every stage; see the Appendix), and has taught it since through the WE Reset™ and The WE Way™ Leadership Assessment.
 
-This paper asks what the method looks like as mathematics. We model "how much WE" as a single number, the WE weight α, and study games in which each person maximises a WE payoff. The paper makes seven contributions:
+This paper asks what the method looks like as mathematics. We model "how much WE" as a single number, the WE weight α, and study games in which each person maximizes a WE payoff. The paper makes seven contributions:
 
-1. **The 50/50 theorem (Section 3).** α = 1/2 is the unique WE weight at which a person's choice always maximises the joint payoff. This is the formal content of the method's central claim that too much ME and too much WE both fail.
-2. **A master threshold (Section 4).** One inequality governs when WE behaviour is stable, whether the deciding quantity is the WE weight, patience, or a group's return on shared effort.
+1. **The 50/50 theorem (Section 3).** α = 1/2 is the unique WE weight at which a person's choice always maximizes the joint payoff. This is the formal content of the method's central claim that too much ME and too much WE both fail.
+2. **A master threshold (Section 4).** One inequality governs when WE behavior is stable, whether the deciding quantity is the WE weight, patience, or a group's return on shared effort.
 3. **Listening (Section 5).** From Shills' 3 D's of digital: when what WE needs must be learned, the 50/50 split needs research to work, and research on every pass of the 3 D's loop drives the loss to zero.
-4. **Limits (Section 6).** Raising α below 1/2 can make the worst stable outcome worse, even in symmetric games, so the method's balance point matters. For symmetric games we characterise exactly when it cannot (Theorem 10).
+4. **Limits (Section 6).** Raising α below 1/2 can make the worst stable outcome worse, even in symmetric games, so the method's balance point matters. For symmetric games we characterize exactly when it cannot (Theorem 10).
 5. **Spread (Section 7).** On a grid, exactly n people are needed for WE to reach everyone: Energy Always Finds Its People™.
 6. **ME is WE, as letters (Section 2).** Drawn as letters, ME flipped across the 50/50 line is WE, E on E and W on M. Under the turns and flips of a square, M, W, Σ and its mirror are one shape, and which other letters fit depends on the handwriting.
 7. **Machine verification (Section 8).** Every result is checked in Lean 4.
@@ -58,14 +58,14 @@ A second letters file, by the same author, extends this to every turn and flip o
 
 ## 3. Main result: only the 50/50 split works
 
-Consider one person choosing between options. Option o gives the chooser mₒ (ME) and the other person wₒ (WE). The chooser picks to maximise V\_α(o) = (1 − α) mₒ + α wₒ.
+Consider one person choosing between options. Option o gives the chooser mₒ (ME) and the other person wₒ (WE). The chooser picks to maximize V\_α(o) = (1 − α) mₒ + α wₒ.
 
 **Theorem 6 (the 50/50 theorem).** The following are equivalent:
 
-1. For every pair of options, an option that maximises the joint payoff m + w also maximises V\_α.
+1. For every pair of options, an option that maximizes the joint payoff m + w also maximizes V\_α.
 2. α = 1/2.
 
-*Proof.* (2 ⇒ 1) At α = 1/2, V is half the joint payoff, so the two have the same maximisers.
+*Proof.* (2 ⇒ 1) At α = 1/2, V is half the joint payoff, so the two have the same maximizers.
 
 (1 ⇒ 2) Suppose α < 1/2 (too much ME). Let option A give (m, w) = (0, 1) and option B give (t, 0) with t = 1/(2(1 − α)). Since α < 1/2, t < 1, so A has the larger joint payoff. But V(A) = α < 1/2 = (1 − α)t = V(B), so the chooser takes B and the pair loses 1 − t > 0. Symmetrically, suppose α > 1/2 (too much WE). Let A give (1, 0) and B give (0, t) with t = 1/(2α) < 1. A has the larger joint payoff, but V(A) = 1 − α < 1/2 = αt = V(B), so the chooser gives too much away. Either way (1) fails. ∎
 
@@ -73,7 +73,7 @@ The theorem says precisely what the WEWay Method claims: grabbing and over-givin
 
 **Corollary (ME is WE upside down).** For two people, V\_α(ME, WE) = V\_{1−α}(WE, ME): the WE payoff is unchanged when α is reflected and the roles are swapped. The only weight fixed by this reflection is α = 1/2 (`me_is_we_upside_down`, `balance_point_unique`).
 
-**Corollary (ME is WE).** With n people and α = (n − 1)/n, which gives every person, oneself included, weight 1/n, each person's WE payoff equals the joint payoff divided by n. Every person then wants exactly what the group wants, and every joint-payoff maximiser is a WE equilibrium (`equal_standing_is_average`, `welfare_max_is_stable`). For two people this is again α = 1/2.
+**Corollary (ME is WE).** With n people and α = (n − 1)/n, which gives every person, oneself included, weight 1/n, each person's WE payoff equals the joint payoff divided by n. Every person then wants exactly what the group wants, and every joint-payoff maximizer is a WE equilibrium (`equal_standing_is_average`, `welfare_max_is_stable`). For two people this is again α = 1/2.
 
 **Theorem 11 (mixed weights, a pair).** Let two people hold their own WE weights α₀ and α₁. The best joint outcome is a WE equilibrium in every two-person, two-action game if and only if α₀ = α₁ = 1/2 (`only_fifty_fifty_mixed`). Being at 1/2 on average is not enough: a pair at 3/10 and 7/10 fails (`average_is_not_enough`). The proof uses one game in which a single person decides who holds one unit; every outcome has the same joint total, so every outcome must be stable, and that forces that person's weight to be exactly 1/2.
 
@@ -115,7 +115,7 @@ The 3 D's of digital by Michelle Farkas (Shills) (presented April 3, 2023; see t
 
 **Research gap.** The chooser acts on an estimate ŵₒ of the WE payoff, and the research gap ε ≥ 0 bounds the error: |ŵₒ − wₒ| ≤ ε for every option o. Accessibility and inclusivity (A11y in the 3 D's) require the estimate to count everyone; anyone left out is part of the gap.
 
-**Theorem 7 (research closes the gap).** If the chooser picks x to maximise ½mₒ + ½ŵₒ, then for every option y, m\_y + w\_y ≤ m\_x + w\_x + 2ε. With full research (ε = 0), the 50/50 choice maximises the joint payoff.
+**Theorem 7 (research closes the gap).** If the chooser picks x to maximize ½mₒ + ½ŵₒ, then for every option y, m\_y + w\_y ≤ m\_x + w\_x + 2ε. With full research (ε = 0), the 50/50 choice maximizes the joint payoff.
 
 *Proof.* m\_y + w\_y ≤ m\_y + ŵ\_y + ε ≤ m\_x + ŵ\_x + ε ≤ m\_x + w\_x + 2ε. ∎
 
@@ -133,7 +133,7 @@ The WE Reset™ asks people to expand the circle of those they consider. A natur
 
 **Proposition 2.** The claim fails for symmetric games too. If person 0 receives 4, 1, 5, 8 at the same action pairs and person 1 the mirror image, the only WE equilibrium at α = 0 has joint payoff 16, while at α = 1/4 a WE equilibrium with joint payoff 8 appears (`expand_circle_symmetric_false`).
 
-Both counterexamples occur strictly below the balance point, consistent with Theorem 6: moving α partway toward 1/2 does not guarantee improvement, while at α = 1/2 the best joint outcome is always among the WE equilibria (Section 3). Note that α = 1/2 does not rule out other, worse equilibria; it guarantees that the best one is stable. Characterising the games in which raising α is monotone was left open; for symmetric games it is now settled.
+Both counterexamples occur strictly below the balance point, consistent with Theorem 6: moving α partway toward 1/2 does not guarantee improvement, while at α = 1/2 the best joint outcome is always among the WE equilibria (Section 3). Note that α = 1/2 does not rule out other, worse equilibria; it guarantees that the best one is stable. Characterizing the games in which raising α is monotone was left open; for symmetric games it is now settled.
 
 **Theorem 10 (Expand the Circle in symmetric games).** Take a symmetric 2×2 game in which a person receives a, b, c, d when the action pair (own, other's) is (0,0), (0,1), (1,0), (1,1). Raising α anywhere within \[0, 1/2\] never lowers the worst WE equilibrium's joint payoff if and only if the game is in neither of these families (`expand_circle_symmetric_iff`):
 
@@ -144,17 +144,17 @@ The two families are one family with the actions renamed. In family (I), both pl
 
 ## 7. Spread: Energy Always Finds Its People™
 
-On an n × n grid, a person adopts WE once at least two of their neighbours (left, right, up, down) have.
+On an n × n grid, a person adopts WE once at least two of their neighbors (left, right, up, down) have.
 
 **Theorem 9.** For n ≥ 1, the smallest starting group from which WE reaches everyone has exactly n people.
 
-*Proof sketch.* n people suffice: start on the diagonal. After k rounds everyone within distance k of the diagonal has adopted, because a person at distance k + 1 has two neighbours at distance k. Fewer never suffice: the perimeter of the WE group (the edges leaving it, counting the grid's border) never grows, because each new adopter has at least two edges into the group. The full grid has perimeter 4n, and a starting group of m people has perimeter at most 4m, so m ≥ n. ∎
+*Proof sketch.* n people suffice: start on the diagonal. After k rounds everyone within distance k of the diagonal has adopted, because a person at distance k + 1 has two neighbors at distance k. Fewer never suffice: the perimeter of the WE group (the edges leaving it, counting the grid's border) never grows, because each new adopter has at least two edges into the group. The full grid has perimeter 4n, and a starting group of m people has perimeter at most 4m, so m ≥ n. ∎
 
 The statement is the classical two-dimensional case of smallest percolating sets in bootstrap percolation (the general d-dimensional case is proved by Przykucki and Shelton). It is included because it is the model of Shills' principle Energy Always Finds Its People™: WE spreads from a small group that is placed well, and no smaller group can do it. The full proof is verified in Lean (`energy_finds_its_people_grid`).
 
 ## 8. Machine verification
 
-The results were formalised in Lean 4 with Mathlib, in the style of the formal-conjectures project, in ten files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean, WEWayLetters.lean, WEWayLettersD4.lean, WEWayCircle.lean, WEWayMixed.lean, WEWayRepeated.lean, WEWayCircleGeneral.lean), 108 theorems and lemmas in all, and checked on 2026-11-29 and 2026-11-30. The method, the claims and the notation are the author's; the formal statements and proofs were written with AI assistance (Claude), and the grid proof was completed by an automated proof search working lemma by lemma from a written plan. Every proof was then checked in full by Lean. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
+The results were formalized in Lean 4 with Mathlib, in the style of the formal-conjectures project, in ten files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean, WEWayLetters.lean, WEWayLettersD4.lean, WEWayCircle.lean, WEWayMixed.lean, WEWayRepeated.lean, WEWayCircleGeneral.lean), 108 theorems and lemmas in all, and checked on 2026-11-29 and 2026-11-30. The method, the claims and the notation are the author's; the formal statements and proofs were written with AI assistance (Claude), and the grid proof was completed by an automated proof search working lemma by lemma from a written plan. Every proof was then checked in full by Lean. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
 
 | Result | Lean name | Status |
 | --- | --- | --- |
@@ -198,8 +198,8 @@ The results were formalised in Lean 4 with Mathlib, in the style of the formal-c
 
 Open problems:
 
-1. **Expand the Circle beyond symmetric games.** Theorem 10 settles symmetric 2×2 games. Characterise the asymmetric 2×2 games (failures are common, about one in four random games), and larger games, in which raising α within \[0, 1/2\] never lowers the worst WE equilibrium's joint payoff.
-2. **WE spreading through a network of games.** People on a graph play the cooperate-or-betray game with each neighbour and copy a neighbour who does better. State and prove conditions under which α ≥ 1/2 takes over the graph, or only holds its ground.
+1. **Expand the Circle beyond symmetric games.** Theorem 10 settles symmetric 2×2 games. Characterize the asymmetric 2×2 games (failures are common, about one in four random games), and larger games, in which raising α within \[0, 1/2\] never lowers the worst WE equilibrium's joint payoff.
+2. **WE spreading through a network of games.** People on a graph play the cooperate-or-betray game with each neighbor and copy a neighbor who does better. State and prove conditions under which α ≥ 1/2 takes over the graph, or only holds its ground.
 
 The earlier open problems on mixed weights and on Offer before Ask over time are answered by Theorems 11 to 13.
 
@@ -253,11 +253,11 @@ The same day, the brand account wrote that the method “is founded on the princ
 
 > “Donation alert 🌱 €3,402.72 raised … WE > ME” (@MagicForestLand, Jul 11, 2026, [link](https://x.com/MagicForestLand/status/2075978678853333473))
 
-**Honest gaps.** The claimed first use on November 15, 2023, a LinkedIn post, is Shills' own statement, made in public on Sep 1, 2025. It has not yet been independently verified; finding and archiving that LinkedIn post would close the gap. Shills' Substack (from Jan 13, 2026) and the assessment site (Terms effective Mar 29, 2026) are later and do not reach back to 2023. The full-archive X search found no matching post before Aug 2, 2025, so 2023 and 2024 rest on Shills' own timeline and the LinkedIn posts. X search also misses some posts, so the counts are a floor, not a total. The posts show that the method was named and practised in public on these dates. They are not evidence that the theorems hold for real people; that is what the study design is for.
+**Honest gaps.** The claimed first use on November 15, 2023, a LinkedIn post, is Shills' own statement, made in public on Sep 1, 2025. It has not yet been independently verified; finding and archiving that LinkedIn post would close the gap. Shills' Substack (from Jan 13, 2026) and the assessment site (Terms effective Mar 29, 2026) are later and do not reach back to 2023. The full-archive X search found no matching post before Aug 2, 2025, so 2023 and 2024 rest on Shills' own timeline and the LinkedIn posts. X search also misses some posts, so the counts are a floor, not a total. The posts show that the method was named and practiced in public on these dates. They are not evidence that the theorems hold for real people; that is what the study design is for.
 
 ## Acknowledgements and use of AI tools
 
-The WEWay Method, its claims, its notation, the sign and the drawings are the original work of Michelle Farkas (Shills). The formal statements and Lean proofs were written with AI assistance (Claude, by Anthropic), and the grid theorem was completed by an automated proof search; every proof was then checked by the Lean 4 kernel. Game theory and bootstrap percolation are used here as tools to formalise the method, not as its source.
+The WEWay Method, its claims, its notation, the sign and the drawings are the original work of Michelle Farkas (Shills). The formal statements and Lean proofs were written with AI assistance (Claude, by Anthropic), and the grid theorem was completed by an automated proof search; every proof was then checked by the Lean 4 kernel. Game theory and bootstrap percolation are used here as tools to formalize the method, not as its source.
 
 ## References
 
