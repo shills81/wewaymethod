@@ -2,19 +2,19 @@
 
 **Michelle Farkas (Shills)**
 
-Version 1.0 · November 30, 2026
+Version 1.1 · November 30, 2026
 
 *The WEWay Method is the original work of Michelle Farkas (Shills). This paper has not been peer reviewed. Every theorem is machine-checked in Lean 4; the Lean files are in the [lean/](../lean/) folder of [github.com/shills81/wewaymethod](https://github.com/shills81/wewaymethod).*
 
 ## Abstract
 
-The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximizes (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximizes the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behavior is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. We then answer three questions the method raised: mixed weights (every person must reach the balance point; an average of 1/2 is not enough), Offer before Ask over many rounds (an exact patience threshold in both patience and WE weight, which falls as WE rises), and exactly which symmetric games Expand the Circle always helps. For every two-person game we prove that as WE grows each choice turns from ME to WE at most once and never back. All results, 108 theorems and lemmas in all, are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is being planned.
+The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximizes (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximizes the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behavior is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. We then answer three questions the method raised: mixed weights (every person must reach the balance point; an average of 1/2 is not enough), Offer before Ask over many rounds (an exact patience threshold in both patience and WE weight, which falls as WE rises), and exactly which symmetric games Expand the Circle always helps. For every two-person game we prove that as WE grows each choice turns from ME to WE at most once and never back. We also prove that the WE weight is the altruism weight of game theory: with a = α/(1 − α), the two models rank every outcome the same way and have the same stable outcomes, and a person is an altruist exactly when their WE weight is positive. All results, 126 theorems and lemmas in all, are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is being planned.
 
 ## 1. Introduction
 
 The WE Way™ begins with one question, What's in it for WE?™, and one principle, WE > ME™: before speaking, creating or deciding, a person asks what benefits the group as well as themselves. Michelle Farkas (Shills) developed the method through practice between 2018 and 2022, presented it in public as a product cycle in 2023 (the "3 D's of digital": Design, Develop, Deliver, with customer research at every stage; see the Appendix), and has taught it since through the WE Reset™ and The WE Way™ Leadership Assessment.
 
-This paper asks what the method looks like as mathematics. We model "how much WE" as a single number, the WE weight α, and study games in which each person maximizes a WE payoff. The paper makes seven contributions:
+This paper asks what the method looks like as mathematics. We model "how much WE" as a single number, the WE weight α, and study games in which each person maximizes a WE payoff. The paper makes eight contributions:
 
 1. **The 50/50 theorem (Section 3).** α = 1/2 is the unique WE weight at which a person's choice always maximizes the joint payoff. This is the formal content of the method's central claim that too much ME and too much WE both fail.
 2. **A master threshold (Section 4).** One inequality governs when WE behavior is stable, whether the deciding quantity is the WE weight, patience, or a group's return on shared effort.
@@ -22,7 +22,8 @@ This paper asks what the method looks like as mathematics. We model "how much WE
 4. **Limits (Section 6).** Raising α below 1/2 can make the worst stable outcome worse, even in symmetric games, so the method's balance point matters. For symmetric games we characterize exactly when it cannot (Theorem 10).
 5. **Spread (Section 7).** On a grid, exactly n people are needed for WE to reach everyone: Energy Always Finds Its People™.
 6. **ME is WE, as letters (Section 2).** Drawn as letters, ME flipped across the 50/50 line is WE, E on E and W on M. Under the turns and flips of a square, M, W, Σ and its mirror are one shape, and which other letters fit depends on the handwriting.
-7. **Machine verification (Section 8).** Every result is checked in Lean 4.
+7. **WE is α (Section 2).** The WE weight is the altruism weight used in game theory, in other coordinates: the two models have the same preferences and the same stable outcomes in every game, and you cannot be an altruist without WE (Theorem 14).
+8. **Machine verification (Section 8).** Every result is checked in Lean 4.
 
 Sections 3 and 4 also extend the 50/50 theorem and the shared-pot threshold to people with different weights (Theorems 11 and 12), and give the exact patience threshold for Offer before Ask over many rounds (Theorem 13).
 
@@ -41,6 +42,14 @@ For two people this is W = (1 − α)·ME + α·WE, where ME is one's own payoff
 **WE equilibrium.** An outcome is a WE equilibrium if no person can raise their own WE payoff by changing only their own action. This is a Nash equilibrium of the game with payoffs Wᵢ.
 
 **Joint payoff.** The joint payoff (welfare) of an outcome is the sum of all ME payoffs.
+
+**WE is α: the WE weight is the altruism weight (Theorem 14).** Game theory already models altruism by adding a weight a on other people's payoffs to a person's own: A = uᵢ + a·(others) (Ledyard 1995). Chen, de Keijzer, Kempe and Schäfer (2014) write the same thing as (1 − β)·own + β·group total. The WE payoff is this model in other coordinates. For α < 1,
+
+```math
+W_i \;=\; (1-\alpha)\,\Bigl(u_i + \tfrac{\alpha}{1-\alpha}\,\bar u_{-i}\Bigr), \qquad a = \frac{\alpha}{1-\alpha}, \qquad \alpha = \frac{a}{1+a},
+```
+
+where ū₋ᵢ is the average payoff of the others. Because 1 − α > 0, every person ranks every pair of outcomes the same way in both models, so in every game, with any number of people, the WE equilibria at weight α are exactly the altruistic equilibria at weight a (`same_stable`, `same_stable_alt`). The two conversions undo each other (`toWE_toAlt`, `toAlt_toWE`), more WE always means more altruism and the other way round (`more_we_more_altruism`, `more_altruism_more_we`), pure ME is no altruism (`pure_me_is_selfish`), and a person is an altruist exactly when their WE weight is positive: you cannot be an altruist without WE (`no_altruism_without_we`). The 50/50 point α = 1/2 is altruism weight a = 1, the fully altruistic end (β = 1) of the scale of Chen et al. in a two-person game (`fifty_fifty_is_full_altruism`, `we_half_eq_ckks_one`). The models differ in one place only: pure WE (α = 1), which ignores one's own payoff entirely, matches no altruism weight, since altruism always keeps one's own payoff in (`pure_we_has_no_altruism_weight`). Every result in this paper about α can therefore be read as a result about altruism, and results from the altruism literature carry over to the WE weight. In a group, Ledyard's per-person weight on the sum of the others is a/(n − 1).
 
 **Notation.** Shills writes the method's aggregation as a single Σ formed from the letters themselves: turning the M and W of ME and WE on their sides gives Σ, and stacking WE above Σ above ME reads as the sum from ME up to WE. The WE payoff above is exactly such a sum.
 
@@ -70,6 +79,8 @@ Consider one person choosing between options. Option o gives the chooser mₒ (M
 (1 ⇒ 2) Suppose α < 1/2 (too much ME). Let option A give (m, w) = (0, 1) and option B give (t, 0) with t = 1/(2(1 − α)). Since α < 1/2, t < 1, so A has the larger joint payoff. But V(A) = α < 1/2 = (1 − α)t = V(B), so the chooser takes B and the pair loses 1 − t > 0. Symmetrically, suppose α > 1/2 (too much WE). Let A give (1, 0) and B give (0, t) with t = 1/(2α) < 1. A has the larger joint payoff, but V(A) = 1 − α < 1/2 = αt = V(B), so the chooser gives too much away. Either way (1) fails. ∎
 
 The theorem says precisely what the WEWay Method claims: grabbing and over-giving are both failures, and equal standing between ME and WE is the only weight that never fails. It is verified in Lean as `only_fifty_fifty`.
+
+In altruism coordinates (Theorem 14), α = 1/2 is a = 1, and that a fully altruistic person in a two-person game ranks outcomes by the group total is standard in the altruism literature; this is the direction (2 ⇒ 1). What Theorem 6 adds is the converse, stated and verified here: no other weight has this property, with explicit cases that fail on each side.
 
 **Corollary (ME is WE upside down).** For two people, V\_α(ME, WE) = V\_{1−α}(WE, ME): the WE payoff is unchanged when α is reflected and the roles are swapped. The only weight fixed by this reflection is α = 1/2 (`me_is_we_upside_down`, `balance_point_unique`).
 
@@ -154,11 +165,14 @@ The statement is the classical two-dimensional case of smallest percolating sets
 
 ## 8. Machine verification
 
-The results were formalized in Lean 4 with Mathlib, in the style of the formal-conjectures project, in ten files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean, WEWayLetters.lean, WEWayLettersD4.lean, WEWayCircle.lean, WEWayMixed.lean, WEWayRepeated.lean, WEWayCircleGeneral.lean), 108 theorems and lemmas in all, and checked on 2026-11-29 and 2026-11-30. The method, the claims and the notation are the author's; the formal statements and proofs were written with AI assistance (Claude), and the grid proof was completed by an automated proof search working lemma by lemma from a written plan. Every proof was then checked in full by Lean. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
+The results were formalized in Lean 4 with Mathlib, in the style of the formal-conjectures project, in eleven files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean, WEWayLetters.lean, WEWayLettersD4.lean, WEWayCircle.lean, WEWayMixed.lean, WEWayRepeated.lean, WEWayCircleGeneral.lean, WEWayAltruism.lean), 126 theorems and lemmas in all, and checked on 2026-11-29 and 2026-11-30. The method, the claims and the notation are the author's; the formal statements and proofs were written with AI assistance (Claude), and the grid proof was completed by an automated proof search working lemma by lemma from a written plan. Every proof was then checked in full by Lean. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
 
 | Result | Lean name | Status |
 | --- | --- | --- |
 | Theorem 6, the 50/50 theorem | `only_fifty_fifty` | Verified |
+| Theorem 14, WE is α: same stable outcomes as altruism | `same_stable`, `same_stable_alt` | Verified |
+| Theorem 14, no altruism without WE | `no_altruism_without_we` | Verified |
+| Theorem 14, 50/50 is full altruism | `fifty_fifty_is_full_altruism` | Verified |
 | ME is WE upside down | `me_is_we_upside_down` | Verified |
 | Unique balance point | `balance_point_unique` | Verified |
 | Theorem 1, cooperation threshold | `pd_cooperation_stable_iff` | Verified |
@@ -263,6 +277,7 @@ The WEWay Method, its claims, its notation, the sign and the drawings are the or
 
 - R. Axelrod, *The Evolution of Cooperation*, Basic Books, New York, 1984.
 - P.-A. Chen, B. de Keijzer, D. Kempe, G. Schäfer, "Altruism and its impact on the price of anarchy", *ACM Transactions on Economics and Computation* 2(4), 2014.
+- J. O. Ledyard, "Public goods: a survey of experimental research", in J. H. Kagel, A. E. Roth (eds.), *The Handbook of Experimental Economics*, Princeton University Press, 1995, 111–194.
 - J. W. Friedman, "A non-cooperative equilibrium for supergames", *Review of Economic Studies* 38(1), 1–12, 1971.
 - M. Przykucki, T. Shelton, "Smallest percolating sets in bootstrap percolation on grids", *Electronic Journal of Combinatorics* 27(4), P4.34, 2020. [arXiv:1907.01940](https://arxiv.org/abs/1907.01940)
 - L. de Moura, S. Ullrich, "The Lean 4 theorem prover and programming language", in *Automated Deduction – CADE 28*, LNCS 12699, Springer, 2021, 625–635. [doi:10.1007/978-3-030-79876-5\_37](https://doi.org/10.1007/978-3-030-79876-5_37)
@@ -273,4 +288,4 @@ The WEWay Method, its claims, its notation, the sign and the drawings are the or
 
 The text, figures and hand drawings of this paper are licensed under [CC BY 4.0](../LICENSE-CC-BY-4.0.txt); the Lean files are licensed under [Apache 2.0](../LICENSE-APACHE-2.0.txt). The WE Way™, WE > ME™, What's in it for WE?™, Turn ME into WE™, WE before ME™, WE Reset™ and Energy Always Finds Its People™ are unregistered trademarks of Michelle Farkas (Shills); see [TRADEMARKS.md](../TRADEMARKS.md).
 
-Please cite as: Michelle Farkas (Shills), *The WEWay Method: a formal model of ME and WE*, version 1.0, November 30, 2026. https://github.com/shills81/wewaymethod
+Please cite as: Michelle Farkas (Shills), *The WEWay Method: a formal model of ME and WE*, version 1.1, November 30, 2026. https://github.com/shills81/wewaymethod

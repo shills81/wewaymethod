@@ -5,7 +5,7 @@ WE > ME™, The WE Way™ and Turn ME into WE™ are trademarks; used here exact
 WE is α: the WE weight and the altruism weight are the same thing.
 
 Game theorists model altruism by adding a weight `a` on other people's payoffs to a person's
-own payoff: `Alt a = ME + a · WE-part` (Ledyard 1997; Chen, de Keijzer, Kempe and Schäfer
+own payoff: `Alt a = ME + a · WE-part` (Ledyard 1995; Chen, de Keijzer, Kempe and Schäfer
 2014 write the same thing as `(1 − β)·own + β·group total`). The WEWay Method writes
 `(1 − α)·ME + α·WE`. This file proves the two are one model in two coordinates:
 
