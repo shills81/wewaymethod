@@ -25,7 +25,9 @@ own payoff: `Alt a = ME + a · WE-part` (Ledyard 1995; Chen, de Keijzer, Kempe a
 `m` is a person's own (ME) payoff and `o` is what they count for others (the WE part: the
 other person's payoff in a two-person game, or the average of the others in a group).
 
-Status: written 2026-11-30, waiting to be checked in Lean.
+Status: verified 2026-11-30. Compiles in Lean 4.33.1 with Mathlib (formal-conjectures, full
+header); every theorem depends only on the standard axioms (propext, Classical.choice,
+Quot.sound); no sorry.
 -/
 module
 
