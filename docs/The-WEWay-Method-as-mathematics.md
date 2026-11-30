@@ -22,7 +22,7 @@ These are the parts that have a mathematical shape, and what each could become:
 
 | Your idea | What it says | Math it maps to |
 | --- | --- | --- |
-| What's in it for WE?® / WE > ME™ | Judge a choice by what it does for everyone, not just me | A utility that weights others' good by α, with α ≥ 1/2 |
+| What's in it for WE?™ / WE > ME™ | Judge a choice by what it does for everyone, not just me | A utility that weights others' good by α, with α ≥ 1/2 |
 | WE before ME™ | Others' needs come first, without erasing the self | Same weight; α = 1 is pure selflessness, 1/2 is equal standing |
 | Expand the Circle (Reset step 3) | Ask who else is affected and include them | Each person has a circle C of people they count; the circle grows |
 | WE grows one person at a time | The circle grows by one each step | A dynamic on a network, one new person per round |
@@ -274,7 +274,7 @@ A record compiled on 2026-11-29 lists 61 dated public X posts by Shills that nam
 
 > Definition of What’s in it for WE? An empathy first framework that requires asking: “What’s in it for the other party?” before making a request. ([link](https://x.com/Shills_81/status/1962559396900229293))
 
-**First public uses on X:** lift each other up on Nov 28, 2024 ([link](https://x.com/Shills_81/status/1862250102309499255)); What’s in it for WE?® and Turn ME into WE™ on Aug 2, 2025 ([link](https://x.com/Shills_81/status/1951712336861184055)); The WE Way™ on Jan 19, 2026 ([link](https://x.com/Shills_81/status/2013281587626963404)); WE > ME™ on Jan 27, 2026 ([link](https://x.com/Shills_81/status/2016195671297011972)).
+**First public uses on X:** lift each other up on Nov 28, 2024 ([link](https://x.com/Shills_81/status/1862250102309499255)); What’s in it for WE?™ and Turn ME into WE™ on Aug 2, 2025 ([link](https://x.com/Shills_81/status/1951712336861184055)); The WE Way™ on Jan 19, 2026 ([link](https://x.com/Shills_81/status/2013281587626963404)); WE > ME™ on Jan 27, 2026 ([link](https://x.com/Shills_81/status/2016195671297011972)).
 
 **LinkedIn (about a year before Nov 29, 2026; exact date pending):** “"What's in it for WE?” theory focuses on prioritizing others' benefits first. “Flip ME into WE”, for a culture of cooperation, empathy, and shared success.” “Flip ME into WE” is an early form of Turn ME into WE™.
 

@@ -12,16 +12,17 @@ The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 an
 
 ## 1. Introduction
 
-The WE Way™ begins with one question, What's in it for WE?®, and one principle, WE > ME™: before speaking, creating or deciding, a person asks what benefits the group as well as themselves. Michelle Farkas (Shills) developed the method through practice between 2018 and 2022, presented it in public as a product cycle in 2023 (the "3 D's of digital": Design, Develop, Deliver, with customer research at every stage; see the Appendix), and has taught it since through the WE Reset™ and The WE Way™ Leadership Assessment.
+The WE Way™ begins with one question, What's in it for WE?™, and one principle, WE > ME™: before speaking, creating or deciding, a person asks what benefits the group as well as themselves. Michelle Farkas (Shills) developed the method through practice between 2018 and 2022, presented it in public as a product cycle in 2023 (the "3 D's of digital": Design, Develop, Deliver, with customer research at every stage; see the Appendix), and has taught it since through the WE Reset™ and The WE Way™ Leadership Assessment.
 
-This paper asks what the method looks like as mathematics. We model "how much WE" as a single number, the WE weight α, and study games in which each person maximises a WE payoff. The paper makes six contributions:
+This paper asks what the method looks like as mathematics. We model "how much WE" as a single number, the WE weight α, and study games in which each person maximises a WE payoff. The paper makes seven contributions:
 
 1. **The 50/50 theorem (Section 3).** α = 1/2 is the unique WE weight at which a person's choice always maximises the joint payoff. This is the formal content of the method's central claim that too much ME and too much WE both fail.
 2. **A master threshold (Section 4).** One inequality governs when WE behaviour is stable, whether the deciding quantity is the WE weight, patience, or a group's return on shared effort.
 3. **Listening (Section 5).** From Shills' 3 D's of digital: when what WE needs must be learned, the 50/50 split needs research to work, and research on every pass of the 3 D's loop drives the loss to zero.
 4. **Limits (Section 6).** Raising α below 1/2 can make the worst stable outcome worse, even in symmetric games, so the method's balance point matters. For symmetric games we characterise exactly when it cannot (Theorem 10).
 5. **Spread (Section 7).** On a grid, exactly n people are needed for WE to reach everyone: Energy Always Finds Its People™.
-6. **Machine verification (Section 8).** Every result is checked in Lean 4.
+6. **ME is WE, as letters (Section 2).** Drawn as letters, ME flipped across the 50/50 line is WE, E on E and W on M. Under the turns and flips of a square, M, W, Σ and its mirror are one shape, and which other letters fit depends on the handwriting.
+7. **Machine verification (Section 8).** Every result is checked in Lean 4.
 
 Sections 3 and 4 also extend the 50/50 theorem and the shared-pot threshold to people with different weights (Theorems 11 and 12), and give the exact patience threshold for Offer before Ask over many rounds (Theorem 13).
 
@@ -50,6 +51,10 @@ For two people this is W = (1 − α)·ME + α·WE, where ME is one's own payoff
 **The sign of The WE Way™ math (created by Michelle Farkas (Shills), 11/29/2026).** Two sigmas with one vertical bar between them; the first is drawn mirrored, and the second is turned inward to face the bar. It reads as ME's sum and WE's sum on either side of a single line, the balance point α = 1/2 (Theorem 6). Unicode has no mirrored sigma, so the sign is shown as a drawing, not typed. It is notation and a symbol for the method; the proofs are the theorems below.
 
 ![The sign of The WE Way™ math, hand-drawn by Michelle Farkas (Shills), 11/29/2026. A mirrored sigma (like a 3) and a Σ back to back at the bar.](../images/sign-as-drawn.png)
+
+**ME is WE upside down, as letters (Michelle Farkas (Shills), 11/29/2026).** Draw the letters in block style on a grid of height 2 as straight strokes: M goes up the left side, down to the middle, up, and down the right side; W uses the same corners in mirrored order; E is a spine with a top, middle and bottom bar. Flipping the picture top to bottom across the middle line y = 1 turns M into W and E into itself, so it turns the word ME into the word WE, and WE back into ME. The flip keeps every distance and leaves the middle line fixed point by point, so ME and WE are the same picture, mirrored, and the mirror is the 50/50 line of Theorem 6 (`me_upside_down_is_we`, `we_upside_down_is_me`). This holds in the model; other fonts draw M and W differently.
+
+A second letters file, by the same author, extends this to every turn and flip of the square: E on E and W on M across the 50/50 line, Σ turned a quarter turn is W (the other way, M), and E turned a quarter turn is the three-pronged square W. It also proves where the fit depends on the handwriting (a block E never becomes the pointed W). The two letters files hold 8 and 16 verified theorems (WEWayLetters.lean, WEWayLettersD4.lean).
 
 ## 3. Main result: only the 50/50 split works
 
@@ -149,7 +154,7 @@ The statement is the classical two-dimensional case of smallest percolating sets
 
 ## 8. Machine verification
 
-The results were formalised in Lean 4 with Mathlib, in the style of the formal-conjectures project, in ten files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean, WEWayLetters.lean, WEWayLettersD4.lean, WEWayCircle.lean, WEWayMixed.lean, WEWayRepeated.lean, WEWayCircleGeneral.lean), 108 theorems and lemmas in all, and checked on 2026-11-29 and 2026-11-30. The grid proof was completed by an automated proof search working lemma by lemma from a written plan, then checked in full. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
+The results were formalised in Lean 4 with Mathlib, in the style of the formal-conjectures project, in ten files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean, WEWayLetters.lean, WEWayLettersD4.lean, WEWayCircle.lean, WEWayMixed.lean, WEWayRepeated.lean, WEWayCircleGeneral.lean), 108 theorems and lemmas in all, and checked on 2026-11-29 and 2026-11-30. The method, the claims and the notation are the author's; the formal statements and proofs were written with AI assistance (Claude), and the grid proof was completed by an automated proof search working lemma by lemma from a written plan. Every proof was then checked in full by Lean. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
 
 | Result | Lean name | Status |
 | --- | --- | --- |
@@ -200,7 +205,14 @@ The earlier open problems on mixed weights and on Offer before Ask over time are
 
 ## Appendix: public record
 
-Michelle Farkas (Shills) has named and explained the method in public since 2023. A record compiled on 2026-11-29 lists 61 dated public X posts by Shills that name the method, from Nov 28, 2024 to Nov 16, 2026, plus 22 posts by supporters, each with a link. We re-checked 13 of the quotes against the live posts on Nov 29, 2026, and all 13 matched. We could not open X from our own environment. Items marked *(live-checked)* rest on that re-check; the others rest on that record's archive search.
+Michelle Farkas (Shills) has named and explained the method in public since 2023. A record compiled on 2026-11-29 lists 61 dated public X posts by Shills that name the method, from Nov 28, 2024 to Nov 16, 2026, plus 22 posts by supporters, each with a link. Its compiler re-checked 13 of the quotes against the live posts on Nov 29, 2026, and all 13 matched. We could not open X from our own environment. Items marked *(live-checked)* rest on that re-check; the others rest on that record's archive search.
+
+*A second X record, compiled on Nov 29, 2026 from X's own full-archive search,* lists 101 matching posts: 97 by @Shills\_81 and 4 by @whatsinitforwe, from Aug 2, 2025 to Nov 26, 2026. Each post's time was checked against the time encoded in its ID. It adds four findings:
+
+- No matching @Shills\_81 post exists before Aug 2, 2025; the account was created Mar 25, 2024. @whatsinitforwe was created on Aug 3, 2025. The retired account @ChillwShills returned no posts, so the Oct 7, 2024 bio update in Shills' own public timeline ([Sep 1, 2025](https://x.com/Shills_81/status/1962559393880257007)) could not be checked.
+- The first tagline of @whatsinitforwe was “Flip ME, into WE.” ([Aug 3, 2025](https://x.com/whatsinitforwe/status/1952050159690317930)). It was changed to “Turn ME, into WE.” on [Sep 1, 2025](https://x.com/whatsinitforwe/status/1962571983373181203).
+- The first matching post of all is Turn ME into WE™ in words: “Go out and find a chance to turn “ME” into “WE” today!” ([Aug 2, 2025](https://x.com/Shills_81/status/1951659642112635054)).
+- The WE Way app was built in public in January 2026: “shell app has been created” ([Jan 6, 2026](https://x.com/Shills_81/status/2008684732201267437)), “4 areas built within the app” ([Jan 9, 2026](https://x.com/whatsinitforwe/status/2009785806043467898)), and beta testing ([Jan 10, 2026](https://x.com/whatsinitforwe/status/2009989346418667828)).
 
 **Earliest verified, dated evidence: the 3 D's of digital, March 31, 2023** *(checked by us)*. A public LinkedIn post by Shills, posted on March 31, 2023 at 18:00 UTC (the date is encoded in the post's link), announces “my concept for the "3 D's of Digital: Design\_Develop\_Deliver"” with “DATA is at the center of everything that we do”, to be presented at the Mortgage Bankers Association's annual Technology Solutions conference in Silicon Valley (#MBATECH23) on Monday, April 3, 2023. A senior federal housing official replied that it “was such a great session”. ([linkedin.com/feed/update/urn:li:activity:7047628671959920641](https://www.linkedin.com/feed/update/urn:li:activity:7047628671959920641/)) The post is marked as edited, so the wording could have changed after posting; the date and the talk are fixed by the link and the conference. This is the earlier form of the method that the behavioral layer (research at every stage, the 3 D's loop) is built from.
 
@@ -210,16 +222,28 @@ Michelle Farkas (Shills) has named and explained the method in public since 2023
 
 The same day, the brand account wrote that the method “is founded on the principle that true success is achieved by prioritizing the benefits to others before seeking personal gain” *(live-checked)* ([x.com/whatsinitforwe/status/1962572148809105685](https://x.com/whatsinitforwe/status/1962572148809105685)).
 
-**LinkedIn, exact date pending.** A public LinkedIn post by Shills, shown as “1yr” old on Nov 29, 2026 (so roughly between late 2024 and late 2025), reads: “"What's in it for WE?” theory focuses on prioritizing others' benefits first. “Flip ME into WE”, for a culture of cooperation, empathy, and shared success.” It also says “Years of refining my methods to help others succeed”. “Flip ME into WE” is an early form of Turn ME into WE™. The post's link and exact date are still to be recorded.
+**LinkedIn, August 9, 2025.** A public LinkedIn post by Shills, posted on August 9, 2025 at 02:42 UTC (August 8 in US time zones; the date is encoded in the post's link, checked by us), reads: “"What's in it for WE?” theory focuses on prioritizing others' benefits first. “Flip ME into WE”, for a culture of cooperation, empathy, and shared success.” It also says “Years of refining my methods to help others succeed”. “Flip ME into WE” is an early form of Turn ME into WE™. ([linkedin.com/feed/update/urn:li:activity:7359776062559440896](https://www.linkedin.com/feed/update/urn:li:activity:7359776062559440896/))
 
 **First public uses of each term on X:**
 
 | Term | First seen | Post |
 | --- | --- | --- |
 | Lift each other up | Nov 28, 2024 | [link](https://x.com/Shills_81/status/1862250102309499255) |
-| What’s in it for WE?® and Turn ME into WE™ | Aug 2, 2025 | [link](https://x.com/Shills_81/status/1951712336861184055) |
+| What’s in it for WE?™ and Turn ME into WE™ | Aug 2, 2025 | [link](https://x.com/Shills_81/status/1951712336861184055) |
+| Flip ME, into WE (first tagline, later Turn ME into WE™) | Aug 3, 2025 | [link](https://x.com/whatsinitforwe/status/1952050159690317930) |
 | The WE Way™ | Jan 19, 2026 | [link](https://x.com/Shills_81/status/2013281587626963404) |
 | WE > ME™ | Jan 27, 2026 | [link](https://x.com/Shills_81/status/2016195671297011972) |
+| WE before ME™ (first on X; first anywhere: Substack, Apr 23, 2026) | Apr 28, 2026 | [link](https://x.com/Shills_81/status/2049231261298774063) |
+
+**X, Substack and website, oldest first** *(checked by us, Nov 29, 2026)*. We opened each page below directly, except the X post (see its row). Substack dates are the publish times in the newsletter's own feed. Shills' Substack has five posts, the first on Jan 13, 2026.
+
+| Date | Source | What it shows |
+| --- | --- | --- |
+| Sep 1, 2025, 16:53 UTC | X, [@Shills\_81 post](https://x.com/shills_81/status/1962559389363249597) | Shills' trademark white paper post on What's in it for WE?, the one her Jan 13, 2026 Substack post links to. The date and time are worked out from the post's ID number, which encodes when it was posted. We could not open X from our environment, so the post's wording is not checked here. |
+| Jan 13, 2026 | Substack, [What's in it for WE](https://shills81.substack.com/p/whats-in-it-for-we) | Opens “Turn ME, into WE. What's in it for WE?” and calls it “a community first idea I'm building in public”. Points to @whatsinitforwe as where the question “first started living out loud”, and to Shills' Sep 1, 2025 X post on the trademark white paper. Says an app is coming. |
+| Mar 29, 2026 | [WEWayAssessment.com Terms of Use](https://wewayassessment.com/terms.html) (effective date) | Names Michelle Farkas (“Shills”) as creator of the WE Way™ framework and lists WE Way, WE > ME, Turn ME into WE, WE Reset and What's in it for WE? as her marks. The live [assessment site](https://wewayassessment.com/) also quotes “WE before ME doesn't erase individuality. It amplifies it.” (undated). |
+| Apr 17, 2026 | Third party: [cogprosthetics, “Nobody is Teaching This.... Yet”](https://cogprosthetics.com/2026/04/17/nobody-is-teaching-this-yet/) | Recap of an X Spaces episode with Shills; names wewayassessment.com as her site and “the we way™”. |
+| Apr 23, 2026 | Substack, [The Quiet Years](https://shills81.substack.com/p/the-quiet-years) | Says the four words What's in it for WE? “grew into The WE Way. They grew into WE > ME”, and that “WE before ME is not a moral stance. It is a structural upgrade.” Earliest dated use of WE before ME™ we found. |
 
 **What supporters said** *(all live-checked)*:
 
@@ -229,7 +253,11 @@ The same day, the brand account wrote that the method “is founded on the princ
 
 > “Donation alert 🌱 €3,402.72 raised … WE > ME” (@MagicForestLand, Jul 11, 2026, [link](https://x.com/MagicForestLand/status/2075978678853333473))
 
-**Honest gaps.** The claimed first use on November 15, 2023, a LinkedIn post, is Shills' own statement, made in public on Sep 1, 2025. It has not yet been independently verified; finding and archiving that LinkedIn post would close the gap. X search also misses some posts, so the counts are a floor, not a total. The posts show that the method was named and practised in public on these dates. They are not evidence that the theorems hold for real people; that is what the study design is for.
+**Honest gaps.** The claimed first use on November 15, 2023, a LinkedIn post, is Shills' own statement, made in public on Sep 1, 2025. It has not yet been independently verified; finding and archiving that LinkedIn post would close the gap. Shills' Substack (from Jan 13, 2026) and the assessment site (Terms effective Mar 29, 2026) are later and do not reach back to 2023. The full-archive X search found no matching post before Aug 2, 2025, so 2023 and 2024 rest on Shills' own timeline and the LinkedIn posts. X search also misses some posts, so the counts are a floor, not a total. The posts show that the method was named and practised in public on these dates. They are not evidence that the theorems hold for real people; that is what the study design is for.
+
+## Acknowledgements and use of AI tools
+
+The WEWay Method, its claims, its notation, the sign and the drawings are the original work of Michelle Farkas (Shills). The formal statements and Lean proofs were written with AI assistance (Claude, by Anthropic), and the grid theorem was completed by an automated proof search; every proof was then checked by the Lean 4 kernel. Game theory and bootstrap percolation are used here as tools to formalise the method, not as its source.
 
 ## References
 
@@ -243,6 +271,6 @@ The same day, the brand account wrote that the method “is founded on the princ
 
 ## License and citation
 
-The text, figures and hand drawings of this paper are licensed under [CC BY 4.0](../LICENSE-CC-BY-4.0.txt); the Lean files are licensed under [Apache 2.0](../LICENSE-APACHE-2.0.txt). The WE Way™, WE > ME™, What's in it for WE?®, Turn ME into WE™, WE before ME™, WE Reset™ and Energy Always Finds Its People™ are marks of Michelle Farkas (Shills); see [TRADEMARKS.md](../TRADEMARKS.md).
+The text, figures and hand drawings of this paper are licensed under [CC BY 4.0](../LICENSE-CC-BY-4.0.txt); the Lean files are licensed under [Apache 2.0](../LICENSE-APACHE-2.0.txt). The WE Way™, WE > ME™, What's in it for WE?™, Turn ME into WE™, WE before ME™, WE Reset™ and Energy Always Finds Its People™ are unregistered trademarks of Michelle Farkas (Shills); see [TRADEMARKS.md](../TRADEMARKS.md).
 
 Please cite as: Michelle Farkas (Shills), *The WEWay Method: a formal model of ME and WE*, version 1.0, November 30, 2026. https://github.com/shills81/wewaymethod
