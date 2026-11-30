@@ -5,7 +5,7 @@ $ErrorActionPreference = "Stop"
 $Here = $PSScriptRoot
 $Work = if ($env:WORK) { $env:WORK } else { Join-Path $Here ".verify" }
 $Ref = if ($env:FC_REF) { $env:FC_REF } else { "main" }
-$Modules = "WEWayGrid","WEWayMethod","WEWayMaster","WEWay3Ds","WEWayLetters","WEWayLettersD4"
+$Modules = "WEWayGrid","WEWayMethod","WEWayMaster","WEWay3Ds","WEWayLetters","WEWayLettersD4","WEWayCircle","WEWayMixed","WEWayRepeated"
 $Fc = Join-Path $Work "formal-conjectures"
 if (-not (Test-Path (Join-Path $Fc ".git"))) {
   New-Item -ItemType Directory -Force -Path $Work | Out-Null

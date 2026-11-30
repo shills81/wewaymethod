@@ -6,7 +6,7 @@ Nov 29, 2026 · @Shills
 
 ## Abstract
 
-The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximises (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximises the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behaviour is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. All results, 68 theorems and lemmas in all, are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is being planned.
+The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximises (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximises the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behaviour is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. We then answer three questions the method raised: mixed weights (every person must reach the balance point; an average of 1/2 is not enough), Offer before Ask over many rounds (an exact patience threshold in both patience and WE weight, which falls as WE rises), and exactly which symmetric games Expand the Circle always helps. All results, 101 theorems and lemmas in all, are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is being planned.
 
 ## 1. Introduction
 
@@ -17,9 +17,11 @@ This paper asks what the method looks like as mathematics. We model "how much WE
 1. **The 50/50 theorem (Section 3).** α = 1/2 is the unique WE weight at which a person's choice always maximises the joint payoff. This is the formal content of the method's central claim that too much ME and too much WE both fail.
 2. **A master threshold (Section 4).** One inequality governs when WE behaviour is stable, whether the deciding quantity is the WE weight, patience, or a group's return on shared effort.
 3. **Listening (Section 5).** From Shills' 3 D's of digital: when what WE needs must be learned, the 50/50 split needs research to work, and research on every pass of the 3 D's loop drives the loss to zero.
-4. **Limits (Section 6).** Raising α below 1/2 can make the worst stable outcome worse, even in symmetric games, so the method's balance point matters.
+4. **Limits (Section 6).** Raising α below 1/2 can make the worst stable outcome worse, even in symmetric games, so the method's balance point matters. For symmetric games we characterise exactly when it cannot (Theorem 10).
 5. **Spread (Section 7).** On a grid, exactly n people are needed for WE to reach everyone: Energy Always Finds Its People™.
 6. **Machine verification (Section 8).** Every result is checked in Lean 4.
+
+Sections 3 and 4 also extend the 50/50 theorem and the shared-pot threshold to people with different weights (Theorems 11 and 12), and give the exact patience threshold for Offer before Ask over many rounds (Theorem 13).
 
 The results are elementary in technique. Their value is in stating the method's claims precisely enough that they can be proved, refuted, and verified.
 
@@ -66,6 +68,8 @@ The theorem says precisely what the WEWay Method claims: grabbing and over-givin
 
 **Corollary (ME is WE).** With n people and α = (n − 1)/n, which gives every person, oneself included, weight 1/n, each person's WE payoff equals the joint payoff divided by n. Every person then wants exactly what the group wants, and every joint-payoff maximiser is a WE equilibrium (`equal_standing_is_average`, `welfare_max_is_stable`). For two people this is again α = 1/2.
 
+**Theorem 11 (mixed weights, a pair).** Let two people hold their own WE weights α₀ and α₁. The best joint outcome is a WE equilibrium in every two-person, two-action game if and only if α₀ = α₁ = 1/2 (`only_fifty_fifty_mixed`). Being at 1/2 on average is not enough: a pair at 3/10 and 7/10 fails (`average_is_not_enough`). The proof uses one game in which a single person decides who holds one unit; every outcome has the same joint total, so every outcome must be stable, and that forces that person's weight to be exactly 1/2.
+
 ## 4. Supporting results
 
 **Lemma (master threshold).** For real numbers with fallback < grab,
@@ -83,6 +87,16 @@ The next three results are instances of this lemma.
 **Theorem 5 (WE works even with ME intentions).** Let a purely self-interested person (α = 0) face the Prisoner's Dilemma repeatedly without end, discounting the future by δ ∈ \[0, 1), against a partner who stops cooperating after a betrayal. Cooperating forever is worth R/(1 − δ); betraying is worth T + δP/(1 − δ). Cooperating is better if and only if δ ≥ (T − R)/(T − P). (Lemma with x = δ.) Patience plays the role the WE weight played in Theorem 1. This is the formal content of Shills' principle that the WEWay Method is infinite: the result needs a relationship with no last round.
 
 **Shared pot.** In an n-person public-goods game where contributions are multiplied by r (1 < r < n) and shared equally, everyone contributing is a WE equilibrium if and only if α ≥ 1 − r/n. (Lemma with x = α.) Larger groups and weaker returns demand more WE.
+
+**Theorem 12 (shared pot, mixed weights).** In the shared pot with n ≥ 2 people, each starting with one unit, where the pot is multiplied by r and shared equally, let person i hold weight αᵢ. Whatever everyone else does, changing person i's contribution from x′ to x changes their WE payoff by exactly (x − x′)(αᵢ − (1 − r/n)) (`pot_gain_mixed`). So contributing is best for person i, whatever the others do, if and only if αᵢ ≥ 1 − r/n, and everyone contributing is stable if and only if every person clears that bar (`shared_pot_mixed_threshold`). One person below the bar breaks it; others' high weights do not cover for them.
+
+**Theorem 13 (Offer before Ask over many rounds).** In the Prisoner's Dilemma repeated without end with discount δ ∈ \[0, 1), score each round by the WE payoff, so that betraying a cooperator is worth T′ = (1 − α)T + αS and cooperating while betrayed is worth S′ = (1 − α)S + αT. Against a partner who cooperates first and then copies one's last move (Offer before Ask played over time), cooperating every round is a best reply among all sequences of moves if and only if
+
+```latex
+(1-\delta)\,T' + \delta P \le R \quad\text{and}\quad T' + \delta S' \le (1+\delta)\,R
+```
+
+(`offer_before_ask_repeated`). When T′ > P and R > S′ these read δ ≥ (T′ − R)/(T′ − P) and δ ≥ (T′ − R)/(R − S′). The first rules out betraying forever, the second rules out taking turns. Necessity comes from those two deviations; sufficiency from a bound on the best value from each state that every round respects. Both thresholds fall as α rises: if cooperating is best at weight α it is best at every higher weight (`more_we_less_patience`). With α at least the bar of Theorem 1, α ≤ 1/2, P ≤ R and T + S ≤ 2R, no patience is needed at all (`enough_we_no_patience_needed`).
 
 **Theorem 3 (Offer before Ask).** If a person's WE weight responds to what they receive, α\_B = α₀ + βb with β > 0, then a request needing weight α\* is granted if and only if the offer satisfies b ≥ (α\* − α₀)/β. A large enough offer made first always turns a refusal into agreement.
 
@@ -112,7 +126,14 @@ The WE Reset™ asks people to expand the circle of those they consider. A natur
 
 **Proposition 2.** The claim fails for symmetric games too. If person 0 receives 4, 1, 5, 8 at the same action pairs and person 1 the mirror image, the only WE equilibrium at α = 0 has joint payoff 16, while at α = 1/4 a WE equilibrium with joint payoff 8 appears (`expand_circle_symmetric_false`).
 
-Both counterexamples occur strictly below the balance point, consistent with Theorem 6: moving α partway toward 1/2 does not guarantee improvement, while at α = 1/2 the best joint outcome is always among the WE equilibria (Section 3). Note that α = 1/2 does not rule out other, worse equilibria; it guarantees that the best one is stable. Characterising the games in which raising α is monotone is open.
+Both counterexamples occur strictly below the balance point, consistent with Theorem 6: moving α partway toward 1/2 does not guarantee improvement, while at α = 1/2 the best joint outcome is always among the WE equilibria (Section 3). Note that α = 1/2 does not rule out other, worse equilibria; it guarantees that the best one is stable. Characterising the games in which raising α is monotone was left open; for symmetric games it is now settled.
+
+**Theorem 10 (Expand the Circle in symmetric games).** Take a symmetric 2×2 game in which a person receives a, b, c, d when the action pair (own, other's) is (0,0), (0,1), (1,0), (1,1). Raising α anywhere within \[0, 1/2\] never lowers the worst WE equilibrium's joint payoff if and only if the game is in neither of these families (`expand_circle_symmetric_iff`):
+
+- (I) c > a, b + c ≤ 2a, b < d and a < d;
+- (II) b > d, b + c ≤ 2d, c < a and d < a.
+
+The two families are one family with the actions renamed. In family (I), both playing 1 is the best outcome and the only stable one at α = 0; as α grows, both playing 0, a worse outcome, becomes stable too by α = (c − a)/(c − b) ≤ 1/2, and the worst stable total drops from 2d to 2a. Proposition 2's game (4, 1, 5, 8) is in family (I). The proof rests on one observation: in a symmetric game the stability of every outcome is decided by two lines in α with opposite slopes, so (0,0) is stable when the first is ≤ 0, (1,1) when the second is ≤ 0, and the mixed outcomes when both are ≥ 0. In particular a stable outcome always exists (`symmetric_has_stable`). The Prisoner's Dilemma is in neither family, so there Expand the Circle always helps (`expand_circle_helps_pd`). The formula was also checked by computer against all 4,096 games with integer payoffs from −3 to 4. Games in which the two people's payoffs differ remain open.
 
 ## 7. Spread: Energy Always Finds Its People™
 
@@ -126,7 +147,7 @@ The statement is the classical two-dimensional case of smallest percolating sets
 
 ## 8. Machine verification
 
-The results were formalised in Lean 4 with Mathlib, in the style of the formal-conjectures project, in six files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean, WEWayLetters.lean, WEWayLettersD4.lean), 68 theorems and lemmas in all, and checked on 2026-11-29. The grid proof was completed by an automated proof search working lemma by lemma from a written plan, then checked in full. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
+The results were formalised in Lean 4 with Mathlib, in the style of the formal-conjectures project, in nine files (WEWayMethod.lean, WEWayMaster.lean, WEWay3Ds.lean, WEWayGrid.lean, WEWayLetters.lean, WEWayLettersD4.lean, WEWayCircle.lean, WEWayMixed.lean, WEWayRepeated.lean), 101 theorems and lemmas in all, and checked on 2026-11-29 and 2026-11-30. The grid proof was completed by an automated proof search working lemma by lemma from a written plan, then checked in full. Each proof depends only on Lean's standard axioms (propositional extensionality, choice and quotient soundness).
 
 | Result | Lean name | Status |
 | --- | --- | --- |
@@ -155,6 +176,13 @@ The results were formalised in Lean 4 with Mathlib, in the style of the formal-c
 | Theorem 9, Energy Always Finds Its People™ | `energy_finds_its_people_grid` | Verified |
 | ME is WE upside down, as letters | `me_upside_down_is_we`, `we_upside_down_is_me` | Verified |
 | All the letters fit: E on E, W on M | `me_lands_on_we`, `flip_M_is_W`, `flip_E_is_E` | Verified |
+| Theorem 10, Expand the Circle in symmetric games | `expand_circle_symmetric_iff` | Verified 2026-11-30 |
+| A stable outcome always exists in symmetric games | `symmetric_has_stable` | Verified 2026-11-30 |
+| Expand the Circle always helps in the Prisoner's Dilemma | `expand_circle_helps_pd` | Verified 2026-11-30 |
+| Theorem 11, mixed weights in a pair | `only_fifty_fifty_mixed`, `average_is_not_enough` | Verified 2026-11-30 |
+| Theorem 12, shared pot with mixed weights | `pot_gain_mixed`, `shared_pot_mixed_threshold` | Verified 2026-11-30 |
+| Theorem 13, Offer before Ask over many rounds | `offer_before_ask_repeated`, `offer_before_ask_repeated_thresholds` | Verified 2026-11-30 |
+| More WE, less patience; enough WE, no patience | `more_we_less_patience`, `enough_we_no_patience_needed` | Verified 2026-11-30 |
 
 ## 9. Scope, discussion and open problems
 
@@ -162,9 +190,10 @@ The results were formalised in Lean 4 with Mathlib, in the style of the formal-c
 
 Open problems:
 
-1. **Expand the Circle.** Characterise the games in which raising α within \[0, 1/2\] never lowers the worst WE equilibrium's joint payoff.
-2. **Mixed weights.** Extend Theorem 6 and the shared-pot threshold to groups whose members hold different α.
-3. **Offer before Ask over time.** Give the exact patience threshold for reciprocal play as a function of both δ and α.
+1. **Expand the Circle beyond symmetric games.** Theorem 10 settles symmetric 2×2 games. Characterise the asymmetric 2×2 games, and larger games, in which raising α within \[0, 1/2\] never lowers the worst WE equilibrium's joint payoff.
+2. **WE spreading through a network of games.** People on a graph play the cooperate-or-betray game with each neighbour and copy a neighbour who does better. State and prove conditions under which α ≥ 1/2 takes over the graph, or only holds its ground.
+
+The earlier open problems on mixed weights and on Offer before Ask over time are answered by Theorems 11 to 13.
 
 ## Appendix: public record
 
