@@ -6,7 +6,7 @@ set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 WORK="${WORK:-$HERE/.verify}"
 FC_REF="${FC_REF:-main}"
-MODULES="WEWayGrid WEWayMethod WEWayMaster WEWay3Ds WEWayLetters WEWayLettersD4 WEWayCircle WEWayMixed WEWayRepeated"
+MODULES="WEWayGrid WEWayMethod WEWayMaster WEWay3Ds WEWayLetters WEWayLettersD4 WEWayCircle WEWayMixed WEWayRepeated WEWayCircleGeneral"
 
 if [ ! -d "$WORK/formal-conjectures/.git" ]; then
   mkdir -p "$WORK"
