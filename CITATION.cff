@@ -4,7 +4,7 @@ type: software
 title: "The WEWay Method: a formal model of ME and WE"
 version: "1.2"
 date-released: 2026-11-30
-doi: "10.5281/zenodo.24699079"
+doi: "10.5281/zenodo.24699768"
 authors:
   - family-names: "Farkas"
     given-names: "Michelle"
@@ -39,5 +39,5 @@ preferred-citation:
   year: 2026
   month: 11
   url: "https://github.com/shills81/wewaymethod/blob/main/paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md"
-  doi: "10.5281/zenodo.24699079"
+  doi: "10.5281/zenodo.24699768"
   notes: "Version 1.2. Not peer reviewed."
