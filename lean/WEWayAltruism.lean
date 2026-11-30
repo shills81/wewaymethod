@@ -82,11 +82,9 @@ theorem we_le_iff {α : ℝ} (hα : α < 1) (m o m' o' : ℝ) :
   have hpos : 0 < 1 - α := by linarith
   constructor
   · intro h
-    by_contra hc
-    push_neg at hc
-    nlinarith
+    exact le_of_mul_le_mul_left h hpos
   · intro h
-    nlinarith
+    exact mul_le_mul_of_nonneg_left h hpos.le
 
 /-- Same ranking of any two outcomes: altruism weight `a` and WE weight `a / (1 + a)`. -/
 theorem alt_le_iff {a : ℝ} (ha : -1 < a) (m o m' o' : ℝ) :
@@ -95,11 +93,9 @@ theorem alt_le_iff {a : ℝ} (ha : -1 < a) (m o m' o' : ℝ) :
   have hpos : 0 < 1 + a := by linarith
   constructor
   · intro h
-    by_contra hc
-    push_neg at hc
-    nlinarith
+    exact le_of_mul_le_mul_left h hpos
   · intro h
-    nlinarith
+    exact mul_le_mul_of_nonneg_left h hpos.le
 
 variable {ι X : Type*}
 
@@ -157,13 +153,16 @@ theorem more_we_more_altruism {α β : ℝ} (hab : α < β) (hb : β < 1) :
   have hq := inv_one_sub hb
   have p0 : 0 < (1 - α)⁻¹ := inv_pos.2 (by linarith)
   have q0 : 0 < (1 - β)⁻¹ := inv_pos.2 (by linarith)
+  -- q - p = p q (β - α) > 0
+  have key : (1 - β)⁻¹ - (1 - α)⁻¹ = (1 - α)⁻¹ * (1 - β)⁻¹ * (β - α) := by
+    linear_combination (-(1 - β)⁻¹) * hp + (1 - α)⁻¹ * hq
+  have hpos : 0 < (1 - α)⁻¹ * (1 - β)⁻¹ * (β - α) := mul_pos (mul_pos p0 q0) (sub_pos.2 hab)
+  have ea : α * (1 - α)⁻¹ = (1 - α)⁻¹ - 1 := by linear_combination (-1 : ℝ) * hp
+  have eb : β * (1 - β)⁻¹ = (1 - β)⁻¹ - 1 := by linear_combination (-1 : ℝ) * hq
   unfold toAlt
   simp only [div_eq_mul_inv]
-  by_contra hc
-  push_neg at hc
-  -- from (1-α)p = 1 = (1-β)q: αp = p - 1 and βq = q - 1, so hc says q ≤ p
-  have hqp : (1 - β)⁻¹ ≤ (1 - α)⁻¹ := by linarith
-  nlinarith [mul_pos (sub_pos.2 hab) p0, mul_nonneg (le_of_lt (sub_pos.2 hb)) (sub_nonneg.2 hqp)]
+  rw [ea, eb]
+  linarith
 
 /-- And more altruism always means more WE. -/
 theorem more_altruism_more_we {a b : ℝ} (ha : -1 < a) (hab : a < b) :
@@ -172,11 +171,13 @@ theorem more_altruism_more_we {a b : ℝ} (ha : -1 < a) (hab : a < b) :
   have hwa : toWE a < 1 := by
     have h := inv_one_add ha
     have p0 : 0 < (1 + a)⁻¹ := inv_pos.2 (by linarith)
-    unfold toWE; rw [div_eq_mul_inv]; nlinarith
+    have e : a * (1 + a)⁻¹ = 1 - (1 + a)⁻¹ := by linear_combination h
+    unfold toWE; rw [div_eq_mul_inv, e]; linarith
   have hwb : toWE b < 1 := by
     have h := inv_one_add hb
     have q0 : 0 < (1 + b)⁻¹ := inv_pos.2 (by linarith)
-    unfold toWE; rw [div_eq_mul_inv]; nlinarith
+    have e : b * (1 + b)⁻¹ = 1 - (1 + b)⁻¹ := by linear_combination h
+    unfold toWE; rw [div_eq_mul_inv, e]; linarith
   rcases lt_trichotomy (toWE a) (toWE b) with h | h | h
   · exact h
   · have := congrArg toAlt h
@@ -190,13 +191,15 @@ theorem more_altruism_more_we {a b : ℝ} (ha : -1 < a) (hab : a < b) :
 weight is positive. -/
 theorem no_altruism_without_we {α : ℝ} (hα : α < 1) : 0 < toAlt α ↔ 0 < α := by
   have p0 : 0 < (1 - α)⁻¹ := inv_pos.2 (by linarith)
+  have hp := inv_one_sub hα
+  have hpos : 0 < 1 - α := by linarith
+  have e : α = α * (1 - α)⁻¹ * (1 - α) := by linear_combination (-α) * hp
   unfold toAlt
   rw [div_eq_mul_inv]
   constructor
   · intro h
-    by_contra hc
-    push_neg at hc
-    nlinarith
+    rw [e]
+    exact mul_pos h hpos
   · intro h
     exact mul_pos h p0
 
