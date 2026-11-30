@@ -42,11 +42,11 @@ For two people this is W = (1 − α)·ME + α·WE, where ME is one's own payoff
 
 **Joint payoff.** The joint payoff (welfare) of an outcome is the sum of all ME payoffs.
 
-**Notation.** Shills writes the method's aggregation as a single Σ formed from the letters themselves: turning the M and W of ME and WE on their sides gives Σ, and stacking WE over Σ over ME reads as the sum from ME up to WE. The WE payoff above is exactly such a sum.
+**Notation.** Shills writes the method's aggregation as a single Σ formed from the letters themselves: turning the M and W of ME and WE on their sides gives Σ, and stacking WE above Σ above ME reads as the sum from ME up to WE. The WE payoff above is exactly such a sum.
 
-![WE over Σ over ME, hand-drawn by Michelle Farkas (Shills), 11/29/2026](../images/stack-as-drawn.png)
+![WE above Σ above ME, hand-drawn by Michelle Farkas (Shills), 11/29/2026](../images/stack-as-drawn.png)
 
-*The WE-over-Σ-over-ME stack, created by Michelle Farkas (Shills), 11/29/2026: the sum from ME up to WE.*
+*The WE-above-Σ-above-ME stack, created by Michelle Farkas (Shills), 11/29/2026: the sum from ME up to WE.*
 
 **The sign of The WE Way™ math (created by Michelle Farkas (Shills), 11/29/2026).** Two sigmas with one vertical bar between them; the first is drawn mirrored, and the second is turned inward to face the bar. It reads as ME's sum and WE's sum on either side of a single line, the balance point α = 1/2 (Theorem 6). Unicode has no mirrored sigma, so the sign is shown as a drawing, not typed. It is notation and a symbol for the method; the proofs are the theorems below.
 
