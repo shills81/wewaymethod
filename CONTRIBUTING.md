@@ -42,5 +42,5 @@ Every theorem here is true **in the model**. Whether people behave as the model 
 
 - Credit **Michelle Farkas (Shills)** for the WEWay Method in anything you publish that uses or builds on it.
 - Text, docs and drawings are CC BY 4.0. Lean code is Apache 2.0. By contributing, you agree that your contribution is licensed the same way.
-- The marks ("WE > ME"™, "The WE Way"™, "What's in it for WE?"®, "Turn ME into WE"™, "WE before ME"™, Energy Always Finds Its People™, WE Reset™) are not licensed. Write them exactly as shown. See [TRADEMARKS.md](TRADEMARKS.md).
+- The marks ("WE > ME"™, "The WE Way"™, "What's in it for WE?"™, "Turn ME into WE"™, "WE before ME"™, Energy Always Finds Its People™, WE Reset™) are not licensed. Write them exactly as shown. See [TRADEMARKS.md](TRADEMARKS.md).
 - Be kind and specific. Disagree with claims, not people. That is The WE Way™.

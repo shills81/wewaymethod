@@ -10,7 +10,7 @@ The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 an
 
 ## 1. Introduction
 
-The WE Way™ begins with one question, What's in it for WE?®, and one principle, WE > ME™: before speaking, creating or deciding, a person asks what benefits the group as well as themselves. Michelle Farkas (Shills) developed the method through practice between 2018 and 2022, presented it in public as a product cycle in 2023 (the "3 D's of digital": Design, Develop, Deliver, with customer research at every stage; see the Appendix), and has taught it since through the WE Reset™ and The WE Way™ Leadership Assessment.
+The WE Way™ begins with one question, What's in it for WE?™, and one principle, WE > ME™: before speaking, creating or deciding, a person asks what benefits the group as well as themselves. Michelle Farkas (Shills) developed the method through practice between 2018 and 2022, presented it in public as a product cycle in 2023 (the "3 D's of digital": Design, Develop, Deliver, with customer research at every stage; see the Appendix), and has taught it since through the WE Reset™ and The WE Way™ Leadership Assessment.
 
 This paper asks what the method looks like as mathematics. We model "how much WE" as a single number, the WE weight α, and study games in which each person maximises a WE payoff. The paper makes six contributions:
 
@@ -215,7 +215,7 @@ The same day, the brand account wrote that the method “is founded on the princ
 | Term | First seen | Post |
 | --- | --- | --- |
 | Lift each other up | Nov 28, 2024 | [link](https://x.com/Shills_81/status/1862250102309499255) |
-| What’s in it for WE?® and Turn ME into WE™ | Aug 2, 2025 | [link](https://x.com/Shills_81/status/1951712336861184055) |
+| What’s in it for WE?™ and Turn ME into WE™ | Aug 2, 2025 | [link](https://x.com/Shills_81/status/1951712336861184055) |
 | The WE Way™ | Jan 19, 2026 | [link](https://x.com/Shills_81/status/2013281587626963404) |
 | WE > ME™ | Jan 27, 2026 | [link](https://x.com/Shills_81/status/2016195671297011972) |
 
