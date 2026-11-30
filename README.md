@@ -6,7 +6,7 @@
 
 # The WEWay Method as mathematics
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699079.svg)](https://doi.org/10.5281/zenodo.24699079)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699768.svg)](https://doi.org/10.5281/zenodo.24699768)
 
 **The WEWay Method is the original work of Michelle Farkas (Shills).** She built it through practice from 2018 to 2022, presented its earlier form, the 3 D's of digital, in public in 2023, and has taught it since as The WE Way™.
 
@@ -14,7 +14,7 @@ This repository turns the method into precise mathematics and checks every proof
 
 > **Status: paper version 1.2 (November 30, 2026).** The [paper](paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md) is complete, with 152 theorems and lemmas by Michelle Farkas (Shills) verified in Lean across thirteen files, none unproven and no `sorry`. Answered in version 1.0: [mixed WE weights](https://github.com/shills81/wewaymethod/issues/3), [Offer before Ask over many rounds](https://github.com/shills81/wewaymethod/issues/4), and which symmetric games [Expand the Circle always helps](https://github.com/shills81/wewaymethod/issues/2). Two problems stay open, and the paper says so: exactly which games Expand the Circle always helps when the two people's payoffs differ (proved so far: in every two-person game each choice turns from ME to WE at most once), and [WE spreading through a network](https://github.com/shills81/wewaymethod/issues/5). The paper has not been peer reviewed, and the proofs cover the model, not real-world behavior. The [real-world study](https://github.com/shills81/wewaymethod/issues/6) is being planned. See all [open issues](https://github.com/shills81/wewaymethod/issues).
 >
-> **Cite it:** archived on Zenodo: version 1.1 is [doi:10.5281/zenodo.24699079](https://doi.org/10.5281/zenodo.24699079) (version 1.0: [doi:10.5281/zenodo.24693070](https://doi.org/10.5281/zenodo.24693070)). GitHub's "Cite this repository" button gives the full citation.
+> **Cite it:** archived on Zenodo: version 1.2 is [doi:10.5281/zenodo.24699768](https://doi.org/10.5281/zenodo.24699768) (version 1.1: [doi:10.5281/zenodo.24699079](https://doi.org/10.5281/zenodo.24699079); version 1.0: [doi:10.5281/zenodo.24693070](https://doi.org/10.5281/zenodo.24693070)). GitHub's "Cite this repository" button gives the full citation.
 
 ## Check it yourself
 
