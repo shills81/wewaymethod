@@ -46,10 +46,10 @@ def Alt (a m o : ℝ) : ℝ := m + a * o
 def CKKS (β m o : ℝ) : ℝ := (1 - β) * m + β * (m + o)
 
 /-- From WE weight to altruism weight. -/
-def toAlt (α : ℝ) : ℝ := α / (1 - α)
+noncomputable def toAlt (α : ℝ) : ℝ := α / (1 - α)
 
 /-- From altruism weight to WE weight. -/
-def toWE (a : ℝ) : ℝ := a / (1 + a)
+noncomputable def toWE (a : ℝ) : ℝ := a / (1 + a)
 
 lemma inv_one_sub {α : ℝ} (hα : α < 1) : (1 - α) * (1 - α)⁻¹ = 1 :=
   mul_inv_cancel₀ (by linarith)
