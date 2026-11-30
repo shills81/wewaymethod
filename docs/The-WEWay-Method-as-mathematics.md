@@ -8,7 +8,7 @@ Nov 29, 2026 · @Shills
 
 ## Bottom line
 
-**The central claim (Shills): only the 50/50 split between ME and WE works.** Too much ME or too much WE both break it. This is Theorem 6 (`only_fifty_fifty`), the result the rest of this document builds toward. Machine-verified in Lean 4 on 2026-11-29, using only Lean's standard axioms. It is one of 13 verified theorems in WEWayMethod.lean; with the master threshold file (4), the 3 D's behavioral layer (7) and the grid theorem, all verified the same day, the total is 25 verified theorems across four files.
+**The central claim (Shills): only the 50/50 split between ME and WE works.** Too much ME or too much WE both break it. This is Theorem 6 (`only_fifty_fifty`), the result the rest of this document builds toward. Machine-verified in Lean 4 on 2026-11-29, using only Lean's standard axioms. It is one of 15 verified theorems in WEWayMethod.lean. Across all ten Lean files there are now 108 verified theorems and lemmas, none unproven (see Section 8 of the paper for the full list).
 
 The heart of the WEWay Method, putting the other person's needs at least level with your own, can be written as one precise number: a **WE weight** α between 0 and 1 that says how much each person counts everyone else's good next to their own. "WE > ME™" means α is at least 1/2.
 
@@ -34,7 +34,7 @@ These are the parts that have a mathematical shape, and what each could become:
 
 Take a game with n people. Each person i picks an action, and the outcome gives each person j a payoff uⱼ (their "ME" payoff). Each person also has a **WE weight** αᵢ between 0 and 1. Their **WE payoff** is:
 
-```latex
+```math
 W_i \;=\; (1-\alpha_i)\,u_i \;+\; \alpha_i \cdot \frac{1}{n-1}\sum_{j \neq i} u_j
 ```
 
@@ -44,7 +44,7 @@ W_i \;=\; (1-\alpha_i)\,u_i \;+\; \alpha_i \cdot \frac{1}{n-1}\sum_{j \neq i} u_
 
 **Expand the Circle** generalises this. Instead of counting everyone, person i counts a circle Cᵢ of people, and the circle can grow over time:
 
-```latex
+```math
 W_i^{C} \;=\; (1-\alpha_i)\,u_i \;+\; \alpha_i \cdot \frac{1}{|C_i|}\sum_{j \in C_i} u_j
 ```
 
@@ -52,7 +52,7 @@ A **WE equilibrium** is a choice of actions where nobody can raise their own WE 
 
 **ME is WE upside down.** Shills' line has an exact form here. For two people, turn α into 1 − α and swap whose payoff is whose: the WE payoff comes out identical.
 
-```latex
+```math
 (1-\alpha)\,u_{\text{me}} + \alpha\,u_{\text{we}} \;=\; \big(1-(1-\alpha)\big)\,u_{\text{we}} + (1-\alpha)\,u_{\text{me}}
 ```
 
@@ -65,7 +65,7 @@ This is exactly the symbol the math already runs on, in two places:
 - **The WE payoff is a sum.** Wᵢ adds your own good to the Σ of everyone else's good. ME is one term; WE is the whole sum.
 - **Theorem 5 is an infinite sum.** A relationship with no last round is worth R + δR + δ²R + … forever, which is why acting WE beats grabbing even with ME intentions.
 
-```latex
+```math
 \text{ME},\ \text{WE} \;\longrightarrow\; \Sigma \qquad\qquad \sum_{t=0}^{\infty} \delta^{t} R \;=\; \frac{R}{1-\delta}
 ```
 
@@ -79,7 +79,7 @@ This is exactly the symbol the math already runs on, in two places:
 
 That stack is how mathematicians write a sum: the starting point goes under the Σ and the end point goes over it. Read that way, it says *sum from ME up to WE*. You start with yourself and keep adding people until you reach everyone, which is Expand the Circle written as one symbol:
 
-```latex
+```math
 \sum_{\text{ME}}^{\text{WE}} u_j \;=\; u_{\text{me}} + u_{\text{first person added}} + \cdots + u_{\text{everyone}}
 ```
 
@@ -175,7 +175,7 @@ Three features line up with the model. Customer research and analytics on every 
 
 **Theorem 1 (WE > ME™ makes cooperation stable).** In the cooperate-or-betray game (Prisoner's Dilemma) the payoffs are T > R > P > S: T for betraying a cooperator, R for both cooperating, P for both betraying, S for being betrayed. Mutual cooperation is a WE equilibrium exactly when:
 
-```latex
+```math
 \alpha \;\ge\; \frac{T-R}{T-S}
 ```
 
@@ -223,7 +223,7 @@ An honest finding first: with the plain WE weight above, order makes no differen
 
 **Model.** Person A wants something from person B. A first offers a gift x to B (it costs A c(x) and is worth b(x) to B). Then A asks for y. B's WE weight rises with what B just received:
 
-```latex
+```math
 \alpha_B \;=\; \alpha_0 + \beta\, b(x)
 ```
 
@@ -237,7 +237,7 @@ Here α₀ is B's starting WE weight and β is how strongly B responds to being 
 
 Shills' rule says reaching WE changes the ME. In the model, each time the pair actually reaches WE (both cooperate), each person's WE weight moves toward full WE by a fraction γ of the distance left:
 
-```latex
+```math
 \alpha_{t+1} \;=\; \alpha_t + \gamma\,(1-\alpha_t) \quad \text{whenever WE is reached at time } t
 ```
 
@@ -247,7 +247,7 @@ The ME also does not lose anything by converting: at WE each person gets R, whic
 
 **Theorem 5 (The WE Way™ works even with ME intentions).** Take a purely selfish person, α = 0, in a relationship that repeats. They value the future by a factor δ each round (their patience). Betraying gives T once, then the other person stops cooperating. Cooperating forever beats betraying exactly when:
 
-```latex
+```math
 \delta \;\ge\; \frac{T-R}{T-P}
 ```
 

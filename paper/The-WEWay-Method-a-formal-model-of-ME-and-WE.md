@@ -1,12 +1,14 @@
 # The WEWay Method: a formal model of ME and WE
 
-Nov 29, 2026 · @Shills
+**Michelle Farkas (Shills)**
 
-*Draft. Author: Michelle Farkas (Shills). The WEWay Method is the original work of Michelle Farkas (Shills).*
+Version 1.0 · November 30, 2026
+
+*The WEWay Method is the original work of Michelle Farkas (Shills). This paper has not been peer reviewed. Every theorem is machine-checked in Lean 4; the Lean files are in the [lean/](../lean/) folder of [github.com/shills81/wewaymethod](https://github.com/shills81/wewaymethod).*
 
 ## Abstract
 
-The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximises (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximises the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behaviour is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. We then answer three questions the method raised: mixed weights (every person must reach the balance point; an average of 1/2 is not enough), Offer before Ask over many rounds (an exact patience threshold in both patience and WE weight, which falls as WE rises), and exactly which symmetric games Expand the Circle always helps. All results, 108 theorems and lemmas in all, are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is being planned.
+The WEWay Method, developed by Michelle Farkas (Shills) between 2018 and 2022 and presented in public in 2023, holds that people do best when they weigh their own good (ME) and everyone else's (WE) in equal measure. We give the method a precise game-theoretic form. Each person carries a WE weight α in \[0, 1\] and maximises (1 − α) times their own payoff plus α times the average payoff of others. Our main result, the 50/50 theorem, shows that α = 1/2 is the unique weight at which a person's choice always maximises the joint payoff; any lean toward ME or toward WE admits a situation where the pair ends up worse off. We also prove that ME and WE are mirror images under α ↦ 1 − α, that a single threshold inequality governs cooperation, patience and public goods, and that WE behaviour is optimal even for a purely self-interested person in an unending relationship. Drawing on Shills' 3 D's of digital, we add a behavioral layer in which what WE needs is learned by listening: the 50/50 split alone can fail without research, while the split together with research on every pass of a feedback loop drives the pair's loss to zero. Two counterexamples show where a naive "more WE is always better" claim fails, and a spreading result shows that exactly n people are needed to bring WE to everyone on an n × n grid. We then answer three questions the method raised: mixed weights (every person must reach the balance point; an average of 1/2 is not enough), Offer before Ask over many rounds (an exact patience threshold in both patience and WE weight, which falls as WE rises), and exactly which symmetric games Expand the Circle always helps. For every two-person game we prove that as WE grows each choice turns from ME to WE at most once and never back. All results, 108 theorems and lemmas in all, are machine-verified in Lean 4 with Mathlib. They hold in the model; a study to test them with real people is being planned.
 
 ## 1. Introduction
 
@@ -23,13 +25,13 @@ This paper asks what the method looks like as mathematics. We model "how much WE
 
 Sections 3 and 4 also extend the 50/50 theorem and the shared-pot threshold to people with different weights (Theorems 11 and 12), and give the exact patience threshold for Offer before Ask over many rounds (Theorem 13).
 
-The results are elementary in technique. Their value is in stating the method's claims precisely enough that they can be proved, refuted, and verified.
+Theorem numbers follow the Lean files and the companion notes, so they are not in order of appearance. The results are elementary in technique. Their value is in stating the method's claims precisely enough that they can be proved, refuted, and verified.
 
 ## 2. The model
 
 **WE weight and WE payoff.** In a game with n ≥ 2 people, person i receives an ordinary (ME) payoff uᵢ from each outcome. Person i has a WE weight α ∈ \[0, 1\] and evaluates outcomes by the WE payoff
 
-```latex
+```math
 W_i \;=\; (1-\alpha)\,u_i \;+\; \frac{\alpha}{n-1}\sum_{j\neq i} u_j .
 ```
 
@@ -74,7 +76,7 @@ The theorem says precisely what the WEWay Method claims: grabbing and over-givin
 
 **Lemma (master threshold).** For real numbers with fallback < grab,
 
-```latex
+```math
 (1-x)\,\text{grab} + x\,\text{fallback} \le \text{together} \iff x \ge \frac{\text{grab}-\text{together}}{\text{grab}-\text{fallback}} .
 ```
 
@@ -92,11 +94,11 @@ The next three results are instances of this lemma.
 
 **Theorem 13 (Offer before Ask over many rounds).** In the Prisoner's Dilemma repeated without end with discount δ ∈ \[0, 1), score each round by the WE payoff, so that betraying a cooperator is worth T′ = (1 − α)T + αS and cooperating while betrayed is worth S′ = (1 − α)S + αT. Against a partner who cooperates first and then copies one's last move (Offer before Ask played over time), cooperating every round is a best reply among all sequences of moves if and only if
 
-```latex
+```math
 (1-\delta)\,T' + \delta P \le R \quad\text{and}\quad T' + \delta S' \le (1+\delta)\,R
 ```
 
-(`offer_before_ask_repeated`). When T′ > P and R > S′ these read δ ≥ (T′ − R)/(T′ − P) and δ ≥ (T′ − R)/(R − S′). The first rules out betraying forever, the second rules out taking turns. Necessity comes from those two deviations; sufficiency from a bound on the best value from each state that every round respects. Both thresholds fall as α rises: if cooperating is best at weight α it is best at every higher weight (`more_we_less_patience`). With α at least the bar of Theorem 1, α ≤ 1/2, P ≤ R and T + S ≤ 2R, no patience is needed at all (`enough_we_no_patience_needed`).
+(`offer_before_ask_repeated`). When T′ > P and R > S′ these read δ ≥ (T′ − R)/(T′ − P) and δ ≥ (T′ − R)/(R − S′). The first rules out betraying forever, the second rules out taking turns. Necessity comes from those two deviations; sufficiency from a bound on the best value from each state that every round respects. Both thresholds fall as α rises: if cooperating is best at weight α it is best at every higher weight (`more_we_less_patience`). With S ≤ T, α at least the bar of Theorem 1, α ≤ 1/2, P ≤ R and T + S ≤ 2R, no patience is needed at all (`enough_we_no_patience_needed`).
 
 **Theorem 3 (Offer before Ask).** If a person's WE weight responds to what they receive, α\_B = α₀ + βb with β > 0, then a request needing weight α\* is granted if and only if the offer satisfies b ≥ (α\* − α₀)/β. A large enough offer made first always turns a refusal into agreement.
 
@@ -238,3 +240,9 @@ The same day, the brand account wrote that the method “is founded on the princ
 - L. de Moura, S. Ullrich, "The Lean 4 theorem prover and programming language", in *Automated Deduction – CADE 28*, LNCS 12699, Springer, 2021, 625–635. [doi:10.1007/978-3-030-79876-5\_37](https://doi.org/10.1007/978-3-030-79876-5_37)
 - The mathlib Community, "The Lean mathematical library", in *Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)*, 367–381, 2020. [arXiv:1910.09336](https://arxiv.org/abs/1910.09336)
 - Google DeepMind, *formal-conjectures* (GitHub repository), for the formal statement conventions used here. [github.com/google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)
+
+## License and citation
+
+The text, figures and hand drawings of this paper are licensed under [CC BY 4.0](../LICENSE-CC-BY-4.0.txt); the Lean files are licensed under [Apache 2.0](../LICENSE-APACHE-2.0.txt). The WE Way™, WE > ME™, What's in it for WE?®, Turn ME into WE™, WE before ME™, WE Reset™ and Energy Always Finds Its People™ are marks of Michelle Farkas (Shills); see [TRADEMARKS.md](../TRADEMARKS.md).
+
+Please cite as: Michelle Farkas (Shills), *The WEWay Method: a formal model of ME and WE*, version 1.0, November 30, 2026. https://github.com/shills81/wewaymethod

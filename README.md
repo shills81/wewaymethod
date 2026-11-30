@@ -10,7 +10,7 @@
 
 This repository turns the method into precise mathematics and checks every proof by machine in [Lean 4](https://lean-lang.org/) with [Mathlib](https://github.com/leanprover-community/mathlib4).
 
-> **Status: work in progress.** 108 theorems and lemmas by Michelle Farkas (Shills) are verified in Lean so far, with no `sorry`. Newly answered: [mixed WE weights](https://github.com/shills81/wewaymethod/issues/3), [Offer before Ask over many rounds](https://github.com/shills81/wewaymethod/issues/4), and which symmetric games [Expand the Circle always helps](https://github.com/shills81/wewaymethod/issues/2). Still open: exactly which games Expand the Circle always helps when the two people's payoffs differ (structure results proved: each choice converts from ME to WE at most once), and [WE spreading through a network](https://github.com/shills81/wewaymethod/issues/5). The paper is a draft and has not been peer reviewed. The [real-world study](https://github.com/shills81/wewaymethod/issues/6) is being planned. See all [open issues](https://github.com/shills81/wewaymethod/issues).
+> **Status: paper version 1.0 (November 30, 2026).** The [paper](paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md) is complete, with 108 theorems and lemmas by Michelle Farkas (Shills) verified in Lean across ten files, none unproven and no `sorry`. Answered in version 1.0: [mixed WE weights](https://github.com/shills81/wewaymethod/issues/3), [Offer before Ask over many rounds](https://github.com/shills81/wewaymethod/issues/4), and which symmetric games [Expand the Circle always helps](https://github.com/shills81/wewaymethod/issues/2). Two problems stay open, and the paper says so: exactly which games Expand the Circle always helps when the two people's payoffs differ (proved so far: in every two-person game each choice turns from ME to WE at most once), and [WE spreading through a network](https://github.com/shills81/wewaymethod/issues/5). The paper has not been peer reviewed, and the proofs cover the model, not real-world behavior. The [real-world study](https://github.com/shills81/wewaymethod/issues/6) is being planned. See all [open issues](https://github.com/shills81/wewaymethod/issues).
 
 ## Check it yourself
 
@@ -93,7 +93,7 @@ Every theorem is a statement about a **mathematical model** of the WEWay Method,
 ## Repository layout
 
 ```
-paper/    The paper
+paper/    The paper (Markdown) and the version 1.0 PDF
 docs/     Companion notes: how The WE Way™ framework maps onto the math
 lean/     The ten Lean 4 files, verified 2026-11-29 and 2026-11-30
 verify.sh, verify.ps1   Re-check every proof with one command
