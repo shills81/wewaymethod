@@ -1,13 +1,13 @@
 {
   "title": "The WEWay Method: a formal model of ME and WE",
-  "version": "1.1",
+  "version": "1.2",
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-11-30",
   "creators": [
     { "name": "Farkas, Michelle (Shills)" }
   ],
-  "description": "<p>The WEWay Method is the original work of Michelle Farkas (Shills). This record contains the paper <em>The WEWay Method: a formal model of ME and WE</em> (version 1.1, Markdown and PDF), companion notes, and eleven Lean 4 files with 126 machine-verified theorems and lemmas, none unproven.</p><p>Main result: α = 1/2 is the only WE weight at which a person's choice always gives the best joint outcome (Theorem 6). The proofs cover the mathematical model, not real-world behavior. The paper has not been peer reviewed, and a real-world study is being planned.</p><p>Licenses: CC BY 4.0 for the paper, notes and drawings; Apache 2.0 for the Lean files. The WE Way™, WE &gt; ME™, What's in it for WE?™, Turn ME into WE™, WE before ME™, WE Reset™ and Energy Always Finds Its People™ are unregistered trademarks of Michelle Farkas (Shills).</p>",
+  "description": "<p>The WEWay Method is the original work of Michelle Farkas (Shills). This record contains the paper <em>The WEWay Method: a formal model of ME and WE</em> (version 1.2, Markdown and PDF), companion notes, and thirteen Lean 4 files with 152 machine-verified theorems and lemmas, none unproven.</p><p>Main result: α = 1/2 is the only WE weight at which a person's choice always gives the best joint outcome (Theorem 6). The proofs cover the mathematical model, not real-world behavior. The paper has not been peer reviewed, and a real-world study is being planned.</p><p>Licenses: CC BY 4.0 for the paper, notes and drawings; Apache 2.0 for the Lean files. The WE Way™, WE &gt; ME™, What's in it for WE?™, Turn ME into WE™, WE before ME™, WE Reset™ and Energy Always Finds Its People™ are unregistered trademarks of Michelle Farkas (Shills).</p>",
   "license": "cc-by-4.0",
   "access_right": "open",
   "keywords": ["WEWay Method", "The WE Way", "game theory", "cooperation", "altruism", "Lean 4", "Mathlib", "formal verification"],
