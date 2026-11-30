@@ -1,9 +1,39 @@
 cff-version: 1.2.0
 message: "If you use or build on this work, please credit it as below."
+type: software
 title: "The WEWay Method: a formal model of ME and WE"
+version: "1.0"
+date-released: 2026-11-30
 authors:
   - name: "Michelle Farkas (Shills)"
-date-released: 2026-11-29
+abstract: >-
+  The WEWay Method, the original work of Michelle Farkas (Shills), holds that
+  people do best when they weigh their own good (ME) and everyone else's (WE)
+  in equal measure. This repository gives the method a precise game-theoretic
+  form and proves its claims, including that the 50/50 split is the only WE
+  weight that always gives the best joint outcome. 108 theorems and lemmas are
+  machine-verified in Lean 4 with Mathlib. The results hold in the model; they
+  have not been peer reviewed or tested with real people.
 repository-code: "https://github.com/shills81/wewaymethod"
-license: CC-BY-4.0
-keywords: [WEWay Method, The WE Way, game theory, cooperation, Lean 4, Mathlib, formal verification]
+url: "https://github.com/shills81/wewaymethod"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+keywords:
+  - WEWay Method
+  - The WE Way
+  - game theory
+  - cooperation
+  - altruism
+  - Lean 4
+  - Mathlib
+  - formal verification
+preferred-citation:
+  type: article
+  title: "The WEWay Method: a formal model of ME and WE"
+  authors:
+    - name: "Michelle Farkas (Shills)"
+  year: 2026
+  month: 11
+  url: "https://github.com/shills81/wewaymethod/blob/main/paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md"
+  notes: "Version 1.0. Not peer reviewed."
