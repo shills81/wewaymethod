@@ -10,7 +10,7 @@
 
 This repository turns the method into precise mathematics and checks every proof by machine in [Lean 4](https://lean-lang.org/) with [Mathlib](https://github.com/leanprover-community/mathlib4).
 
-> **Status: work in progress.** 68 theorems and lemmas by Michelle Farkas (Shills) are verified in Lean so far, with no `sorry`. More is being formalised and checked in Lean now: which games [Expand the Circle always helps](https://github.com/shills81/wewaymethod/issues/2), [mixed WE weights](https://github.com/shills81/wewaymethod/issues/3), [Offer before Ask over many rounds](https://github.com/shills81/wewaymethod/issues/4), and [WE spreading through a network](https://github.com/shills81/wewaymethod/issues/5). The paper is a draft and has not been peer reviewed. The [real-world study](https://github.com/shills81/wewaymethod/issues/6) is being planned. See all [open issues](https://github.com/shills81/wewaymethod/issues).
+> **Status: work in progress.** 101 theorems and lemmas by Michelle Farkas (Shills) are verified in Lean so far, with no `sorry`. Newly answered: [mixed WE weights](https://github.com/shills81/wewaymethod/issues/3), [Offer before Ask over many rounds](https://github.com/shills81/wewaymethod/issues/4), and which symmetric games [Expand the Circle always helps](https://github.com/shills81/wewaymethod/issues/2). Still open: Expand the Circle when the two people's payoffs differ, and [WE spreading through a network](https://github.com/shills81/wewaymethod/issues/5). The paper is a draft and has not been peer reviewed. The [real-world study](https://github.com/shills81/wewaymethod/issues/6) is being planned. See all [open issues](https://github.com/shills81/wewaymethod/issues).
 
 ## Check it yourself
 
@@ -22,7 +22,7 @@ cd wewaymethod
 ./verify.sh          # on Windows PowerShell: .\verify.ps1
 ```
 
-The script downloads formal-conjectures and the prebuilt Mathlib cache (a few GB), builds all six files, and checks that none contains `sorry`. It ends with "All WEWay Method files built with no errors and no sorry", or with the exact error Lean found.
+The script downloads formal-conjectures and the prebuilt Mathlib cache (a few GB), builds all nine files, and checks that none contains `sorry`. It ends with "All WEWay Method files built with no errors and no sorry", or with the exact error Lean found.
 
 **Then try to break it.** Look for a statement that says less than the paper claims, a hidden assumption, or a model choice you disagree with. Every open question has an issue labelled [help wanted](https://github.com/shills81/wewaymethod/labels/help%20wanted), and [CONTRIBUTING.md](CONTRIBUTING.md) explains how to help.
 
@@ -78,6 +78,10 @@ Around it:
 | ME and WE are the same letters, mirrored | `me_upside_down_is_we`, `we_upside_down_is_me` | `WEWayLetters.lean` |
 | All the letters fit: E on E and W on M, so flipping sends ME onto WE letter by letter | `me_lands_on_we`, `flip_M_is_W`, `flip_E_is_E` | `WEWayLettersD4.lean` |
 | Σ turned a quarter turn is W, the other way M; Σ mirrored is the mirrored sigma | `sigma_quarter_turn_is_W`, `sigma_three_quarter_turn_is_M`, `sigma_mirror_is_mirrored_sigma` | `WEWayLettersD4.lean` |
+| Expand the Circle in symmetric games: fails in exactly one family (Theorem 10) | `expand_circle_symmetric_iff` | `WEWayCircle.lean` |
+| Mixed weights: both people must be at 50/50; an average of 1/2 is not enough (Theorem 11) | `only_fifty_fifty_mixed`, `average_is_not_enough` | `WEWayMixed.lean` |
+| Shared pot with mixed weights: every person must clear 1 − r/n (Theorem 12) | `pot_gain_mixed`, `shared_pot_mixed_threshold` | `WEWayMixed.lean` |
+| Offer before Ask over many rounds: the exact patience threshold in δ and α (Theorem 13) | `offer_before_ask_repeated`, `more_we_less_patience` | `WEWayRepeated.lean` |
 | E turned a quarter turn is the square W, the other way the square M | `E_quarter_turn_is_square_W`, `E_three_quarter_turn_is_square_M` | `WEWayLettersD4.lean` |
 | Honest limits: which letters fit depends on the handwriting | `E_never_block_W`, `sigma_never_E`, `sigma_never_square_W` | `WEWayLettersD4.lean` |
 
@@ -90,7 +94,7 @@ Every theorem is a statement about a **mathematical model** of the WEWay Method,
 ```
 paper/    The paper
 docs/     Companion notes: how The WE Way™ framework maps onto the math
-lean/     The six Lean 4 files, all verified 2026-11-29
+lean/     The nine Lean 4 files, verified 2026-11-29 and 2026-11-30
 verify.sh, verify.ps1   Re-check every proof with one command
 CONTRIBUTING.md         How to re-check, challenge and extend the work
 images/   Hand drawings by Michelle Farkas (Shills): the sign and the notation
@@ -109,10 +113,10 @@ The Lean files are written in the style of Google DeepMind's [formal-conjectures
    cd formal-conjectures
    lake exe cache get
    ```
-3. Copy the six files from this repo's `lean/` folder into `formal-conjectures/FormalConjectures/Other/`.
+3. Copy the nine files from this repo's `lean/` folder into `formal-conjectures/FormalConjectures/Other/`.
 4. Build them (WEWayMethod imports WEWayGrid, so let Lake build them together):
    ```sh
-   lake build FormalConjectures.Other.WEWayGrid FormalConjectures.Other.WEWayMethod FormalConjectures.Other.WEWayMaster FormalConjectures.Other.WEWay3Ds FormalConjectures.Other.WEWayLetters FormalConjectures.Other.WEWayLettersD4
+   lake build FormalConjectures.Other.WEWayGrid FormalConjectures.Other.WEWayMethod FormalConjectures.Other.WEWayMaster FormalConjectures.Other.WEWay3Ds FormalConjectures.Other.WEWayLetters FormalConjectures.Other.WEWayLettersD4 FormalConjectures.Other.WEWayCircle FormalConjectures.Other.WEWayMixed FormalConjectures.Other.WEWayRepeated
    ```
    A successful build with no errors means every proof checked. None of the files contains `sorry`. To see which axioms a theorem uses, add a line such as `#print axioms WEWay.only_fifty_fifty` at the end of a file and build again.
 
