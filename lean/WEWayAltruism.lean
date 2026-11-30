@@ -2,7 +2,7 @@
 The WEWay Method is the original work of Michelle Farkas (Shills). Planned home: WE Way Labs.
 WE > ME™, The WE Way™ and Turn ME into WE™ are trademarks; used here exactly as listed.
 
-WE is α: the WE weight and the altruism weight are the same thing.
+WE is α (Theorem 14 in the paper): the WE weight and the altruism weight are the same thing.
 
 Game theorists model altruism by adding a weight `a` on other people's payoffs to a person's
 own payoff: `Alt a = ME + a · WE-part` (Ledyard 1995; Chen, de Keijzer, Kempe and Schäfer
