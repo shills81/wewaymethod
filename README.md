@@ -144,7 +144,7 @@ Neither license grants any right to the marks below. See [TRADEMARKS.md](TRADEMA
 
 ## Marks
 
-"WE > ME"™, "The WE Way"™, "What's in it for WE?"®, "Turn ME into WE"™, "WE before ME"™, Energy Always Finds Its People™ and WE Reset™ are marks of Michelle Farkas (Shills). Planned home: WE Way Labs.
+"WE > ME"™, "The WE Way"™, "What's in it for WE?"™, "Turn ME into WE"™, "WE before ME"™, Energy Always Finds Its People™ and WE Reset™ are marks of Michelle Farkas (Shills). Planned home: WE Way Labs.
 
 ## Cite
 
