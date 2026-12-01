@@ -144,6 +144,8 @@ Michelle Farkas (Shills) writes the method's sum as WE over Σ over ME: the sum 
 
 ## License
 
+© 2026 Michelle Farkas (Shills). The licenses below keep this copyright notice in place: anyone who shares or builds on this work must credit Michelle Farkas (Shills).
+
 - Paper, docs and drawings: [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Credit: Michelle Farkas (Shills).
 - Lean code: [Apache License 2.0](LICENSE-APACHE-2.0.txt), the same license as formal-conjectures.
 
