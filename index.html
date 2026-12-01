@@ -204,12 +204,12 @@ header.top .btn.sm{margin-left:auto}
 .menu a.menu-cta{margin-top:.35rem;justify-content:center;background:var(--accent);color:var(--ink);font-weight:700;border-radius:999px}
 .menu a.menu-cta:hover{background:var(--accent-hover)}
 body.routed section{border-top:0}
-.pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:0 1rem}
-.pager a{display:flex;flex-direction:column;gap:.15rem;text-decoration:none;padding:1rem 1.25rem;border:1px solid var(--rule);border-radius:6px;background:rgba(30,30,32,.85);min-width:0;flex:1 1 240px}
-.pager a small{color:var(--text-muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
-.pager a b{font-family:var(--display);font-weight:800;font-size:1.15rem;color:var(--text)}
-.pager a.next{text-align:right}
-.pager a:hover b{color:var(--accent)}
+.pager{display:flex;justify-content:space-between;align-items:center;gap:.75rem;flex-wrap:wrap;padding-block:.5rem 1.5rem}
+.pager[hidden]{display:none}
+.pager a{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;padding:.55rem 1.1rem;border:1px solid var(--rule);border-radius:999px;background:rgba(30,30,32,.85);color:var(--text);font-size:.92rem;font-weight:600;min-height:44px}
+.pager a.next{margin-left:auto}
+.pager a .arr{color:var(--accent);font-weight:700}
+.pager a:hover{border-color:var(--accent);color:var(--accent)}
 .home-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;margin-top:2.5rem}
 .home-links a{display:block;padding:1.1rem 1.25rem;border:1px solid var(--rule);border-radius:6px;background:rgba(30,30,32,.85);text-decoration:none;color:var(--text)}
 .home-links a b{display:block;font-family:var(--display);font-weight:800;font-size:1.1rem;margin-bottom:.2rem}
@@ -270,7 +270,7 @@ body.routed section{border-top:0}
   </div>
 </div>
 <figure class="banner" id="banner">
-  <img src="assets/banner.webp" width="1500" height="500" alt="Banner on a charcoal field with faint equations: The WE Way, WE > ME in orange, Turn ME into WE, 152 Lean-verified results in the model. On the right, two photos of hand drawings: WE over a sigma over ME inside a circle, and the sign of a mirrored sigma and a sigma back to back at one bar.">
+  <img src="assets/bannerHome.webp" width="1500" height="500" alt="Banner on a charcoal field with faint equations. On the left, a photo of a hand drawing: the letters of ME and WE turned inward and mirrored across one bar, inside an oval. In the middle: The WE Way, WE > ME in orange, Turn ME into WE, 152 Lean-verified results in the model. On the right, two photos of hand drawings: WE over a sigma over ME inside a circle, and the sign of a mirrored sigma and a sigma back to back at one bar.">
   <figcaption>Banner and hand drawings by Michelle Farkas (Shills).</figcaption>
 </figure>
 
@@ -488,8 +488,8 @@ Isilik: https://x.com/isilikai</p>
     all.forEach(function(el){if(el)el.hidden=PAGES[h].indexOf(el.id)<0});
     menu.querySelectorAll('a').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
     var i=ORDER.indexOf(h),p=ORDER[i-1],n=ORDER[i+1],html='';
-    if(p)html+='<a class="prev" href="#'+p+'"><small>Previous</small><b>'+NAMES[p]+'</b></a>';
-    if(n)html+='<a class="next" href="#'+n+'"><small>Next</small><b>'+NAMES[n]+'</b></a>';
+    if(p)html+='<a class="prev" href="#'+p+'" aria-label="Previous: '+NAMES[p]+'"><span class="arr" aria-hidden="true">←</span>'+NAMES[p]+'</a>';
+    if(n)html+='<a class="next" href="#'+n+'" aria-label="Next: '+NAMES[n]+'">'+NAMES[n]+'<span class="arr" aria-hidden="true">→</span></a>';
     pager.innerHTML=html;pager.hidden=h==='top';closing.hidden=(h==='invite'||h==='top');
     document.title=(h==='top'?'':NAMES[h]+' · ')+'SHILLS — The WE Way™ | Speaker';
     window.scrollTo(0,0);
