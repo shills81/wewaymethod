@@ -326,7 +326,7 @@ body.routed section{border-top:0}
   <div class="bar">
     <a class="mark" href="#top">SHILLS</a>
     <a class="btn sm hide-sm" href="#invite">Get in touch</a>
-    <button hidden class="sbtn" id="sbtn" type="button" aria-expanded="false" aria-controls="search" aria-label="Search the site"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="sbtn" id="sbtn" type="button" aria-expanded="false" aria-controls="search" aria-label="Search the site"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -740,7 +740,7 @@ Isilik: https://x.com/isilikai</p>
       <div class="full"><label for="f-org">Organization or event <span class="opt">(optional)</span></label><input id="f-org" name="org"></div>
       <div class="full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="What are you curious about? If it's an event, include the date, the audience, and the format."></textarea></div>
       <div class="full" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center"><button class="btn" type="submit">Send</button><p id="formstatus" role="status" aria-live="polite"></p></div>
-      <p class="formnote full">Pressing Send opens your email app with the details filled in, addressed to speaking@wewaymethod.com.</p>
+      <p class="formnote full">Your message goes straight to Shills. You can also write to speaking@wewaymethod.com.</p>
     </form>
   </div>
 </section>
@@ -775,10 +775,17 @@ Isilik: https://x.com/isilikai</p>
   });
   document.getElementById('invite-form').addEventListener('submit',function(e){
     e.preventDefault();
-    var f=e.target,g=function(n){return (f.elements[n]&&f.elements[n].value)||''};
-    var body='Name: '+g('name')+'\nEmail: '+g('email')+'\nInterested in: '+[].map.call(f.querySelectorAll('input[name=interest]:checked'),function(x){return x.value}).join(', ')+'\nOrganization or event: '+g('org')+'\n\n'+g('message');
-    location.href='mailto:speaking@wewaymethod.com?subject='+encodeURIComponent('Hello from '+(g('name')||'the WE Way site'))+'&body='+encodeURIComponent(body);
-    document.getElementById('formstatus').textContent='Your email app should open now. If it does not, write to speaking@wewaymethod.com.';
+    /*GF*/var f=e.target,st=document.getElementById('formstatus'),g=function(n){return ((f.elements[n]&&f.elements[n].value)||'').trim()};
+    var ints=[].map.call(f.querySelectorAll('input[name=interest]:checked'),function(x){return x.value});
+    var miss=[];if(!g('name'))miss.push('your name');if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(g('email')))miss.push('a valid email');if(!ints.length)miss.push('at least one interest');
+    if(miss.length){st.textContent='Please add '+miss.join(', ')+'.';return}
+    var d=new URLSearchParams();d.append('emailAddress',g('email'));d.append('entry.467839968',g('name'));ints.forEach(function(v){d.append('entry.550582490',v)});
+    d.append('entry.62606260',g('org'));d.append('entry.1025631538',g('message'));
+    var btn=f.querySelector('button[type=submit]');btn.disabled=true;st.textContent='Sending…';
+    fetch('https://docs.google.com/forms/d/e/1FAIpQLSfqp5SN6XLSxQPa_9CewVhIZX3GnJFZawTg1tFU4EbE-86J8Q/formResponse',{method:'POST',mode:'no-cors',body:d})
+      .then(function(){f.reset();st.textContent='Thank you. Your message is in, and I\u2019ll be in touch soon.'})
+      .catch(function(){st.textContent='That did not go through. Please try again, or write to speaking@wewaymethod.com.'})
+      .then(function(){btn.disabled=false});/*GF-END*/
   });
 /* Find your balance (toy example in the model) */
   (function(){
