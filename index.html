@@ -75,7 +75,7 @@ nav.anchors a:hover{color:var(--text)}
 /* hero */
 .hero{padding-block:4.5rem 2.5rem}
 .hero .wrap{position:relative}
-.hero-sign{display:block;width:120px;height:auto;margin:0 0 1.25rem auto;opacity:.92}
+.hero-sign{position:absolute;top:-2.75rem;right:max(20px,env(safe-area-inset-right,0px));width:clamp(72px,11vw,96px);height:auto;margin:0;opacity:.92}
 @media (min-width:900px){.hero-sign{position:absolute;top:.5rem;right:max(20px,env(safe-area-inset-right,0px));width:clamp(240px,27vw,340px);margin:0}.hero h1,.hero .idea{max-width:calc(100% - clamp(240px,27vw,340px) - 2rem)}}
 .eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);font-weight:600;margin:0 0 1.25rem}
 .hero h1{font-family:var(--display);font-weight:900;font-size:clamp(2.3rem,6.4vw,4.4rem);line-height:1.02;letter-spacing:-.035em;margin:0 0 2rem;text-wrap:balance}
@@ -184,7 +184,24 @@ ol.art-steps{padding-left:1.25rem;margin:.5rem 0 1rem}ol.art-steps li{margin-bot
 .assess{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.5rem 2rem;align-items:center;margin:2.25rem 0 0;padding:1.5rem;background:var(--bg-elevated);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:8px}
 .assess h3{margin:.15rem 0 .4rem}.assess p{margin:0 0 .5rem}.assess .btn{white-space:nowrap}
 @media (max-width:720px){.assess{grid-template-columns:1fr}.assess .btn{justify-self:start}}
-.testimonial{margin:2.25rem 0 0;padding:0 0 0 1.25rem;border-left:3px solid var(--accent)}
+.play{margin:2rem 0;padding:1.5rem;background:var(--bg-elevated);border-radius:14px;border:1px solid var(--rule)}
+.play h3{margin:.2rem 0 .5rem}
+.play-ctl{display:flex;align-items:center;gap:.8rem;margin:1rem 0 .4rem;font-weight:700;font-size:.9rem}
+.play-ctl input{flex:1;accent-color:var(--accent);min-height:44px}
+.play-read{font-size:.95rem;color:var(--text-muted);margin:.2rem 0 1rem}.play-read b{color:var(--text)}
+.play-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
+@media (max-width:620px){.play-opts{grid-template-columns:1fr}}
+.opt{padding:.9rem;border-radius:10px;border:1px solid var(--rule);background:var(--bg);transition:border-color .2s}
+.opt.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.opt h4{margin:0 0 .5rem;font-size:1rem;display:flex;justify-content:space-between;gap:.5rem}
+.opt h4 em{font-style:normal;font-size:.75rem;color:var(--ink);background:var(--accent);border-radius:999px;padding:.1rem .55rem;font-weight:700}
+.bar{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--text-muted);margin:.25rem 0}
+.bar span{width:2.6rem}.bar i{display:block;height:8px;border-radius:4px;background:var(--text-muted)}
+.bar.me i{background:var(--paper)}.bar.we i{background:var(--accent)}
+.opt .tot{font-size:.82rem;margin-top:.45rem;color:var(--text-muted)}.opt .tot b{color:var(--text)}
+.play-verdict{margin:1rem 0;font-family:var(--serif);font-size:1.15rem}
+.btn-s{min-height:40px;padding:.4rem 1rem;font-size:.88rem;margin-bottom:.5rem}
+.testimonial{margin:2.25rem 0 0;}.testimonial+.testimonial{margin-top:1.5rem}.testimonial{padding:0 0 0 1.25rem;border-left:3px solid var(--accent)}
 .testimonial blockquote{margin:0;font-family:var(--serif);font-size:1.25rem;line-height:1.5;color:var(--text)}
 .testimonial figcaption{margin-top:.6rem;font-size:.88rem;color:var(--text-muted)}.testimonial b{color:var(--text);font-weight:600}
 /* stages */
@@ -328,6 +345,10 @@ body.routed section{border-top:0}
     <figure class="testimonial">
       <blockquote>“Simply put, Michelle is the best dot-connector I've ever had the pleasure to work with. She is unmatched in her ability to connect people, bring them together and make extraordinary things happen.”</blockquote>
       <figcaption><b>Maricel Squire</b>, EVP, Business Operations at AMI. LinkedIn recommendation, May 2025.</figcaption>
+    </figure>
+    <figure class="testimonial">
+      <blockquote>“I love how you create not only a place to see things but also interact with them. I feel the visual aesthetic is something you have very clear when it comes to the colors, design and also the typography that you use for it. … From the general sense I love how you create web pages and how they are so beautiful and complete.”</blockquote>
+      <figcaption><b>Luko</b>, Co-founder and President of OneLove DAO.</figcaption>
     </figure>
     <div class="assess">
       <div>
@@ -729,6 +750,30 @@ Isilik: https://x.com/isilikai</p>
     location.href='mailto:speaking@wewaymethod.com?subject='+encodeURIComponent('Hello from '+(g('name')||'the WE Way site'))+'&body='+encodeURIComponent(body);
     document.getElementById('formstatus').textContent='Your email app should open now. If it does not, write to speaking@wewaymethod.com.';
   });
+/* Find your balance (toy example in the model) */
+  (function(){
+    var r=document.getElementById('alpha');if(!r)return;
+    var O=[{n:'Grab',me:7,we:1},{n:'Share',me:5,we:5},{n:'Over-give',me:1,we:7}];
+    function draw(){
+      var a=r.value/100,best=-1,bi=0;
+      O.forEach(function(o,i){o.v=(1-a)*o.me+a*o.we;if(o.v>best+1e-9){best=o.v;bi=i}});
+      var ties=O.filter(function(o){return Math.abs(o.v-best)<1e-9}).length;
+      var deg=Math.round(Math.atan2(a,1-a)*180/Math.PI);
+      document.getElementById('alpha-out').innerHTML='α = <b>'+a.toFixed(2)+'</b> · ME '+Math.round((1-a)*100)+'% / WE '+Math.round(a*100)+'% · SVO angle '+deg+'°';
+      document.getElementById('play-opts').innerHTML=O.map(function(o,i){
+        return '<div class="opt'+(i===bi?' on':'')+'"><h4>'+o.n+(i===bi?'<em>Your pick</em>':'')+'</h4>'+
+        '<div class="bar me"><span>You</span><i style="width:'+o.me*12+'px"></i>'+o.me+'</div>'+
+        '<div class="bar we"><span>Them</span><i style="width:'+o.we*12+'px"></i>'+o.we+'</div>'+
+        '<div class="tot">Pair total <b>'+(o.me+o.we)+'</b> · your WE payoff '+o.v.toFixed(1)+'</div></div>'}).join('');
+      var p=O[bi],t=p.me+p.we;
+      document.getElementById('play-verdict').textContent= ties>1 ? 'A tie: the model sees more than one option as equally good here.' :
+        t===10 ? 'You pick Share. The pair gets the most it can: 10.' :
+        (p.n==='Grab' ? 'Too much ME: you grab, and the pair loses '+(10-t)+'.' : 'Too much WE: you over-give, and the pair loses '+(10-t)+'.');
+    }
+    r.addEventListener('input',draw);
+    document.getElementById('snap').addEventListener('click',function(){r.value=50;draw();r.focus()});
+    draw();
+  })();
 /* page routing: one section group per hash; with JS off everything shows */
   var PAGES={top:['top','banner'],about:['about','book'],weway:['weway'],proof:['proof'],talks:['talks','formats'],stages:['stages'],art:['art'],media:['media'],invite:['invite']};
   var ORDER=['top','about','weway','proof','talks','stages','art','media','invite'];
