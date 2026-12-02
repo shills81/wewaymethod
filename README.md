@@ -6,7 +6,7 @@
 
 # The WEWay Method as mathematics
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699768.svg)](https://doi.org/10.5281/zenodo.24699768)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24736341.svg)](https://doi.org/10.5281/zenodo.24736341)
 
 **The WEWay Method is the original work of Michelle Farkas (Shills).** She built it through practice from 2018 to 2022, presented its earlier form, the 3 D's of digital, in public in 2023, and has taught it since as The WE Way™.
 
@@ -14,7 +14,7 @@ This repository turns the method into precise mathematics and checks every proof
 
 > **Status: paper version 3.0 (December 2, 2026).** The [paper](paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md) has 187 theorems and lemmas by Michelle Farkas (Shills) verified in Lean across fifteen files, none unproven and no `sorry`. Answered in version 1.0: [mixed WE weights](https://github.com/shills81/wewaymethod/issues/3), [Offer before Ask over many rounds](https://github.com/shills81/wewaymethod/issues/4), and which symmetric games [Expand the Circle always helps](https://github.com/shills81/wewaymethod/issues/2). New in version 3.0: first answers to the two open problems. When the two people's payoffs differ, Expand the Circle helps the outcome a pair settles on in every potential game (Theorem 17), and on a [network](https://github.com/shills81/wewaymethod/issues/5) WE can spread through a hub but never along a line or a ring (Theorem 18). Both problems stay open in general, and the paper says so. Version 3.0 also reports a [pilot with eleven AI models](study/ai-pilot/REPORT.md): told to be selfish, they went to ME; one sentence of The WE Way™ pulled them back, and the two largest (Claude Opus 5.5 and Fable 5.2) landed near the 50/50 balance. That is pilot data, not a theorem: α there describes choices on point-split tasks, not a model's values. The paper has not been peer reviewed, and the proofs cover the model, not real-world behavior. The [real-world study](https://github.com/shills81/wewaymethod/issues/6) is being planned. See all [open issues](https://github.com/shills81/wewaymethod/issues).
 >
-> **Cite it:** archived on Zenodo: version 3.0 gets its DOI when it is released; version 1.2 is [doi:10.5281/zenodo.24699768](https://doi.org/10.5281/zenodo.24699768) (version 1.1: [doi:10.5281/zenodo.24699079](https://doi.org/10.5281/zenodo.24699079); version 1.0: [doi:10.5281/zenodo.24693070](https://doi.org/10.5281/zenodo.24693070)). GitHub's "Cite this repository" button gives the full citation.
+> **Cite it:** archived on Zenodo: version 3.0 is [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341) (version 1.2: [doi:10.5281/zenodo.24699768](https://doi.org/10.5281/zenodo.24699768); version 1.1: [doi:10.5281/zenodo.24699079](https://doi.org/10.5281/zenodo.24699079); version 1.0: [doi:10.5281/zenodo.24693070](https://doi.org/10.5281/zenodo.24693070)). GitHub's "Cite this repository" button gives the full citation.
 
 ## Check it yourself
 
