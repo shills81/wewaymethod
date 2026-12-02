@@ -134,6 +134,10 @@ details{margin-top:1rem}
 summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:.92rem;min-height:44px;display:flex;align-items:center}
 
 /* stages */
+ul.results{margin:0 0 2.5rem;padding-left:1.25rem}
+ul.results li{margin-bottom:.85rem;padding-left:.25rem}
+ul.results li:last-child{margin-bottom:0}
+#proof .lead{margin-bottom:1.5rem}
 ul.stages{list-style:none;padding:0;margin:0}
 ul.stages li{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding-block:1rem;border-top:1px solid var(--rule)}
 ul.stages li:first-child{border-top:0}
@@ -324,7 +328,7 @@ body.routed section{border-top:0}
     <h2>The math</h2>
     <p class="lead">The headline result: in the model, only a 50/50 balance between ME and WE always gives the best outcome for the pair.</p>
     <p>A few more results from the paper, in plain words. All of them are about the model.</p>
-    <ul>
+    <ul class="results">
       <li>How much you weigh WE is one number, α. At α = ½, ME and WE count equally, and that is the balance point.</li>
       <li>You cannot be an altruist without WE: caring about the other person shows up in the model as a share of WE.</li>
       <li>A standard psychology measure of how people share, the social value orientation angle, maps straight onto α. An angle of 45° is exactly 50/50.</li>
