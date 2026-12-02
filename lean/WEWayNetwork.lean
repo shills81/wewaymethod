@@ -30,7 +30,7 @@ Results:
 So under copy-the-better-scorer, WE spreads through a hub with a big enough WE circle and
 cannot spread along a line or a ring. The theorems cover the model, not real behavior.
 
-Status: written 2026-12-01; compiles in Lean 4.33.1 with Mathlib (formal-conjectures), checked on the laptop 2026-12-01; no sorry. Axiom check pending.
+Status: written 2026-12-01; compiles in Lean 4.33.1 with Mathlib (formal-conjectures), checked on the laptop 2026-12-01; no sorry; every theorem and lemma depends only on the standard axioms (propext, Classical.choice, Quot.sound), checked 2026-12-02.
 -/
 module
 

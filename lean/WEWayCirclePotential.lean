@@ -35,7 +35,7 @@ of the games where "the worst stable outcome never gets worse" fails do so only 
 there is no stable outcome at all at the lower weight. That cannot happen in a potential
 game (`exists_stable`).
 
-Status: written 2026-12-01; compiles in Lean 4.33.1 with Mathlib (formal-conjectures), checked on the laptop 2026-12-01; no sorry. Axiom check pending.
+Status: written 2026-12-01; compiles in Lean 4.33.1 with Mathlib (formal-conjectures), checked on the laptop 2026-12-01; no sorry; every theorem and lemma depends only on the standard axioms (propext, Classical.choice, Quot.sound), checked 2026-12-02.
 -/
 module
 
