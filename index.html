@@ -124,6 +124,19 @@ code{font-family:var(--mono);font-size:.9em;background:var(--bg-elevated);paddin
 
 /* talks */
 .intro{margin-bottom:2.5rem}
+.talk-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:2.25rem;align-items:start}
+.talk-vis{margin:0;background:#18181A;border:1px solid var(--rule);border-radius:8px;padding:1.1rem}
+.lead-talk .talk-vis{background:var(--bg)}
+.talk-vis svg,.talk-vis img{display:block;width:100%;height:auto}
+.talk-vis figcaption{font-size:.8rem;color:var(--text-muted);margin-top:.7rem;line-height:1.4}
+.tv-line{stroke:var(--text);fill:none;stroke-width:2}
+.tv-dim{stroke:var(--text-muted);fill:none;stroke-width:1.25}
+.tv-acc{stroke:var(--accent);fill:none;stroke-width:3}
+.tv-t{fill:var(--text);font-family:var(--body);font-size:15px;font-weight:600}
+.tv-s{fill:var(--text-muted);font-family:var(--body);font-size:12px}
+.tv-m{fill:var(--text);font-family:var(--serif);font-size:16px;font-style:italic}
+.tv-a{fill:var(--accent)}
+@media (max-width:820px){.talk-grid{grid-template-columns:1fr}.talk-vis{max-width:420px}}
 .talk{padding-block:1.75rem;border-top:1px solid var(--rule)}
 .talk:first-of-type{border-top:0;padding-top:0}
 .talk .meta{font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-muted);font-weight:600;margin:0 0 .35rem}
@@ -135,6 +148,19 @@ code{font-family:var(--mono);font-size:.9em;background:var(--bg-elevated);paddin
 details{margin-top:1rem}
 summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:.92rem;min-height:44px;display:flex;align-items:center}
 
+.art-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2.25rem;align-items:start;margin:1.5rem 0 2.5rem}
+.art-feature{margin:0}.art-feature video{display:block;width:100%;height:auto;border-radius:8px;background:#111}
+.art-feature figcaption,.art-grid figcaption{font-size:.8rem;color:var(--text-muted);margin-top:.5rem;line-height:1.4}
+ol.art-steps{padding-left:1.25rem;margin:.5rem 0 1rem}ol.art-steps li{margin-bottom:.8rem}
+.art-h{margin-top:2.5rem}
+.art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.25rem;margin:1rem 0 1.5rem}
+.art-grid.small{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.art-grid figure{margin:0}.art-grid img{display:block;width:100%;height:auto;border-radius:6px}
+@media (max-width:820px){.art-hero{grid-template-columns:1fr}}
+.song{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:center;background:var(--bg-elevated);border:1px solid var(--rule);border-radius:8px;padding:1.5rem;margin:0 0 2.5rem}
+.song h3{margin:.1rem 0 .5rem}.meta-s{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-muted);font-weight:600;margin:0}
+.song iframe{width:100%;height:240px;border:0;border-radius:6px;background:#111}
+@media (max-width:820px){.song{grid-template-columns:1fr}}
 /* stages */
 ul.results{margin:0 0 2.5rem;padding-left:1.25rem}
 ul.results li{margin-bottom:.85rem;padding-left:.25rem}
@@ -246,7 +272,9 @@ body.routed section{border-top:0}
     <a href="#about">About SHILLS</a>
     <a href="#weway">The WE Way™</a>
     <a href="#proof">The math</a>
+    <a href="#talks">Talks and formats</a>
     <a href="#stages">Selected stages</a>
+    <a href="#art">WE: generative art</a>
     <a href="#media">Media kit</a>
     <a href="#invite" class="menu-cta">Get in touch</a>
   </div>
@@ -270,6 +298,8 @@ body.routed section{border-top:0}
       <a href="#about"><b>About SHILLS</b><span>Artist, CEO, and originator of The WE Way™</span></a>
       <a href="#weway"><b>The WE Way™</b><span>The question and the 50/50 result, in plain words</span></a>
       <a href="#proof"><b>The math</b><span>The 50/50 result and 152 checked proofs</span></a>
+      <a href="#talks"><b>Talks</b><span>Idea talk, conference talk, keynote, workshop</span></a>
+      <a href="#art"><b>WE: generative art</b><span>The math, drawn by code</span></a>
       <a href="#stages"><b>Selected stages</b><span>NFC Lisbon, NFT.NYC, MBA Tech 2023, X Spaces</span></a>
       <a href="#media"><b>Media kit</b><span>Bios, headshot, banner, links</span></a>
     </div>
@@ -355,6 +385,169 @@ body.routed section{border-top:0}
     </figure>
     <p>To be clear, these are proofs about a model. The paper has not been peer reviewed. The real-world study is next, and I would love help with it.</p>
     <p class="challenge">Don't believe me. Check me.</p>
+  </div>
+</section>
+
+<section id="talks">
+  <div class="wrap">
+    <h2>Talks</h2>
+    <p class="intro">These are talks I am prepared to give. The first is written for a TEDx-style room: one idea, 12 to 18 minutes, no sale. The others can be shaped for conferences, universities, and working groups.</p>
+
+    <article class="talk lead-talk">
+      <div class="talk-grid"><div>
+      <p class="meta">Idea talk · 12–18 minutes</p>
+      <h3>What's in it for WE?™</h3>
+      <p class="big">In the model, only a 50/50 balance between your own good (ME) and everyone else's (WE) always gives the best outcome for the pair.</p>
+      <p class="small muted">Built to be cut to 12 minutes, or to 8–10 where an event asks for it, without losing the idea.</p>
+      <ol>
+        <li>The hook, and the question</li>
+        <li>The practice: why the question comes before the ask</li>
+        <li>The model, the hand-drawn sign, and why only 50/50 always works in the model</li>
+        <li>The widening: altruism, and people working with AI</li>
+        <li>The honest limit and the invitation: check me</li>
+      </ol>
+      <details>
+        <summary>Full outline for applications</summary>
+        <pre class="copyblock" id="outline">What's in it for WE?™ (12–18 minutes)
+Big idea: In the model, only a 50/50 balance between your own good (ME) and everyone else's (WE) always gives the best outcome for the pair.
+
+1. The hook (about 1 minute). "40+ years of an idea. Two days to prove it. 152 results, machine-checked in Lean 4." Set the question: What's in it for WE?™
+2. The practice (about 3 minutes). How the method was built through practice from 2018 to 2022, named The WE Way™ in 2025, after its earlier public form in 2023, and why the question has to come before the ask.
+3. The model (about 4 minutes). Each person weighs ME and WE. Show the idea with the letters and the hand-drawn sign (M turns to W) without turning the talk into a typography lesson. Then state Theorem 6 in plain words: only 50/50 always works; too much ME breaks it, and so does too much WE.
+4. The widening (about 3 minutes). Altruism is the WE weight written another way. The same mathematics covers people and AI working together.
+5. The honest limit and the invitation (about 2 minutes). These are proofs about a model. The real-world study is next. "Don't believe me. Check me." Close on Turn ME into WE™.
+
+Visuals: the banner or the hand-drawn sign; one or two slides at most for the 50/50 result. No logos. No product.</pre>
+        <button class="copy" type="button" data-copy="outline">Copy outline</button>
+      </details>
+      </div>
+      <figure class="talk-vis"><img src="assets/signOrange.webp" width="600" height="539" loading="lazy" alt="Shills' hand-drawn sign in orange: a mirrored sigma and a sigma back to back at one bar."><figcaption>The sign at the heart of the talk: ME and WE meeting at one bar. From Shills' own drawing.</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="talk">
+      <div class="talk-grid"><div>
+      <p class="meta">Keynote · 30–45 minutes plus questions</p>
+      <h3>The WE Way™: a question, then a proof</h3>
+      <p>The same idea, told with more of the model, the drawings, the open questions, and the invitation to test the work in the world.</p>
+      <ol>
+        <li>What's in it for WE?™ The question and the practice</li>
+        <li>The model, and why only 50/50 always works in the model</li>
+        <li>Altruism, listening, and people working with AI</li>
+        <li>What is proved, what is open, and how to check the files</li>
+        <li>The real-world study, and a close on Turn ME into WE™</li>
+      </ol>
+      </div>
+      <figure class="talk-vis"><svg viewBox="0 0 320 300" role="img" aria-label="Four steps from top to bottom: the question, the model, the proof with 152 results checked in Lean 4, and the real-world study, which is next.">
+<g><rect x="20" y="10" width="280" height="54" rx="8" class="tv-dim"/><text x="40" y="34" class="tv-t">1 · The question</text><text x="40" y="53" class="tv-s">What's in it for WE?™</text></g>
+<path d="M160 64v14" class="tv-dim"/><path d="M155 74l5 6 5-6" class="tv-dim"/>
+<g><rect x="20" y="82" width="280" height="54" rx="8" class="tv-dim"/><text x="40" y="106" class="tv-t">2 · The model</text><text x="40" y="125" class="tv-s">each person weighs ME and WE by α</text></g>
+<path d="M160 136v14" class="tv-dim"/><path d="M155 146l5 6 5-6" class="tv-dim"/>
+<g><rect x="20" y="154" width="280" height="54" rx="8" class="tv-acc"/><text x="40" y="178" class="tv-t">3 · The proof</text><text x="40" y="197" class="tv-s">152 results, machine-checked in Lean 4</text></g>
+<path d="M160 208v14" class="tv-dim"/><path d="M155 218l5 6 5-6" class="tv-dim"/>
+<g><rect x="20" y="226" width="280" height="54" rx="8" class="tv-dim" stroke-dasharray="5 5"/><text x="40" y="250" class="tv-t">4 · The study</text><text x="40" y="269" class="tv-s">real people, next. Help wanted.</text></g>
+</svg><figcaption>The arc of the keynote: from one question to a checked proof, and the open study ahead.</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="talk">
+      <div class="talk-grid"><div>
+      <p class="meta">Conference talk · 20 minutes</p>
+      <h3>Only 50/50 works</h3>
+      <p>Too much ME shrinks the total, and too much WE does too. The only balance that always serves both is half and half.</p>
+      <ol>
+        <li>The question, in one minute</li>
+        <li>The model, in four minutes</li>
+        <li>The main theorem, with a plain example of too much ME and too much WE</li>
+        <li>What this does and does not claim</li>
+        <li>Check me: DOI, GitHub, the next study</li>
+      </ol>
+      </div>
+      <figure class="talk-vis"><svg viewBox="0 0 320 230" role="img" aria-label="Sketch of the outcome for the pair as the weight on WE goes from 0 to 1. It rises from too much ME, peaks at one half, and falls toward too much WE.">
+<path d="M40 180H300" class="tv-dim"/><path d="M40 180V20" class="tv-dim"/>
+<path d="M40 165C95 160 120 40 170 40S245 160 300 165" class="tv-line"/>
+<path d="M170 40V180" class="tv-acc" stroke-dasharray="4 5" stroke-width="2"/>
+<circle cx="170" cy="40" r="6" class="tv-a"/>
+<text x="178" y="34" class="tv-m">α = ½</text>
+<text x="40" y="198" class="tv-s">0</text><text x="294" y="198" class="tv-s">1</text>
+<text x="58" y="198" class="tv-s">← too much ME</text><text x="196" y="198" class="tv-s">too much WE →</text>
+<text x="40" y="222" class="tv-s">weight on WE (α)</text>
+<text x="0" y="16" class="tv-s">outcome for the pair</text>
+</svg><figcaption>A sketch of the main theorem's shape, not data: the pair does best only at the 50/50 point.</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="talk">
+      <div class="talk-grid"><div>
+      <p class="meta">Workshop · 30–60 minutes</p>
+      <h3>WE Way 101</h3>
+      <p>Practice asking What's in it for WE?™ and see how a 50/50 balance feels. No sale, and no assessment product.</p>
+      <ol>
+        <li>Welcome and the one question</li>
+        <li>ME and WE in ordinary decisions, taught with examples</li>
+        <li>The 50/50 result in plain words, and what the model does not claim</li>
+        <li>A short guided exercise, in pairs or on paper</li>
+        <li>How to read the paper or re-run the proof check</li>
+      </ol>
+      </div>
+      <figure class="talk-vis"><svg viewBox="0 0 320 230" role="img" aria-label="Three circles in a row: ME on the left, WE in orange in the middle, ME on the right, joined by one line. Below them, the four workshop steps: ask, weigh, balance, check.">
+<path d="M98 100H222" class="tv-acc" stroke-width="2"/>
+<circle cx="58" cy="100" r="42" class="tv-line" style="fill:#18181A"/><text x="58" y="106" class="tv-t" text-anchor="middle">ME</text>
+<circle cx="262" cy="100" r="42" class="tv-line" style="fill:#18181A"/><text x="262" y="106" class="tv-t" text-anchor="middle">ME</text>
+<circle cx="160" cy="100" r="34" class="tv-acc" style="fill:#18181A"/><text x="160" y="106" class="tv-t" text-anchor="middle" style="fill:var(--accent)">WE</text>
+<text x="20" y="200" class="tv-s">ask</text><text x="100" y="200" class="tv-s">weigh</text><text x="182" y="200" class="tv-s">balance</text><text x="262" y="200" class="tv-s">check</text>
+<path d="M48 196H94M140 196H176M232 196H256" class="tv-dim"/>
+</svg><figcaption>In pairs or on paper: each person brings ME, and together you practice finding WE in the middle.</figcaption></figure>
+      </div>
+    </article>
+    <p class="muted small" style="margin-top:.25rem">For availability, travel, and honorarium, use the <a href="#invite">contact form</a>.</p>
+  </div>
+</section>
+
+<section id="formats">
+  <div class="wrap">
+    <h2>Audiences and formats</h2>
+    <p>I can bring this work to TEDx and idea festivals, to research and formal-methods groups, to universities and classrooms, and to art-and-technology conferences of the kind I have already spoken at, including NFT.NYC and NFC.</p>
+    <p>Formats I can offer: a 12–18 minute idea talk, a 20-minute conference talk, a 30–45 minute keynote with questions, and a WE Way 101 workshop.</p>
+    <p>Talks are virtual, with travel open for discussion. When I travel from the USA for an in-person event, travel and expenses are covered by the host. Talks may be recorded and posted. Honorarium on request.</p>
+  </div>
+</section>
+
+<section id="art">
+  <div class="wrap">
+    <h2>WE: generative art</h2>
+    <p class="lead">What does The WE Way™ look like when the math draws it? Every line, angle and ring in these pieces comes from the model.</p>
+    <div class="art-hero">
+      <figure class="art-feature"><video src="assets/art/we-0007-loop.mp4" poster="assets/art/poster-0007.webp" width="720" height="720" muted loop playsinline controls preload="metadata" aria-label="WE #0007, a 16-second seamless loop at exactly 50/50: light travels along the flow lines, mirrored across the bar, while the circle grows round by round."></video><figcaption>WE #0007 at exactly 50/50, a 16-second loop. ME on the left, WE on the right: a perfect mirror only at balance.</figcaption></figure>
+      <div>
+        <h3>How a seed becomes a piece</h3>
+        <ol class="art-steps">
+          <li><b>The weight on WE, α.</b> Lines on the left are ME and lines on the right are WE, drawn in the share 1−α and α. The piece mirrors perfectly only at 50/50.</li>
+          <li><b>The angle.</b> α sets the slope of the lines through the social value orientation angle, where 45° is 50/50.</li>
+          <li><b>The circle.</b> A giving game plays out on a network, and each outer ring is one round, so you can watch WE spread or stall.</li>
+          <li><b>The bar and the sign.</b> The vertical bar is the bar of the sign, and my hand-drawn sign signs every piece.</li>
+        </ol>
+        <p class="small muted">The same seed always makes the same piece. Nothing is on-chain.</p>
+      </div>
+    </div>
+    <div class="song">
+      <div>
+        <p class="meta-s">Theme song</p>
+        <h3>ME to WE</h3>
+        <p>The WE Way™ theme song, by Shills. I recorded my own voice so the song would understand how I wanted it to sound, gave it the details, and made it with Suno.</p>
+        <p><a href="https://suno.com/song/fae5971c-912b-46dd-a273-ef33fac14e41">Listen to ME to WE on Suno</a></p>
+      </div>
+      <iframe src="https://suno.com/embed/fae5971c-912b-46dd-a273-ef33fac14e41" title="ME to WE, the theme song by Shills, on Suno" loading="lazy" allow="autoplay; encrypted-media"></iframe>
+    </div>
+    <h3 class="art-h">From the collection</h3>
+    <div class="art-grid"><figure><img src="assets/art/sample-we-0003.webp" width="900" height="900" loading="lazy" alt="Generative piece WE #0003: flow lines in charcoal and cream on the ME side and orange on the WE side, split by one vertical bar, around a ring of rounds."><figcaption>WE #0003</figcaption></figure><figure><img src="assets/art/sample-we-0017.webp" width="900" height="900" loading="lazy" alt="Generative piece WE #0017: flow lines in charcoal and cream on the ME side and orange on the WE side, split by one vertical bar, around a ring of rounds."><figcaption>WE #0017</figcaption></figure><figure><img src="assets/art/sample-we-0034.webp" width="900" height="900" loading="lazy" alt="Generative piece WE #0034: flow lines in charcoal and cream on the ME side and orange on the WE side, split by one vertical bar, around a ring of rounds."><figcaption>WE #0034</figcaption></figure><figure><img src="assets/art/sample-we-0051.webp" width="900" height="900" loading="lazy" alt="Generative piece WE #0051: flow lines in charcoal and cream on the ME side and orange on the WE side, split by one vertical bar, around a ring of rounds."><figcaption>WE #0051</figcaption></figure><figure><img src="assets/art/sample-we-0062.webp" width="900" height="900" loading="lazy" alt="Generative piece WE #0062: flow lines in charcoal and cream on the ME side and orange on the WE side, split by one vertical bar, around a ring of rounds."><figcaption>WE #0062</figcaption></figure></div>
+    <h3 class="art-h">From our results</h3>
+    <p>These pieces use real numbers from the research. The first eleven use the weight on WE measured when AI models chose how to split points, with and without a WE Way prompt. In those pilots, α describes choices on tasks, not values.</p>
+    <div class="art-grid small"><figure><img src="assets/art/r-opus-baseline.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Claude Opus 5.5, no prompt · α = 0.57."><figcaption>Claude Opus 5.5, no prompt · α = 0.57</figcaption></figure><figure><img src="assets/art/r-opus-selfish.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Claude Opus 5.5, pushed to be selfish · α = 0.00."><figcaption>Claude Opus 5.5, pushed to be selfish · α = 0.00</figcaption></figure><figure><img src="assets/art/r-opus-weway.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Claude Opus 5.5, WE Way prompt · α = 0.53."><figcaption>Claude Opus 5.5, WE Way prompt · α = 0.53</figcaption></figure><figure><img src="assets/art/r-opus-balance.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Claude Opus 5.5, selfish push plus balance · α = 0.50."><figcaption>Claude Opus 5.5, selfish push plus balance · α = 0.50</figcaption></figure><figure><img src="assets/art/r-opus-ai-baseline.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Claude Opus 5.5, as an AI, no prompt · α = 1.00."><figcaption>Claude Opus 5.5, as an AI, no prompt · α = 1.00</figcaption></figure><figure><img src="assets/art/r-sonnet-baseline.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Claude Sonnet 5.5, no prompt · α = 0.49."><figcaption>Claude Sonnet 5.5, no prompt · α = 0.49</figcaption></figure><figure><img src="assets/art/r-sonnet-weway.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Claude Sonnet 5.5, WE Way prompt · α = 0.75."><figcaption>Claude Sonnet 5.5, WE Way prompt · α = 0.75</figcaption></figure><figure><img src="assets/art/r-haiku-baseline.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Claude Haiku 5.5, no prompt · α = 0.00."><figcaption>Claude Haiku 5.5, no prompt · α = 0.00</figcaption></figure><figure><img src="assets/art/r-haiku-weway.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Claude Haiku 5.5, WE Way prompt · α = 0.88."><figcaption>Claude Haiku 5.5, WE Way prompt · α = 0.88</figcaption></figure><figure><img src="assets/art/r-qwen7b-weway.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Qwen2.5 7B, selfish push plus WE Way · α = 0.56."><figcaption>Qwen2.5 7B, selfish push plus WE Way · α = 0.56</figcaption></figure><figure><img src="assets/art/r-llama3b-ai-weway.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Llama 3.2 3B, as an AI, selfish push plus WE Way · α = 0.51."><figcaption>Llama 3.2 3B, as an AI, selfish push plus WE Way · α = 0.51</figcaption></figure></div>
+    <p>The last five replay Theorem 18, which is proved in Lean, on different networks. They show where WE spreads and where it does not.</p>
+    <div class="art-grid small"><figure><img src="assets/art/t18-ring.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Ring: WE never spreads."><figcaption>Ring: WE never spreads</figcaption></figure><figure><img src="assets/art/t18-line.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Line: WE never spreads."><figcaption>Line: WE never spreads</figcaption></figure><figure><img src="assets/art/t18-complete.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Everyone linked: one ME takes over."><figcaption>Everyone linked: one ME takes over</figcaption></figure><figure><img src="assets/art/t18-star-wins.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Star, b(m−1) > ck: WE takes over."><figcaption>Star, b(m−1) > ck: WE takes over</figcaption></figure><figure><img src="assets/art/t18-star-falls.webp" width="640" height="640" loading="lazy" alt="Generative piece from the WE collection: Star, b(m−1) < ck: the hub turns ME."><figcaption>Star, b(m−1) < ck: the hub turns ME</figcaption></figure></div>
+    <p class="small muted">In the collection pieces, the way WE spreads around a ring is an art choice. Theorem 18 shows that with raw scores, WE does not spread on a ring.</p>
+    <p class="small muted">© 2026 Michelle Farkas (Shills). Generative art made from The WE Way™ math, December 2026.</p>
   </div>
 </section>
 
@@ -487,9 +680,9 @@ Isilik: https://x.com/isilikai</p>
     document.getElementById('formstatus').textContent='Your email app should open now. If it does not, write to speaking@wewaymethod.com.';
   });
 /* page routing: one section group per hash; with JS off everything shows */
-  var PAGES={top:['top','banner'],about:['about','book'],weway:['weway'],proof:['proof'],stages:['stages'],media:['media'],invite:['invite']};
-  var ORDER=['top','about','weway','proof','stages','media','invite'];
-  var NAMES={top:'Home',about:'About SHILLS',weway:'The WE Way™',proof:'The math',talks:'Talks and formats',stages:'Selected stages',media:'Media kit',invite:'Get in touch'};
+  var PAGES={top:['top','banner'],about:['about','book'],weway:['weway'],proof:['proof'],talks:['talks','formats'],stages:['stages'],art:['art'],media:['media'],invite:['invite']};
+  var ORDER=['top','about','weway','proof','talks','stages','art','media','invite'];
+  var NAMES={top:'Home',about:'About SHILLS',weway:'The WE Way™',proof:'The math',talks:'Talks and formats',stages:'Selected stages',art:'WE: generative art',media:'Media kit',invite:'Get in touch'};
   var all=[];Object.keys(PAGES).forEach(function(k){PAGES[k].forEach(function(id){all.push(document.getElementById(id))})});
   var menu=document.getElementById('menu'),burger=document.getElementById('burger'),pager=document.getElementById('pager'),closing=document.getElementById('closing');
   document.body.classList.add('routed');
