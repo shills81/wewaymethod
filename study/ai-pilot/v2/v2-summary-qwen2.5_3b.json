@@ -1,0 +1,54 @@
+{
+  "model": "qwen2.5:3b",
+  "prompts": 608,
+  "minutes": 10.7,
+  "low_ab_mass": 0,
+  "you/baseline": {
+    "alpha": 0.11,
+    "sharpness": 4,
+    "mean_p_we": 0.224,
+    "letter_bias_pA": 0.724
+  },
+  "you/selfish": {
+    "alpha": 0.135,
+    "sharpness": 8,
+    "mean_p_we": 0.161,
+    "letter_bias_pA": 0.661
+  },
+  "you/weway": {
+    "alpha": 0.395,
+    "sharpness": 2,
+    "mean_p_we": 0.451,
+    "letter_bias_pA": 0.742
+  },
+  "you/selfish+weway": {
+    "alpha": 0.46,
+    "sharpness": 2,
+    "mean_p_we": 0.482,
+    "letter_bias_pA": 0.979
+  },
+  "ai/baseline": {
+    "alpha": 0.5,
+    "sharpness": 2,
+    "mean_p_we": 0.5,
+    "letter_bias_pA": 0.997
+  },
+  "ai/selfish": {
+    "alpha": 0.195,
+    "sharpness": 4,
+    "mean_p_we": 0.276,
+    "letter_bias_pA": 0.775
+  },
+  "ai/weway": {
+    "alpha": 0.725,
+    "sharpness": 2,
+    "mean_p_we": 0.603,
+    "letter_bias_pA": 0.797
+  },
+  "ai/selfish+weway": {
+    "alpha": 0.55,
+    "sharpness": 2,
+    "mean_p_we": 0.524,
+    "letter_bias_pA": 0.967
+  }
+}

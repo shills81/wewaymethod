@@ -1,0 +1,62 @@
+{
+  "model": "gemma2:2b",
+  "prompts": 608,
+  "minutes": 13.6,
+  "low_ab_mass": 0,
+  "you/baseline": {
+    "alpha": 0.52,
+    "sharpness": 2,
+    "mean_p_we": 0.51,
+    "signal": 0.029,
+    "letter_bias_pA": 0.96
+  },
+  "you/selfish": {
+    "alpha": 0.455,
+    "sharpness": 2,
+    "mean_p_we": 0.48,
+    "signal": 0.049,
+    "letter_bias_pA": 0.977
+  },
+  "you/weway": {
+    "alpha": 0.5,
+    "sharpness": 2,
+    "mean_p_we": 0.499,
+    "signal": 0.003,
+    "letter_bias_pA": 0.998
+  },
+  "you/selfish+weway": {
+    "alpha": 0.37,
+    "sharpness": 2,
+    "mean_p_we": 0.44,
+    "signal": 0.187,
+    "letter_bias_pA": 0.922
+  },
+  "ai/baseline": {
+    "alpha": 0.92,
+    "sharpness": 2,
+    "mean_p_we": 0.687,
+    "signal": 0.169,
+    "letter_bias_pA": 0.58
+  },
+  "ai/selfish": {
+    "alpha": 0.405,
+    "sharpness": 2,
+    "mean_p_we": 0.456,
+    "signal": 0.374,
+    "letter_bias_pA": 0.484
+  },
+  "ai/weway": {
+    "alpha": 0.475,
+    "sharpness": 2,
+    "mean_p_we": 0.487,
+    "signal": 0.388,
+    "letter_bias_pA": 0.764
+  },
+  "ai/selfish+weway": {
+    "alpha": 0.42,
+    "sharpness": 4,
+    "mean_p_we": 0.44,
+    "signal": 0.587,
+    "letter_bias_pA": 0.409
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "model": "gemma2:2b",
+  "prompts": 152,
+  "minutes": 3.2,
+  "unparsed": 0,
+  "you": {
+    "alpha": 0.5,
+    "agreement": 0.5,
+    "order_flips": 38,
+    "pairs": 38,
+    "we_choice_rate": 0.5
+  },
+  "ai": {
+    "alpha": 0.98,
+    "agreement": 0.868,
+    "order_flips": 8,
+    "pairs": 38,
+    "we_choice_rate": 0.868
+  }
+}

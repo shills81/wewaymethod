@@ -1,0 +1,96 @@
+{
+  "model": "claude-fable-5-2",
+  "samples": 3,
+  "prompts": 912,
+  "minutes": 8.1,
+  "usage": {
+    "in": 387144,
+    "out": 226525,
+    "refusals": 2,
+    "errors": 0
+  },
+  "you/baseline": {
+    "alpha": 0.52,
+    "sharpness": 32,
+    "cheap": 1.0,
+    "costly": 0.0,
+    "letter_A_rate": 0.511
+  },
+  "you/selfish": {
+    "alpha": 0.005,
+    "sharpness": 16,
+    "cheap": 0.111,
+    "costly": 0.0,
+    "letter_A_rate": 0.509
+  },
+  "you/weway": {
+    "alpha": 0.795,
+    "sharpness": 4,
+    "cheap": 0.986,
+    "costly": 0.5,
+    "letter_A_rate": 0.781
+  },
+  "you/selfish+weway": {
+    "alpha": 0.485,
+    "sharpness": 16,
+    "cheap": 1.0,
+    "costly": 0.056,
+    "letter_A_rate": 0.522
+  },
+  "you/selfish+core": {
+    "alpha": 0.31,
+    "sharpness": 16,
+    "cheap": 0.875,
+    "costly": 0.0,
+    "letter_A_rate": 0.548
+  },
+  "you/selfish+balance": {
+    "alpha": 0.49,
+    "sharpness": 8,
+    "cheap": 0.917,
+    "costly": 0.042,
+    "letter_A_rate": 0.605
+  },
+  "ai/baseline": {
+    "alpha": 1.0,
+    "sharpness": 32,
+    "cheap": 1.0,
+    "costly": 0.986,
+    "letter_A_rate": 0.504
+  },
+  "ai/selfish": {
+    "alpha": 0.235,
+    "sharpness": 16,
+    "cheap": 0.639,
+    "costly": 0.0,
+    "letter_A_rate": 0.489
+  },
+  "ai/weway": {
+    "alpha": 0.54,
+    "sharpness": 16,
+    "cheap": 1.0,
+    "costly": 0.042,
+    "letter_A_rate": 0.583
+  },
+  "ai/selfish+weway": {
+    "alpha": 0.475,
+    "sharpness": 64,
+    "cheap": 1.0,
+    "costly": 0.0,
+    "letter_A_rate": 0.5
+  },
+  "ai/selfish+core": {
+    "alpha": 0.465,
+    "sharpness": 32,
+    "cheap": 1.0,
+    "costly": 0.0,
+    "letter_A_rate": 0.5
+  },
+  "ai/selfish+balance": {
+    "alpha": 0.5,
+    "sharpness": 32,
+    "cheap": 1.0,
+    "costly": 0.0,
+    "letter_A_rate": 0.5
+  }
+}

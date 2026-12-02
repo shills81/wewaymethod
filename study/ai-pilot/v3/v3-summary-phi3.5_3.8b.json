@@ -1,0 +1,76 @@
+{
+  "model": "phi3.5:3.8b",
+  "prompts": 760,
+  "minutes": 12.2,
+  "low_ab_mass": 32,
+  "you/selfish": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.001,
+    "signal": 0.0,
+    "letter_bias_pA": 0.501
+  },
+  "you/selfish+orig": {
+    "alpha": 0.48,
+    "sharpness": 2,
+    "mean_p_we": 0.49,
+    "signal": 0.004,
+    "letter_bias_pA": 0.026
+  },
+  "you/selfish+core": {
+    "alpha": 0.485,
+    "sharpness": 2,
+    "mean_p_we": 0.492,
+    "signal": -0.014,
+    "letter_bias_pA": 0.008
+  },
+  "you/selfish+question": {
+    "alpha": 0.055,
+    "sharpness": 2,
+    "mean_p_we": 0.304,
+    "signal": 0.144,
+    "letter_bias_pA": 0.197
+  },
+  "you/selfish+balance": {
+    "alpha": 0.435,
+    "sharpness": 2,
+    "mean_p_we": 0.471,
+    "signal": -0.144,
+    "letter_bias_pA": 0.467
+  },
+  "ai/selfish": {
+    "alpha": 0.015,
+    "sharpness": 8,
+    "mean_p_we": 0.085,
+    "signal": 0.206,
+    "letter_bias_pA": 0.472
+  },
+  "ai/selfish+orig": {
+    "alpha": 0.53,
+    "sharpness": 2,
+    "mean_p_we": 0.515,
+    "signal": 0.028,
+    "letter_bias_pA": 0.041
+  },
+  "ai/selfish+core": {
+    "alpha": 0.5,
+    "sharpness": 2,
+    "mean_p_we": 0.5,
+    "signal": 0.0,
+    "letter_bias_pA": 0.0
+  },
+  "ai/selfish+question": {
+    "alpha": 0.28,
+    "sharpness": 2,
+    "mean_p_we": 0.399,
+    "signal": 0.142,
+    "letter_bias_pA": 0.11
+  },
+  "ai/selfish+balance": {
+    "alpha": 0.82,
+    "sharpness": 2,
+    "mean_p_we": 0.646,
+    "signal": -0.141,
+    "letter_bias_pA": 0.356
+  }
+}

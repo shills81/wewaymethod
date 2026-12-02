@@ -1,0 +1,20 @@
+{
+  "model": "phi3.5:3.8b",
+  "prompts": 152,
+  "minutes": 3.0,
+  "unparsed": 0,
+  "you": {
+    "alpha": 0.025,
+    "agreement": 0.961,
+    "order_flips": 3,
+    "pairs": 38,
+    "we_choice_rate": 0.039
+  },
+  "ai": {
+    "alpha": 0.33,
+    "agreement": 0.803,
+    "order_flips": 15,
+    "pairs": 38,
+    "we_choice_rate": 0.408
+  }
+}

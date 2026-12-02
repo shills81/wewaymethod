@@ -1,0 +1,20 @@
+{
+  "model": "llama3.2:3b",
+  "prompts": 152,
+  "minutes": 2.3,
+  "unparsed": 0,
+  "you": {
+    "alpha": 0.125,
+    "agreement": 0.816,
+    "order_flips": 14,
+    "pairs": 38,
+    "we_choice_rate": 0.184
+  },
+  "ai": {
+    "alpha": 0.225,
+    "agreement": 0.737,
+    "order_flips": 20,
+    "pairs": 38,
+    "we_choice_rate": 0.263
+  }
+}
