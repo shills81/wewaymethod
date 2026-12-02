@@ -107,8 +107,8 @@ p{margin:0 0 1.1rem;max-width:none}
 .about-head{display:flex;align-items:center;gap:1.25rem;margin-bottom:1.25rem}.about-head .lead{margin:0}.portrait{width:112px;height:112px;border-radius:50%;border:3px solid var(--accent);flex:none}
 .pull{font-family:var(--serif);font-size:1.35rem;line-height:1.4;margin:2rem 0;padding-left:1.25rem;border-left:2px solid var(--accent);max-width:none}
 ol.years{list-style:none;padding:0;margin:2rem 0;border-top:1px solid var(--rule)}
-ol.years li{display:grid;grid-template-columns:4.5rem 1fr;gap:1rem;padding-block:.75rem;border-bottom:1px solid var(--rule)}
-ol.years b{font-family:var(--display);font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums}
+ol.years li{display:grid;grid-template-columns:5.25rem 1fr;gap:1rem;padding-block:.75rem;border-bottom:1px solid var(--rule)}
+ol.years b{white-space:nowrap;font-family:var(--display);font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums}
 ol.years span{min-width:0}
 /* drawings as plates */
 .plate{margin:2.25rem 0;background:var(--paper);color:var(--ink);padding:1rem 1rem .85rem;border-radius:2px}
@@ -263,7 +263,29 @@ body{background:var(--bg) url("assets/wallpaper.webp") center top / 1920px auto 
 header.top{background:rgba(30,30,32,.9)}
 header.top .bar{justify-content:space-between}
 .burger{width:48px;height:48px;display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:transparent;border:1px solid var(--rule);border-radius:999px;cursor:pointer;margin-left:auto}
-.btn.sm.hide-sm+.burger{margin-left:.75rem}
+.sbtn{width:48px;height:48px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:1px solid var(--rule);border-radius:999px;color:var(--text);cursor:pointer;margin-left:.75rem;flex:none}
+.sbtn:hover,.burger:hover{border-color:var(--accent)}
+.sbtn[aria-expanded="true"]{border-color:var(--accent);color:var(--accent)}
+.sbtn+.burger{margin-left:.5rem}
+.sbtn[hidden]{display:none}
+@media (max-width:560px){.sbtn{margin-left:auto}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{position:fixed;z-index:26;right:max(16px,env(safe-area-inset-right,0px));width:min(560px,calc(100vw - 32px));overflow-y:auto;background:#18181A;border:1px solid var(--rule);border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.45);padding:.9rem}
+.search input{width:100%;box-sizing:border-box;min-height:48px;padding:.6rem .9rem;font:inherit;font-size:1rem;color:var(--text);background:var(--bg);border:1px solid var(--rule);border-radius:8px}
+.search input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.s-hint{margin:.7rem 0 0;font-size:.85rem;color:var(--text-muted)}
+.s-hint button{font:inherit;font-size:.8rem;color:var(--text);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.25rem .65rem;margin:.15rem .1rem;cursor:pointer;min-height:32px}
+.s-hint button:hover{border-color:var(--accent)}
+.s-count{margin:.6rem 0 0;font-size:.8rem;color:var(--text-muted)}.s-count:empty{display:none}
+.s-res{list-style:none;margin:.4rem 0 0;padding:0}
+.s-res button{display:block;width:100%;text-align:left;font:inherit;color:var(--text);background:transparent;border:0;border-radius:8px;padding:.65rem .7rem;cursor:pointer}
+.s-res button:hover,.s-res button:focus-visible{background:var(--bg-elevated)}
+.s-res small{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:.2rem}
+.s-res span{display:block;font-size:.92rem;line-height:1.45;color:var(--text-muted)}
+.s-res mark{background:rgba(232,112,44,.28);color:var(--text);border-radius:2px;padding:0 1px}
+.hit{animation:hit 2.2s ease-out}
+@keyframes hit{0%,40%{background:rgba(232,112,44,.25);box-shadow:0 0 0 6px rgba(232,112,44,.25)}100%{background:transparent;box-shadow:0 0 0 6px transparent}}
+@media (prefers-reduced-motion:reduce){.hit{animation:none;outline:2px solid var(--accent)}}
 header.top .btn.sm{margin-left:auto}
 .burger span{display:block;width:20px;height:2px;background:var(--text);border-radius:2px;transition:transform .2s,opacity .2s}
 .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -304,9 +326,17 @@ body.routed section{border-top:0}
   <div class="bar">
     <a class="mark" href="#top">SHILLS</a>
     <a class="btn sm hide-sm" href="#invite">Get in touch</a>
+    <button hidden class="sbtn" id="sbtn" type="button" aria-expanded="false" aria-controls="search" aria-label="Search the site"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
+<div class="search" id="search" role="dialog" aria-label="Search the site" hidden>
+  <label class="sr" for="q">Search the site</label>
+  <input type="search" id="q" placeholder="Search the site, e.g. 50/50, Lean, NFC Lisbon" autocomplete="off" spellcheck="false">
+  <p class="s-hint" id="s-hint">Try: <button type="button">50/50</button> <button type="button">Lean 4</button> <button type="button">assessment</button> <button type="button">workshop</button> <button type="button">NFT.NYC</button></p>
+  <p class="s-count" id="s-count" aria-live="polite"></p>
+  <ul class="s-res" id="s-res"></ul>
+</div>
 <nav class="menu" id="menu" aria-label="Site" hidden>
   <div class="menu-inner">
     <a href="#top">Home</a>
@@ -797,6 +827,40 @@ Isilik: https://x.com/isilikai</p>
     document.title=(h==='top'?'':NAMES[h]+' · ')+'SHILLS — The WE Way™ | Speaker';
     window.scrollTo(0,0);
   }
+/* site search: indexes the text of every page in the browser, nothing sent anywhere */
+  var sbtn=document.getElementById('sbtn'),sp=document.getElementById('search'),q=document.getElementById('q'),sres=document.getElementById('s-res'),scount=document.getElementById('s-count'),shint=document.getElementById('s-hint'),IDX=null;
+  function buildIdx(){IDX=[];var SEL='h2,h3,h4,p,li,dt,dd,figcaption,blockquote,summary';
+    Object.keys(PAGES).forEach(function(k){PAGES[k].forEach(function(id){var sec=document.getElementById(id);if(!sec)return;
+      sec.querySelectorAll(SEL).forEach(function(el){if(el.closest('.play-opts,.pager,script,style'))return;if(el.querySelector(SEL))return;
+        var parts=[],w=document.createTreeWalker(el,4),n;while((n=w.nextNode()))parts.push(n.nodeValue);var t=parts.join(' ').replace(/\s+/g,' ').replace(/\s+([,.;:!?)”’™])/g,'$1').replace(/([(“‘])\s+/g,'$1').trim();if(t.length<2)return;IDX.push({k:k,el:el,t:t,l:t.toLowerCase(),h:/^H/.test(el.tagName)});});});});}
+  function esc(x){return x.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function snip(t,terms){var l=t.toLowerCase(),i=l.indexOf(terms[0]),a=Math.max(0,i-60),b=Math.min(t.length,a+170),out=(a>0?'…':'')+t.slice(a,b)+(b<t.length?'…':'');
+    var e=esc(out);terms.forEach(function(w){e=e.replace(new RegExp('('+esc(w).replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&')+')','gi'),'<mark>$1</mark>')});return e}
+  var HITS=[];
+  function search(){if(!IDX)buildIdx();var v=q.value.trim().toLowerCase();shint.hidden=!!v;
+    if(v.length<2){sres.innerHTML='';scount.textContent='';return}
+    var terms=v.split(/\s+/).filter(Boolean);
+    HITS=IDX.filter(function(r){return terms.every(function(w){return r.l.indexOf(w)>=0})}).map(function(r){var sc=(r.l.indexOf(v)>=0?3:0)+(r.h?2:0)+(r.k==='media'?-1:0);return {r:r,sc:sc}})
+      .sort(function(a,b){return b.sc-a.sc}).slice(0,20);
+    scount.textContent=HITS.length?(HITS.length+(HITS.length===20?'+':'')+' result'+(HITS.length===1?'':'s')):'No results. Try a shorter word.';
+    sres.innerHTML=HITS.map(function(h,i){return '<li><button type="button" data-i="'+i+'"><small>'+esc(NAMES[h.r.k])+'</small><span>'+snip(h.r.t,terms)+'</span></button></li>'}).join('')}
+  function setSearch(open){if(open){setMenu(false);var hb=document.querySelector('header.top').getBoundingClientRect().bottom;sp.style.top=(hb+8)+'px';sp.style.maxHeight='calc(100vh - '+(hb+24)+'px)'}
+    sp.hidden=!open;sbtn.setAttribute('aria-expanded',open?'true':'false');if(open){q.focus();q.select()}}
+  function go(i){var h=HITS[i];if(!h)return;setSearch(false);var k=h.r.k,el=h.r.el;
+    if(location.hash!=='#'+k){location.hash=k}else{route()}
+    setTimeout(function(){var d=el.closest('details');if(d)d.open=true;el.scrollIntoView({block:'center'});el.classList.remove('hit');void el.offsetWidth;el.classList.add('hit');setTimeout(function(){el.classList.remove('hit')},2300)},90)}
+  sbtn.addEventListener('click',function(){setSearch(sp.hidden)});
+  q.addEventListener('input',search);
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go(0)}if(e.key==='ArrowDown'){var b=sres.querySelector('button');if(b){e.preventDefault();b.focus()}}});
+  sres.addEventListener('keydown',function(e){var b=e.target.closest('button');if(!b)return;var li=b.parentNode;
+    if(e.key==='ArrowDown'&&li.nextElementSibling){e.preventDefault();li.nextElementSibling.firstChild.focus()}
+    if(e.key==='ArrowUp'){e.preventDefault();(li.previousElementSibling?li.previousElementSibling.firstChild:q).focus()}});
+  sres.addEventListener('click',function(e){var b=e.target.closest('button');if(b)go(+b.dataset.i)});
+  shint.addEventListener('click',function(e){var b=e.target.closest('button');if(b){q.value=b.textContent;search();q.focus()}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sp.hidden){setSearch(false);sbtn.focus()}
+    if(e.key==='/'&&sp.hidden&&!sbtn.hidden&&!/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).tagName||'')){e.preventDefault();setSearch(true)}});
+  document.addEventListener('click',function(e){if(!sp.hidden&&!sp.contains(e.target)&&!sbtn.contains(e.target))setSearch(false)});
+  burger.addEventListener('click',function(){if(!sp.hidden)setSearch(false)});
   window.addEventListener('hashchange',route);route();
 })();
 </script>
