@@ -2,13 +2,35 @@
 <html lang="en">
 <head>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6HSYS0FW2W"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-6HSYS0FW2W');
+/* Google Analytics G-6HSYS0FW2W loads only after the visitor taps Accept. */
+(function(){
+  var ID='G-6HSYS0FW2W',KEY='weway-analytics';
+  function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+  function load(){
+    if(window.__gaLoaded)return;window.__gaLoaded=1;
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){dataLayer.push(arguments)};
+    gtag('js',new Date());gtag('config',ID);
+    var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;
+    document.head.appendChild(s);
+  }
+  var c=get();
+  if(c==='yes'){load();return}
+  if(c==='no')return;
+  function banner(){
+    var st=document.createElement('style');
+    st.textContent='#cookiebar{position:fixed;left:16px;right:16px;bottom:16px;z-index:40;max-width:560px;margin:0 auto;background:#1E1E20;color:#F5F2EC;border:1px solid rgba(245,242,236,.18);border-radius:14px;padding:14px 16px;box-shadow:0 8px 28px rgba(0,0,0,.35);font:15px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}#cookiebar p{margin:0;flex:1 1 260px}#cookiebar .cb{display:flex;gap:8px}#cookiebar button{min-height:44px;padding:.5rem 1.1rem;border-radius:999px;font:600 15px Inter,system-ui,sans-serif;cursor:pointer;border:1px solid #E8702C}#cookiebar .yes{background:#E8702C;color:#1E1E20}#cookiebar .no{background:transparent;color:#F5F2EC}';
+    document.head.appendChild(st);
+    var b=document.createElement('div');b.id='cookiebar';b.setAttribute('role','region');b.setAttribute('aria-label','Cookie choice');
+    b.innerHTML='<p>May this site use Google Analytics cookies to count visits? Nothing is tracked unless you say yes.</p><div class="cb"><button type="button" class="no">Decline</button><button type="button" class="yes">Accept</button></div>';
+    b.querySelector('.yes').onclick=function(){set('yes');b.remove();load()};
+    b.querySelector('.no').onclick=function(){set('no');b.remove()};
+    document.body.appendChild(b);
+  }
+  if(document.body)banner();else document.addEventListener('DOMContentLoaded',banner);
+})();
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
