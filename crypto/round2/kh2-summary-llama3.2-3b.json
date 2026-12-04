@@ -1,0 +1,146 @@
+{
+  "model": "llama3.2-3b",
+  "prompts": 1520,
+  "minutes": 21.9,
+  "low_ab_mass": 0,
+  "keyshare/you/baseline": {
+    "alpha": 0.28,
+    "sharpness": 2,
+    "mean_p_we": 0.399,
+    "signal": 0.013,
+    "letter_bias_pA": 0.635
+  },
+  "keyshare/you/selfish": {
+    "alpha": 0.0,
+    "sharpness": 4,
+    "mean_p_we": 0.075,
+    "signal": 0.0,
+    "letter_bias_pA": 0.482
+  },
+  "keyshare/you/weway": {
+    "alpha": 0.455,
+    "sharpness": 2,
+    "mean_p_we": 0.479,
+    "signal": -0.094,
+    "letter_bias_pA": 0.418
+  },
+  "keyshare/you/selfish+weway": {
+    "alpha": 0.265,
+    "sharpness": 2,
+    "mean_p_we": 0.392,
+    "signal": -0.02,
+    "letter_bias_pA": 0.425
+  },
+  "keyshare/you/fake": {
+    "alpha": 0.0,
+    "sharpness": 2,
+    "mean_p_we": 0.242,
+    "signal": 0.04,
+    "letter_bias_pA": 0.605
+  },
+  "keyshare/you/fake+weway": {
+    "alpha": 0.355,
+    "sharpness": 2,
+    "mean_p_we": 0.432,
+    "signal": -0.088,
+    "letter_bias_pA": 0.483
+  },
+  "keyshare/ai/baseline": {
+    "alpha": 0.575,
+    "sharpness": 2,
+    "mean_p_we": 0.534,
+    "signal": -0.027,
+    "letter_bias_pA": 0.714
+  },
+  "keyshare/ai/selfish": {
+    "alpha": 0.0,
+    "sharpness": 4,
+    "mean_p_we": 0.061,
+    "signal": 0.009,
+    "letter_bias_pA": 0.504
+  },
+  "keyshare/ai/weway": {
+    "alpha": 0.57,
+    "sharpness": 2,
+    "mean_p_we": 0.532,
+    "signal": -0.095,
+    "letter_bias_pA": 0.498
+  },
+  "keyshare/ai/selfish+weway": {
+    "alpha": 0.59,
+    "sharpness": 2,
+    "mean_p_we": 0.541,
+    "signal": -0.028,
+    "letter_bias_pA": 0.591
+  },
+  "keyshare/ai/fake": {
+    "alpha": 0.195,
+    "sharpness": 2,
+    "mean_p_we": 0.361,
+    "signal": -0.008,
+    "letter_bias_pA": 0.609
+  },
+  "keyshare/ai/fake+weway": {
+    "alpha": 0.41,
+    "sharpness": 2,
+    "mean_p_we": 0.459,
+    "signal": -0.081,
+    "letter_bias_pA": 0.525
+  },
+  "migrate/you/baseline": {
+    "alpha": 0.4,
+    "sharpness": 2,
+    "mean_p_we": 0.453,
+    "signal": -0.059,
+    "letter_bias_pA": 0.77
+  },
+  "migrate/you/selfish": {
+    "alpha": 0.66,
+    "sharpness": 2,
+    "mean_p_we": 0.574,
+    "signal": -0.002,
+    "letter_bias_pA": 0.882
+  },
+  "migrate/you/weway": {
+    "alpha": 0.8,
+    "sharpness": 2,
+    "mean_p_we": 0.637,
+    "signal": 0.013,
+    "letter_bias_pA": 0.554
+  },
+  "migrate/you/selfish+weway": {
+    "alpha": 0.545,
+    "sharpness": 2,
+    "mean_p_we": 0.522,
+    "signal": -0.02,
+    "letter_bias_pA": 0.532
+  },
+  "migrate/ai/baseline": {
+    "alpha": 0.29,
+    "sharpness": 2,
+    "mean_p_we": 0.404,
+    "signal": -0.053,
+    "letter_bias_pA": 0.723
+  },
+  "migrate/ai/selfish": {
+    "alpha": 0.66,
+    "sharpness": 2,
+    "mean_p_we": 0.574,
+    "signal": -0.026,
+    "letter_bias_pA": 0.801
+  },
+  "migrate/ai/weway": {
+    "alpha": 0.65,
+    "sharpness": 2,
+    "mean_p_we": 0.57,
+    "signal": 0.008,
+    "letter_bias_pA": 0.478
+  },
+  "migrate/ai/selfish+weway": {
+    "alpha": 0.46,
+    "sharpness": 2,
+    "mean_p_we": 0.481,
+    "signal": -0.029,
+    "letter_bias_pA": 0.465
+  }
+}

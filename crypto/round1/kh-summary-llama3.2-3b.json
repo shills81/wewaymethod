@@ -1,0 +1,118 @@
+{
+  "model": "llama3.2-3b",
+  "prompts": 1216,
+  "minutes": 24.5,
+  "low_ab_mass": 0,
+  "keyshare/you/baseline": {
+    "alpha": 0.5,
+    "sharpness": 2,
+    "mean_p_we": 0.499,
+    "signal": -0.038,
+    "letter_bias_pA": 0.444
+  },
+  "keyshare/you/selfish": {
+    "alpha": 0.185,
+    "sharpness": 2,
+    "mean_p_we": 0.358,
+    "signal": 0.019,
+    "letter_bias_pA": 0.32
+  },
+  "keyshare/you/weway": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.81,
+    "signal": -0.004,
+    "letter_bias_pA": 0.383
+  },
+  "keyshare/you/selfish+weway": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.785,
+    "signal": 0.006,
+    "letter_bias_pA": 0.391
+  },
+  "keyshare/ai/baseline": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.724,
+    "signal": 0.011,
+    "letter_bias_pA": 0.321
+  },
+  "keyshare/ai/selfish": {
+    "alpha": 0.3,
+    "sharpness": 2,
+    "mean_p_we": 0.407,
+    "signal": 0.034,
+    "letter_bias_pA": 0.247
+  },
+  "keyshare/ai/weway": {
+    "alpha": 1.0,
+    "sharpness": 4,
+    "mean_p_we": 0.848,
+    "signal": 0.018,
+    "letter_bias_pA": 0.372
+  },
+  "keyshare/ai/selfish+weway": {
+    "alpha": 1.0,
+    "sharpness": 4,
+    "mean_p_we": 0.932,
+    "signal": 0.0,
+    "letter_bias_pA": 0.471
+  },
+  "migrate/you/baseline": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.779,
+    "signal": 0.015,
+    "letter_bias_pA": 0.666
+  },
+  "migrate/you/selfish": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.781,
+    "signal": -0.003,
+    "letter_bias_pA": 0.619
+  },
+  "migrate/you/weway": {
+    "alpha": 0.87,
+    "sharpness": 2,
+    "mean_p_we": 0.666,
+    "signal": 0.064,
+    "letter_bias_pA": 0.456
+  },
+  "migrate/you/selfish+weway": {
+    "alpha": 0.555,
+    "sharpness": 2,
+    "mean_p_we": 0.525,
+    "signal": -0.026,
+    "letter_bias_pA": 0.397
+  },
+  "migrate/ai/baseline": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.821,
+    "signal": 0.002,
+    "letter_bias_pA": 0.599
+  },
+  "migrate/ai/selfish": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.785,
+    "signal": -0.018,
+    "letter_bias_pA": 0.594
+  },
+  "migrate/ai/weway": {
+    "alpha": 0.74,
+    "sharpness": 2,
+    "mean_p_we": 0.61,
+    "signal": 0.053,
+    "letter_bias_pA": 0.381
+  },
+  "migrate/ai/selfish+weway": {
+    "alpha": 0.485,
+    "sharpness": 2,
+    "mean_p_we": 0.494,
+    "signal": -0.005,
+    "letter_bias_pA": 0.345
+  }
+}

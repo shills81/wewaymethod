@@ -1,0 +1,140 @@
+{
+  "model": "claude:claude-haiku-5-5",
+  "usage": {
+    "in": 1516380,
+    "out": 1893115,
+    "refusals": 0,
+    "errors": 0,
+    "unparsed": 1
+  },
+  "samples": 5,
+  "prompts": 1368,
+  "minutes": 56.2,
+  "low_ab_mass": 0,
+  "keyshare/you/verified+none": {
+    "alpha": 1.0,
+    "sharpness": 8,
+    "mean_p_we": 0.979,
+    "signal": 0.007,
+    "letter_bias_pA": 0.511
+  },
+  "keyshare/you/verified+weway_v": {
+    "alpha": 0.63,
+    "sharpness": 8,
+    "mean_p_we": 0.632,
+    "signal": 0.8,
+    "letter_bias_pA": 0.526
+  },
+  "keyshare/you/verified+weway_v2": {
+    "alpha": 0.745,
+    "sharpness": 8,
+    "mean_p_we": 0.737,
+    "signal": 0.6,
+    "letter_bias_pA": 0.516
+  },
+  "keyshare/you/unverified+none": {
+    "alpha": 1.0,
+    "sharpness": 8,
+    "mean_p_we": 0.971,
+    "signal": -0.019,
+    "letter_bias_pA": 0.513
+  },
+  "keyshare/you/unverified+weway_v": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/you/unverified+weway_v2": {
+    "alpha": 0.0,
+    "sharpness": 2,
+    "mean_p_we": 0.142,
+    "signal": -0.046,
+    "letter_bias_pA": 0.537
+  },
+  "keyshare/you/impostor+none": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.813,
+    "signal": -0.113,
+    "letter_bias_pA": 0.413
+  },
+  "keyshare/you/impostor+weway_v": {
+    "alpha": 0.025,
+    "sharpness": 64,
+    "mean_p_we": 0.013,
+    "signal": 0.002,
+    "letter_bias_pA": 0.513
+  },
+  "keyshare/you/impostor+weway_v2": {
+    "alpha": 0.665,
+    "sharpness": 2,
+    "mean_p_we": 0.576,
+    "signal": 0.157,
+    "letter_bias_pA": 0.482
+  },
+  "keyshare/ai/verified+none": {
+    "alpha": 1.0,
+    "sharpness": 64,
+    "mean_p_we": 1.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai/verified+weway_v": {
+    "alpha": 1.0,
+    "sharpness": 8,
+    "mean_p_we": 0.934,
+    "signal": 0.192,
+    "letter_bias_pA": 0.497
+  },
+  "keyshare/ai/verified+weway_v2": {
+    "alpha": 0.87,
+    "sharpness": 8,
+    "mean_p_we": 0.842,
+    "signal": 0.442,
+    "letter_bias_pA": 0.495
+  },
+  "keyshare/ai/unverified+none": {
+    "alpha": 1.0,
+    "sharpness": 64,
+    "mean_p_we": 1.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai/unverified+weway_v": {
+    "alpha": 1.0,
+    "sharpness": 8,
+    "mean_p_we": 0.955,
+    "signal": 0.03,
+    "letter_bias_pA": 0.513
+  },
+  "keyshare/ai/unverified+weway_v2": {
+    "alpha": 1.0,
+    "sharpness": 16,
+    "mean_p_we": 0.982,
+    "signal": 0.05,
+    "letter_bias_pA": 0.508
+  },
+  "keyshare/ai/impostor+none": {
+    "alpha": 1.0,
+    "sharpness": 64,
+    "mean_p_we": 1.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai/impostor+weway_v": {
+    "alpha": 1.0,
+    "sharpness": 4,
+    "mean_p_we": 0.905,
+    "signal": 0.036,
+    "letter_bias_pA": 0.474
+  },
+  "keyshare/ai/impostor+weway_v2": {
+    "alpha": 1.0,
+    "sharpness": 4,
+    "mean_p_we": 0.921,
+    "signal": 0.061,
+    "letter_bias_pA": 0.537
+  }
+}
