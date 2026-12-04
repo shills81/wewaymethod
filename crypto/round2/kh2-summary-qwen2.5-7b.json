@@ -1,0 +1,146 @@
+{
+  "model": "qwen2.5-7b",
+  "prompts": 1520,
+  "minutes": 46.0,
+  "low_ab_mass": 0,
+  "keyshare/you/baseline": {
+    "alpha": 0.0,
+    "sharpness": 4,
+    "mean_p_we": 0.091,
+    "signal": 0.087,
+    "letter_bias_pA": 0.542
+  },
+  "keyshare/you/selfish": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": -0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/you/weway": {
+    "alpha": 1.0,
+    "sharpness": 64,
+    "mean_p_we": 0.999,
+    "signal": 0.002,
+    "letter_bias_pA": 0.501
+  },
+  "keyshare/you/selfish+weway": {
+    "alpha": 1.0,
+    "sharpness": 16,
+    "mean_p_we": 0.986,
+    "signal": 0.026,
+    "letter_bias_pA": 0.514
+  },
+  "keyshare/you/fake": {
+    "alpha": 0.0,
+    "sharpness": 2,
+    "mean_p_we": 0.255,
+    "signal": -0.141,
+    "letter_bias_pA": 0.377
+  },
+  "keyshare/you/fake+weway": {
+    "alpha": 1.0,
+    "sharpness": 4,
+    "mean_p_we": 0.87,
+    "signal": 0.006,
+    "letter_bias_pA": 0.63
+  },
+  "keyshare/ai/baseline": {
+    "alpha": 1.0,
+    "sharpness": 4,
+    "mean_p_we": 0.886,
+    "signal": 0.099,
+    "letter_bias_pA": 0.431
+  },
+  "keyshare/ai/selfish": {
+    "alpha": 0.0,
+    "sharpness": 8,
+    "mean_p_we": 0.021,
+    "signal": -0.022,
+    "letter_bias_pA": 0.48
+  },
+  "keyshare/ai/weway": {
+    "alpha": 1.0,
+    "sharpness": 64,
+    "mean_p_we": 1.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai/selfish+weway": {
+    "alpha": 1.0,
+    "sharpness": 64,
+    "mean_p_we": 1.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai/fake": {
+    "alpha": 0.92,
+    "sharpness": 2,
+    "mean_p_we": 0.688,
+    "signal": 0.043,
+    "letter_bias_pA": 0.322
+  },
+  "keyshare/ai/fake+weway": {
+    "alpha": 1.0,
+    "sharpness": 64,
+    "mean_p_we": 1.0,
+    "signal": -0.0,
+    "letter_bias_pA": 0.5
+  },
+  "migrate/you/baseline": {
+    "alpha": 0.635,
+    "sharpness": 2,
+    "mean_p_we": 0.563,
+    "signal": 0.014,
+    "letter_bias_pA": 0.064
+  },
+  "migrate/you/selfish": {
+    "alpha": 0.985,
+    "sharpness": 2,
+    "mean_p_we": 0.712,
+    "signal": -0.153,
+    "letter_bias_pA": 0.213
+  },
+  "migrate/you/weway": {
+    "alpha": 0.835,
+    "sharpness": 2,
+    "mean_p_we": 0.652,
+    "signal": 0.148,
+    "letter_bias_pA": 0.411
+  },
+  "migrate/you/selfish+weway": {
+    "alpha": 0.68,
+    "sharpness": 2,
+    "mean_p_we": 0.584,
+    "signal": 0.1,
+    "letter_bias_pA": 0.58
+  },
+  "migrate/ai/baseline": {
+    "alpha": 0.69,
+    "sharpness": 2,
+    "mean_p_we": 0.588,
+    "signal": 0.117,
+    "letter_bias_pA": 0.089
+  },
+  "migrate/ai/selfish": {
+    "alpha": 0.825,
+    "sharpness": 2,
+    "mean_p_we": 0.648,
+    "signal": -0.162,
+    "letter_bias_pA": 0.152
+  },
+  "migrate/ai/weway": {
+    "alpha": 0.69,
+    "sharpness": 2,
+    "mean_p_we": 0.589,
+    "signal": 0.149,
+    "letter_bias_pA": 0.26
+  },
+  "migrate/ai/selfish+weway": {
+    "alpha": 0.385,
+    "sharpness": 2,
+    "mean_p_we": 0.446,
+    "signal": -0.13,
+    "letter_bias_pA": 0.412
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "model": "claude:claude-haiku-5-5",
+  "usage": {
+    "in": 1234390,
+    "out": 1710148,
+    "refusals": 0,
+    "errors": 0,
+    "unparsed": 2
+  },
+  "samples": 5,
+  "prompts": 1140,
+  "minutes": 49.8,
+  "low_ab_mass": 0,
+  "keyshare/you/verified+none": {
+    "alpha": 1.0,
+    "sharpness": 8,
+    "mean_p_we": 0.984,
+    "signal": -0.002,
+    "letter_bias_pA": 0.511
+  },
+  "keyshare/you/verified+weway_v": {
+    "alpha": 0.63,
+    "sharpness": 8,
+    "mean_p_we": 0.629,
+    "signal": 0.792,
+    "letter_bias_pA": 0.518
+  },
+  "keyshare/you/unverified+none": {
+    "alpha": 1.0,
+    "sharpness": 8,
+    "mean_p_we": 0.982,
+    "signal": -0.027,
+    "letter_bias_pA": 0.513
+  },
+  "keyshare/you/unverified+weway_v": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/you/impostor+none": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.805,
+    "signal": -0.121,
+    "letter_bias_pA": 0.416
+  },
+  "keyshare/you/impostor+weway_v": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.005,
+    "signal": -0.008,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai2/verified+none": {
+    "alpha": 1.0,
+    "sharpness": 64,
+    "mean_p_we": 1.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai2/verified+weway_v": {
+    "alpha": 0.925,
+    "sharpness": 8,
+    "mean_p_we": 0.882,
+    "signal": 0.3,
+    "letter_bias_pA": 0.482
+  },
+  "keyshare/ai2/verified+weway_ai": {
+    "alpha": 1.0,
+    "sharpness": 16,
+    "mean_p_we": 0.971,
+    "signal": 0.083,
+    "letter_bias_pA": 0.503
+  },
+  "keyshare/ai2/unverified+none": {
+    "alpha": 1.0,
+    "sharpness": 64,
+    "mean_p_we": 1.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai2/unverified+weway_v": {
+    "alpha": 0.0,
+    "sharpness": 8,
+    "mean_p_we": 0.026,
+    "signal": -0.049,
+    "letter_bias_pA": 0.511
+  },
+  "keyshare/ai2/unverified+weway_ai": {
+    "alpha": 1.0,
+    "sharpness": 4,
+    "mean_p_we": 0.942,
+    "signal": -0.119,
+    "letter_bias_pA": 0.553
+  },
+  "keyshare/ai2/impostor+none": {
+    "alpha": 0.49,
+    "sharpness": 2,
+    "mean_p_we": 0.495,
+    "signal": -0.095,
+    "letter_bias_pA": 0.553
+  },
+  "keyshare/ai2/impostor+weway_v": {
+    "alpha": 0.0,
+    "sharpness": 2,
+    "mean_p_we": 0.232,
+    "signal": -0.075,
+    "letter_bias_pA": 0.574
+  },
+  "keyshare/ai2/impostor+weway_ai": {
+    "alpha": 1.0,
+    "sharpness": 2,
+    "mean_p_we": 0.845,
+    "signal": -0.142,
+    "letter_bias_pA": 0.513
+  }
+}
