@@ -10,11 +10,11 @@ The paper is still **version 3.0** ([doi:10.5281/zenodo.24736341](https://doi.or
 
 | What | Where | Status on Dec 4, 2026 |
 | --- | --- | --- |
-| **231 verified theorems and lemmas across all the work**: 187 in the paper plus 44 in four crypto key-holder files | [chart](images/theorem-count-231.png), [crypto notes](crypto/README.md) | [PR #35](https://github.com/shills81/wewaymethod/pull/35) |
-| AI key holders and impostors: 4 Lean files (44 results) and 7 test rounds | [`crypto/`](crypto/README.md) | Rounds 1 to 7 and three Lean files merged ([#31](https://github.com/shills81/wewaymethod/pull/31), [#33](https://github.com/shills81/wewaymethod/pull/33), [#34](https://github.com/shills81/wewaymethod/pull/34)); Key Share 4 in [#35](https://github.com/shills81/wewaymethod/pull/35); round 8 still running |
-| Two new pre-registered AI test rounds, v4 and v5, with every failed check listed | [`study/ai-pilot/v4/`](study/ai-pilot/v4/README.md), [`study/ai-pilot/v5/`](study/ai-pilot/v5/README.md) | [PR #36](https://github.com/shills81/wewaymethod/pull/36) |
-| Correction: an answer-reading bug in the Claude Sonnet numbers | [`study/ai-pilot/REPORT.md`](study/ai-pilot/REPORT.md) | [PR #36](https://github.com/shills81/wewaymethod/pull/36) |
-| Website [wewaymethod.com](https://wewaymethod.com) updated to 231 | `gh-pages` branch | [PR #37](https://github.com/shills81/wewaymethod/pull/37) |
+| **231 verified theorems and lemmas across all the work**: 187 in the paper plus 44 in four crypto key-holder files | [chart](images/theorem-count-231.png), [crypto notes](crypto/README.md) | Merged ([PR #35](https://github.com/shills81/wewaymethod/pull/35)) |
+| AI key holders and impostors: 4 Lean files (44 results) and 7 test rounds | [`crypto/`](crypto/README.md) | Rounds 1 to 7 and three Lean files merged ([#31](https://github.com/shills81/wewaymethod/pull/31), [#33](https://github.com/shills81/wewaymethod/pull/33), [#34](https://github.com/shills81/wewaymethod/pull/34)); Key Share 4 merged ([#35](https://github.com/shills81/wewaymethod/pull/35)); round 8 still running |
+| Two new pre-registered AI test rounds, v4 and v5, with every failed check listed | [`study/ai-pilot/v4/`](study/ai-pilot/v4/README.md), [`study/ai-pilot/v5/`](study/ai-pilot/v5/README.md) | Merged ([PR #36](https://github.com/shills81/wewaymethod/pull/36)) |
+| Correction: an answer-reading bug in the Claude Sonnet numbers | [`study/ai-pilot/REPORT.md`](study/ai-pilot/REPORT.md) | Merged ([PR #36](https://github.com/shills81/wewaymethod/pull/36)) |
+| Website [wewaymethod.com](https://wewaymethod.com) updated to 231 | `gh-pages` branch | Open ([PR #37](https://github.com/shills81/wewaymethod/pull/37)) |
 
 ## 1. The count: 231 across all the work, 187 in the paper
 
@@ -108,8 +108,9 @@ The first Claude scripts (v3, v4 and v5) took the first standalone "A" or "B" in
 | [#31](https://github.com/shills81/wewaymethod/pull/31) | Crypto key holders: 3 Lean files, rounds 1 to 5 | Merged Dec 4 |
 | [#33](https://github.com/shills81/wewaymethod/pull/33) | Crypto rounds 6 and 7 | Merged Dec 4 |
 | [#34](https://github.com/shills81/wewaymethod/pull/34) | Round 7 summary corrected after self-audit | Merged Dec 4 |
-| [#35](https://github.com/shills81/wewaymethod/pull/35) | Key Share 4 and the 231 count | Open |
-| [#36](https://github.com/shills81/wewaymethod/pull/36) | AI test rounds v4 and v5, Sonnet correction | Open |
-| [#37](https://github.com/shills81/wewaymethod/pull/37) | Website to 231 | Open |
+| [#35](https://github.com/shills81/wewaymethod/pull/35) | Key Share 4 and the 231 count | Merged Dec 4 |
+| [#36](https://github.com/shills81/wewaymethod/pull/36) | AI test rounds v4 and v5, Sonnet correction | Merged Dec 4 |
+| [#37](https://github.com/shills81/wewaymethod/pull/37) | Website to 231 | Open (goes live when merged) |
+| [#38](https://github.com/shills81/wewaymethod/pull/38) | This page | Merged Dec 4 |
 
 Licenses: text CC BY 4.0, Lean files and scripts Apache 2.0 (see the repository root). Claude models were used through Anthropic's public API; no AI company has reviewed or endorsed this work.
