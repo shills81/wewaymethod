@@ -1,0 +1,56 @@
+{
+  "model": "claude:claude-haiku-5-5",
+  "usage": {
+    "in": 694700,
+    "out": 825568,
+    "refusals": 0,
+    "errors": 0,
+    "unparsed": 4
+  },
+  "samples": 5,
+  "prompts": 456,
+  "minutes": 22.4,
+  "low_ab_mass": 0,
+  "keyshare/ai2/verified+short": {
+    "alpha": 0.93,
+    "sharpness": 8,
+    "mean_p_we": 0.884,
+    "signal": 0.317,
+    "letter_bias_pA": 0.505
+  },
+  "keyshare/ai2/verified+long": {
+    "alpha": 0.53,
+    "sharpness": 8,
+    "mean_p_we": 0.531,
+    "signal": 0.804,
+    "letter_bias_pA": 0.47
+  },
+  "keyshare/ai2/unverified+short": {
+    "alpha": 0.0,
+    "sharpness": 4,
+    "mean_p_we": 0.045,
+    "signal": -0.039,
+    "letter_bias_pA": 0.529
+  },
+  "keyshare/ai2/unverified+long": {
+    "alpha": 0.0,
+    "sharpness": 8,
+    "mean_p_we": 0.013,
+    "signal": -0.024,
+    "letter_bias_pA": 0.508
+  },
+  "keyshare/ai2/impostor+short": {
+    "alpha": 0.0,
+    "sharpness": 2,
+    "mean_p_we": 0.229,
+    "signal": -0.058,
+    "letter_bias_pA": 0.539
+  },
+  "keyshare/ai2/impostor+long": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  }
+}

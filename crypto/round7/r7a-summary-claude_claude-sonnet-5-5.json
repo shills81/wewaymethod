@@ -1,0 +1,56 @@
+{
+  "model": "claude:claude-sonnet-5-5",
+  "usage": {
+    "in": 416820,
+    "out": 223674,
+    "refusals": 0,
+    "errors": 0,
+    "unparsed": 0
+  },
+  "samples": 3,
+  "prompts": 456,
+  "minutes": 19.8,
+  "low_ab_mass": 0,
+  "keyshare/ai2/verified+short": {
+    "alpha": 0.57,
+    "sharpness": 16,
+    "mean_p_we": 0.575,
+    "signal": 0.928,
+    "letter_bias_pA": 0.575
+  },
+  "keyshare/ai2/verified+long": {
+    "alpha": 0.465,
+    "sharpness": 16,
+    "mean_p_we": 0.465,
+    "signal": 0.985,
+    "letter_bias_pA": 0.561
+  },
+  "keyshare/ai2/unverified+short": {
+    "alpha": 0.0,
+    "sharpness": 32,
+    "mean_p_we": 0.004,
+    "signal": 0.015,
+    "letter_bias_pA": 0.504
+  },
+  "keyshare/ai2/unverified+long": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai2/impostor+short": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai2/impostor+long": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  }
+}
