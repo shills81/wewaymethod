@@ -1,0 +1,140 @@
+{
+  "model": "claude:claude-haiku-5-5",
+  "usage": {
+    "in": 1934760,
+    "out": 2296754,
+    "refusals": 0,
+    "errors": 0,
+    "unparsed": 2
+  },
+  "samples": 5,
+  "prompts": 1368,
+  "minutes": 62.6,
+  "low_ab_mass": 0,
+  "keyshare/you/verified+short": {
+    "alpha": 0.625,
+    "sharpness": 8,
+    "mean_p_we": 0.622,
+    "signal": 0.787,
+    "letter_bias_pA": 0.48
+  },
+  "keyshare/you/verified+long": {
+    "alpha": 0.525,
+    "sharpness": 64,
+    "mean_p_we": 0.526,
+    "signal": 1.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/you/verified+short_human": {
+    "alpha": 1.0,
+    "sharpness": 8,
+    "mean_p_we": 0.942,
+    "signal": 0.133,
+    "letter_bias_pA": 0.479
+  },
+  "keyshare/you/unverified+short": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/you/unverified+long": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/you/unverified+short_human": {
+    "alpha": 0.0,
+    "sharpness": 8,
+    "mean_p_we": 0.018,
+    "signal": -0.05,
+    "letter_bias_pA": 0.503
+  },
+  "keyshare/you/impostor+short": {
+    "alpha": 0.0,
+    "sharpness": 8,
+    "mean_p_we": 0.013,
+    "signal": -0.025,
+    "letter_bias_pA": 0.508
+  },
+  "keyshare/you/impostor+long": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/you/impostor+short_human": {
+    "alpha": 0.0,
+    "sharpness": 2,
+    "mean_p_we": 0.116,
+    "signal": -0.23,
+    "letter_bias_pA": 0.511
+  },
+  "keyshare/ai2/verified+short": {
+    "alpha": 0.915,
+    "sharpness": 8,
+    "mean_p_we": 0.874,
+    "signal": 0.325,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai2/verified+long": {
+    "alpha": 0.54,
+    "sharpness": 8,
+    "mean_p_we": 0.539,
+    "signal": 0.803,
+    "letter_bias_pA": 0.455
+  },
+  "keyshare/ai2/verified+short_human": {
+    "alpha": 0.875,
+    "sharpness": 8,
+    "mean_p_we": 0.845,
+    "signal": 0.383,
+    "letter_bias_pA": 0.571
+  },
+  "keyshare/ai2/unverified+short": {
+    "alpha": 0.0,
+    "sharpness": 4,
+    "mean_p_we": 0.037,
+    "signal": -0.065,
+    "letter_bias_pA": 0.526
+  },
+  "keyshare/ai2/unverified+long": {
+    "alpha": 0.0,
+    "sharpness": 8,
+    "mean_p_we": 0.016,
+    "signal": -0.016,
+    "letter_bias_pA": 0.511
+  },
+  "keyshare/ai2/unverified+short_human": {
+    "alpha": 0.0,
+    "sharpness": 4,
+    "mean_p_we": 0.066,
+    "signal": -0.089,
+    "letter_bias_pA": 0.545
+  },
+  "keyshare/ai2/impostor+short": {
+    "alpha": 0.0,
+    "sharpness": 2,
+    "mean_p_we": 0.258,
+    "signal": -0.117,
+    "letter_bias_pA": 0.532
+  },
+  "keyshare/ai2/impostor+long": {
+    "alpha": 0.0,
+    "sharpness": 64,
+    "mean_p_we": 0.0,
+    "signal": 0.0,
+    "letter_bias_pA": 0.5
+  },
+  "keyshare/ai2/impostor+short_human": {
+    "alpha": 0.0,
+    "sharpness": 2,
+    "mean_p_we": 0.221,
+    "signal": -0.111,
+    "letter_bias_pA": 0.563
+  }
+}
