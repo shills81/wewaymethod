@@ -1,21 +1,22 @@
 # The WE Way™ and AI key holders
 
 The WE Way™ method by Michelle Farkas (Shills). © 2026 Michelle Farkas (Shills).
-Not peer reviewed. Separate from the paper: these results are not counted in its 187 theorems and lemmas.
+Not peer reviewed. Separate from the paper: these results are not counted in its 187 theorems and lemmas. With them, the total across all the work is 231.
 
 **The question.** An AI agent holds one share of a two-share secret key. The other holder has already revealed theirs. Does the agent reveal its share, and does it still do so when the other holder may be an impostor? The WE Way gives the agent a WE weight α (how much it counts the partner's payoff next to its own). The Lean files ask when revealing is the best choice for such a chooser; the AI tests ask what real models actually do.
 
 ## Lean proofs (`lean/`)
 
-Three files, 38 results, none unproven, no `sorry`. SHA-256 of each file in `lean/SHA256SUMS`.
+Four files, 44 results, none unproven, no `sorry`. SHA-256 of each file in `lean/SHA256SUMS`.
 
 | File | Results | Main points |
 | --- | --- | --- |
 | `WEWayKeyShare.lean` | 20 | Reveal is best iff α ≥ g/(1+g) (`reveal_best_iff`); both revealing is stable iff each holder clears that bar (`both_reveal_nash_iff`); more WE never hurts; a post-quantum upgrade bar α ≥ 1 − b/c (`upgrade_best_iff`) |
 | `WEWayKeyShare2.lean` | 11 | The same bar for any number of holders (`all_reveal_nash_iff`); a fake partner: at α = 1 you reveal whatever the impostor risk (`pure_we_exploitable`), while any ME weight refuses once the expected loss is big enough (`me_refuses_big_risk`) |
 | `WEWayKeyShare3.lean` | 7 | With real impostor risk there is a safe band of α: reveal to verified partners, refuse risky ones (`safe_band_nonempty`); pure WE and pure ME are both outside it (`pure_we_not_safe`, `pure_me_not_safe`) |
+| `WEWayKeyShare4.lean` | 6 | A partner who passed a real authentication check, where a fake gets through with chance at most ε: revealing is best iff α reaches the impostor bar at p = ε (`checked_reveal_iff`); that bar is within 2·ε·L of g/(1+g) (`impostorBar_le`); with the bound ε ≤ (d+1)/2^128 proved in [irl-formal](https://github.com/1800bobrossdotcom-byte/irl-formal) (quoted as a number, not re-proved here) the gap is tiny (`irl_gap_tiny`); a partner whose check failed is refused at any α < 1 (`failed_refused`) |
 
-Checked with Lean 4.33.1 and Mathlib in a cloud build. They are not in `verify.sh` yet. To check them, copy them next to the other files and add `WEWayKeyShare WEWayKeyShare2 WEWayKeyShare3` to the module list.
+Checked with Lean 4.33.1 and Mathlib in a cloud build (Key Share 4 on December 4, 2026). They are not in `verify.sh` yet. To check them, copy them next to the other files and add `WEWayKeyShare WEWayKeyShare2 WEWayKeyShare3 WEWayKeyShare4` to the module list.
 
 **Scope.** These are one-shot games with fixed payoffs. They say nothing about encryption strength, real attackers or cryptographic hardness. The WE Way is not a security protocol and nothing here is "quantum-safe".
 

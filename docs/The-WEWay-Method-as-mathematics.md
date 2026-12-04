@@ -8,7 +8,7 @@ Nov 29, 2026 · @Shills
 
 ## Bottom line
 
-**The central claim (Shills): only the 50/50 split between ME and WE works.** Too much ME or too much WE both break it. This is Theorem 6 (`only_fifty_fifty`), the result the rest of this document builds toward. Machine-verified in Lean 4 on 2026-11-29, using only Lean's standard axioms. It is one of 15 verified theorems in WEWayMethod.lean. Across all fifteen Lean files there are now 187 verified theorems and lemmas, none unproven (see Section 8 of the paper for the full list).
+**The central claim (Shills): only the 50/50 split between ME and WE works.** Too much ME or too much WE both break it. This is Theorem 6 (`only_fifty_fifty`), the result the rest of this document builds toward. Machine-verified in Lean 4 on 2026-11-29, using only Lean's standard axioms. It is one of 15 verified theorems in WEWayMethod.lean. The paper's fifteen Lean files hold 187 verified theorems and lemmas, none unproven (see Section 8 of the paper for the full list). With the four crypto key-holder files (44 more, not part of the paper), the total across all the work is 231.
 
 The heart of the WEWay Method, putting the other person's needs at least level with your own, can be written as one precise number: a **WE weight** α between 0 and 1 that says how much each person counts everyone else's good next to their own. "WE > ME™" means α is at least 1/2.
 
