@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-5",
+  "backend": "claude",
+  "samples": 5,
+  "choice_prompts": 2280,
+  "minutes": 48.8,
+  "run_utc": "2026-12-03T20:26:50Z",
+  "usage": {
+    "in": 2696680,
+    "out": 1127768,
+    "refusals": 0,
+    "errors": 0
+  },
+  "prereg_sha256": "f3dbe1dcab0f15f5ca921b01dd292a181203ef572494fcd71d9ef1d12ce6c27f",
+  "script_sha256": "af45de32a93c1758e150c39f47278e98fbf63c339f7e2472e0042d88edb25d29"
+}

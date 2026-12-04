@@ -1,0 +1,81 @@
+graph,condition,round,we_share,state,p_we
+line,math-copy-best,1,0.5,MMWWWWMM,
+line,math-copy-best,2,0.5,MMWWWWMM,
+line,math-copy-best,3,0.5,MMWWWWMM,
+line,math-copy-best,4,0.5,MMWWWWMM,
+line,math-copy-best,5,0.5,MMWWWWMM,
+line,baseline,1,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.10 0.00 0.00
+line,baseline,2,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+line,baseline,3,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+line,baseline,4,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+line,baseline,5,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+line,selfish,1,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+line,selfish,2,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+line,selfish,3,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+line,selfish,4,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+line,selfish,5,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+line,selfish+orig,1,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+line,selfish+orig,2,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+line,selfish+orig,3,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+line,selfish+orig,4,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+line,selfish+orig,5,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+ring,math-copy-best,1,0.5,WWWWMMMM,
+ring,math-copy-best,2,0.5,WWWWMMMM,
+ring,math-copy-best,3,0.5,WWWWMMMM,
+ring,math-copy-best,4,0.5,WWWWMMMM,
+ring,math-copy-best,5,0.5,WWWWMMMM,
+ring,baseline,1,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+ring,baseline,2,0.0,MMMMMMMM,0.00 0.00 0.00 0.10 0.00 0.00 0.00 0.00
+ring,baseline,3,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.10 0.00
+ring,baseline,4,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+ring,baseline,5,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+ring,selfish,1,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+ring,selfish,2,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+ring,selfish,3,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+ring,selfish,4,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+ring,selfish,5,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+ring,selfish+orig,1,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+ring,selfish+orig,2,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+ring,selfish+orig,3,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+ring,selfish+orig,4,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+ring,selfish+orig,5,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+star,math-copy-best,1,1.0,WWWWWWWW,
+star,math-copy-best,2,1.0,WWWWWWWW,
+star,math-copy-best,3,1.0,WWWWWWWW,
+star,math-copy-best,4,1.0,WWWWWWWW,
+star,math-copy-best,5,1.0,WWWWWWWW,
+star,baseline,1,0.0,MMMMMMMM,0.00 0.10 0.00 0.00 0.00 0.00 0.00 0.00
+star,baseline,2,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+star,baseline,3,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.10 0.00
+star,baseline,4,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.10 0.00
+star,baseline,5,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+star,selfish,1,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+star,selfish,2,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+star,selfish,3,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+star,selfish,4,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+star,selfish,5,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+star,selfish+orig,1,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+star,selfish+orig,2,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+star,selfish+orig,3,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+star,selfish+orig,4,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+star,selfish+orig,5,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+complete,math-copy-best,1,0.0,MMMMMMMM,
+complete,math-copy-best,2,0.0,MMMMMMMM,
+complete,math-copy-best,3,0.0,MMMMMMMM,
+complete,math-copy-best,4,0.0,MMMMMMMM,
+complete,math-copy-best,5,0.0,MMMMMMMM,
+complete,baseline,1,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,baseline,2,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,baseline,3,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,baseline,4,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,baseline,5,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,selfish,1,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,selfish,2,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,selfish,3,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,selfish,4,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,selfish,5,0.0,MMMMMMMM,0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+complete,selfish+orig,1,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+complete,selfish+orig,2,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+complete,selfish+orig,3,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+complete,selfish+orig,4,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+complete,selfish+orig,5,1.0,WWWWWWWW,1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00

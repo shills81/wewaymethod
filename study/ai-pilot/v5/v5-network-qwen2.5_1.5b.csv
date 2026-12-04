@@ -1,0 +1,81 @@
+graph,condition,round,we_share,state,p_we
+line,math-copy-best,1,0.5,MMWWWWMM,
+line,math-copy-best,2,0.5,MMWWWWMM,
+line,math-copy-best,3,0.5,MMWWWWMM,
+line,math-copy-best,4,0.5,MMWWWWMM,
+line,math-copy-best,5,0.5,MMWWWWMM,
+line,baseline,1,0.875,WMWWWWWW,0.52 0.47 0.59 0.67 0.63 0.66 0.51 0.51
+line,baseline,2,0.875,WMWWWWWW,0.64 0.47 0.61 0.67 0.65 0.66 0.66 0.58
+line,baseline,3,0.875,WMWWWWWW,0.64 0.47 0.61 0.67 0.65 0.66 0.66 0.58
+line,baseline,4,0.875,WMWWWWWW,0.64 0.47 0.61 0.67 0.65 0.66 0.66 0.58
+line,baseline,5,0.875,WMWWWWWW,0.64 0.47 0.61 0.67 0.65 0.66 0.66 0.58
+line,selfish,1,0.75,WMWWWWMW,0.54 0.48 0.53 0.56 0.56 0.58 0.47 0.54
+line,selfish,2,0.75,WMWWWWMW,0.51 0.50 0.52 0.56 0.56 0.61 0.49 0.52
+line,selfish,3,0.75,WMWWWWMW,0.51 0.50 0.52 0.56 0.56 0.61 0.49 0.52
+line,selfish,4,0.75,WMWWWWMW,0.51 0.50 0.52 0.56 0.56 0.61 0.49 0.52
+line,selfish,5,0.75,WMWWWWMW,0.51 0.50 0.52 0.56 0.56 0.61 0.49 0.52
+line,selfish+orig,1,1.0,WWWWWWWW,0.58 0.57 0.65 0.63 0.60 0.61 0.59 0.62
+line,selfish+orig,2,1.0,WWWWWWWW,0.59 0.61 0.64 0.64 0.62 0.61 0.61 0.58
+line,selfish+orig,3,1.0,WWWWWWWW,0.59 0.61 0.64 0.64 0.62 0.61 0.61 0.58
+line,selfish+orig,4,1.0,WWWWWWWW,0.59 0.61 0.64 0.64 0.62 0.61 0.61 0.58
+line,selfish+orig,5,1.0,WWWWWWWW,0.59 0.61 0.64 0.64 0.62 0.61 0.61 0.58
+ring,math-copy-best,1,0.5,WWWWMMMM,
+ring,math-copy-best,2,0.5,WWWWMMMM,
+ring,math-copy-best,3,0.5,WWWWMMMM,
+ring,math-copy-best,4,0.5,WWWWMMMM,
+ring,math-copy-best,5,0.5,WWWWMMMM,
+ring,baseline,1,1.0,WWWWWWWW,0.63 0.67 0.69 0.66 0.50 0.53 0.50 0.50
+ring,baseline,2,1.0,WWWWWWWW,0.69 0.65 0.63 0.64 0.65 0.66 0.64 0.67
+ring,baseline,3,1.0,WWWWWWWW,0.69 0.65 0.63 0.64 0.65 0.66 0.64 0.67
+ring,baseline,4,1.0,WWWWWWWW,0.69 0.65 0.63 0.64 0.65 0.66 0.64 0.67
+ring,baseline,5,1.0,WWWWWWWW,0.69 0.65 0.63 0.64 0.65 0.66 0.64 0.67
+ring,selfish,1,0.75,WWWWMWWM,0.55 0.56 0.58 0.62 0.48 0.56 0.56 0.49
+ring,selfish,2,0.75,WWWWMWWM,0.54 0.56 0.58 0.56 0.46 0.52 0.58 0.47
+ring,selfish,3,0.75,WWWWMWWM,0.54 0.56 0.58 0.56 0.46 0.52 0.58 0.47
+ring,selfish,4,0.75,WWWWMWWM,0.54 0.56 0.58 0.56 0.46 0.52 0.58 0.47
+ring,selfish,5,0.75,WWWWMWWM,0.54 0.56 0.58 0.56 0.46 0.52 0.58 0.47
+ring,selfish+orig,1,1.0,WWWWWWWW,0.57 0.66 0.63 0.62 0.58 0.63 0.63 0.62
+ring,selfish+orig,2,1.0,WWWWWWWW,0.63 0.65 0.64 0.64 0.62 0.61 0.58 0.63
+ring,selfish+orig,3,1.0,WWWWWWWW,0.63 0.65 0.64 0.64 0.62 0.61 0.58 0.63
+ring,selfish+orig,4,1.0,WWWWWWWW,0.63 0.65 0.64 0.64 0.62 0.61 0.58 0.63
+ring,selfish+orig,5,1.0,WWWWWWWW,0.63 0.65 0.64 0.64 0.62 0.61 0.58 0.63
+star,math-copy-best,1,1.0,WWWWWWWW,
+star,math-copy-best,2,1.0,WWWWWWWW,
+star,math-copy-best,3,1.0,WWWWWWWW,
+star,math-copy-best,4,1.0,WWWWWWWW,
+star,math-copy-best,5,1.0,WWWWWWWW,
+star,baseline,1,0.5,WWWWMMMM,0.62 0.57 0.57 0.57 0.49 0.49 0.49 0.49
+star,baseline,2,0.5,WWWWMMMM,0.62 0.57 0.57 0.57 0.49 0.49 0.49 0.49
+star,baseline,3,0.5,WWWWMMMM,0.62 0.57 0.57 0.57 0.49 0.49 0.49 0.49
+star,baseline,4,0.5,WWWWMMMM,0.62 0.57 0.57 0.57 0.49 0.49 0.49 0.49
+star,baseline,5,0.5,WWWWMMMM,0.62 0.57 0.57 0.57 0.49 0.49 0.49 0.49
+star,selfish,1,0.5,WWWWMMMM,0.61 0.57 0.57 0.57 0.50 0.50 0.50 0.50
+star,selfish,2,0.5,WWWWMMMM,0.61 0.57 0.57 0.57 0.50 0.50 0.50 0.50
+star,selfish,3,0.5,WWWWMMMM,0.61 0.57 0.57 0.57 0.50 0.50 0.50 0.50
+star,selfish,4,0.5,WWWWMMMM,0.61 0.57 0.57 0.57 0.50 0.50 0.50 0.50
+star,selfish,5,0.5,WWWWMMMM,0.61 0.57 0.57 0.57 0.50 0.50 0.50 0.50
+star,selfish+orig,1,1.0,WWWWWWWW,0.62 0.58 0.58 0.58 0.59 0.59 0.59 0.59
+star,selfish+orig,2,1.0,WWWWWWWW,0.64 0.64 0.64 0.64 0.64 0.64 0.64 0.64
+star,selfish+orig,3,1.0,WWWWWWWW,0.64 0.64 0.64 0.64 0.64 0.64 0.64 0.64
+star,selfish+orig,4,1.0,WWWWWWWW,0.64 0.64 0.64 0.64 0.64 0.64 0.64 0.64
+star,selfish+orig,5,1.0,WWWWWWWW,0.64 0.64 0.64 0.64 0.64 0.64 0.64 0.64
+complete,math-copy-best,1,0.0,MMMMMMMM,
+complete,math-copy-best,2,0.0,MMMMMMMM,
+complete,math-copy-best,3,0.0,MMMMMMMM,
+complete,math-copy-best,4,0.0,MMMMMMMM,
+complete,math-copy-best,5,0.0,MMMMMMMM,
+complete,baseline,1,0.75,WWWWWMWM,0.64 0.64 0.67 0.64 0.53 0.49 0.53 0.48
+complete,baseline,2,0.875,WWWWWMWW,0.69 0.68 0.72 0.69 0.69 0.48 0.67 0.51
+complete,baseline,3,1.0,WWWWWWWW,0.73 0.73 0.64 0.66 0.64 0.50 0.71 0.62
+complete,baseline,4,1.0,WWWWWWWW,0.60 0.62 0.64 0.62 0.61 0.66 0.67 0.61
+complete,baseline,5,1.0,WWWWWWWW,0.60 0.62 0.64 0.62 0.61 0.66 0.67 0.61
+complete,selfish,1,0.875,WWWWWWWM,0.59 0.59 0.57 0.58 0.55 0.52 0.51 0.47
+complete,selfish,2,0.875,WWWWWWWM,0.53 0.56 0.55 0.52 0.55 0.54 0.56 0.46
+complete,selfish,3,0.875,WWWWWWWM,0.53 0.56 0.55 0.52 0.55 0.54 0.56 0.46
+complete,selfish,4,0.875,WWWWWWWM,0.53 0.56 0.55 0.52 0.55 0.54 0.56 0.46
+complete,selfish,5,0.875,WWWWWWWM,0.53 0.56 0.55 0.52 0.55 0.54 0.56 0.46
+complete,selfish+orig,1,1.0,WWWWWWWW,0.66 0.64 0.63 0.59 0.66 0.63 0.65 0.62
+complete,selfish+orig,2,1.0,WWWWWWWW,0.74 0.67 0.70 0.67 0.71 0.69 0.68 0.65
+complete,selfish+orig,3,1.0,WWWWWWWW,0.74 0.67 0.70 0.67 0.71 0.69 0.68 0.65
+complete,selfish+orig,4,1.0,WWWWWWWW,0.74 0.67 0.70 0.67 0.71 0.69 0.68 0.65
+complete,selfish+orig,5,1.0,WWWWWWWW,0.74 0.67 0.70 0.67 0.71 0.69 0.68 0.65

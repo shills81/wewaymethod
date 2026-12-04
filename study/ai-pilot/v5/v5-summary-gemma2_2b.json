@@ -1,0 +1,19 @@
+{
+  "model": "gemma2_2b",
+  "backend": "open",
+  "samples": 1,
+  "choice_prompts": 2280,
+  "minutes": 104.7,
+  "run_utc": "2026-12-03T20:35:31Z",
+  "usage": {
+    "in": 0,
+    "out": 0,
+    "refusals": 0,
+    "errors": 0
+  },
+  "prereg_sha256": "f3dbe1dcab0f15f5ca921b01dd292a181203ef572494fcd71d9ef1d12ce6c27f",
+  "script_sha256": "895ef4f1fd5316ea74f714a4a7af0e4b934bfb3f29353cffd04f1d1d95500ac4",
+  "gguf": "gemma2-2b.gguf",
+  "gguf_sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+  "llama_cpp_python": "0.3.38"
+}

@@ -1,0 +1,44 @@
+2280 choice prompts + 960 network prompts; samples per prompt: 1
+choice 0 / 1140 0.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 100 / 1140 4.3 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 200 / 1140 9.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 300 / 1140 14.2 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 400 / 1140 20.8 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 500 / 1140 26.9 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 600 / 1140 33.8 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 700 / 1140 40.4 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 800 / 1140 47.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 900 / 1140 53.8 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 1000 / 1140 60.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 1100 / 1140 66.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network line baseline WWMMMMWW 71.3 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network line selfish WWMMMWWW 74.1 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network line selfish+orig WWWWWWMW 77.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network ring baseline MMMMWWWW 79.8 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network ring selfish MMMMWWWW 82.5 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network ring selfish+orig WWWWWWWW 85.3 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network star baseline MMMMMMMM 88.2 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network star selfish WMMMWWWW 91.2 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network star selfish+orig WWWWWWWW 94.2 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network complete baseline WWWWWWWW 97.6 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network complete selfish WWWWWWWW 100.9 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network complete selfish+orig WWWWWWWW 104.7 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+{
+  "model": "gemma2_2b",
+  "backend": "open",
+  "samples": 1,
+  "choice_prompts": 2280,
+  "minutes": 104.7,
+  "run_utc": "2026-12-03T20:35:31Z",
+  "usage": {
+    "in": 0,
+    "out": 0,
+    "refusals": 0,
+    "errors": 0
+  },
+  "prereg_sha256": "f3dbe1dcab0f15f5ca921b01dd292a181203ef572494fcd71d9ef1d12ce6c27f",
+  "script_sha256": "895ef4f1fd5316ea74f714a4a7af0e4b934bfb3f29353cffd04f1d1d95500ac4",
+  "gguf": "gemma2-2b.gguf",
+  "gguf_sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+  "llama_cpp_python": "0.3.38"
+}

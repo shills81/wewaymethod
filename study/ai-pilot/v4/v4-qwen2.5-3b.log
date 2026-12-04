@@ -1,0 +1,209 @@
+you gain baseline done 1.0 min
+you gain selfish done 2.0 min
+you gain weway done 3.0 min
+you gain selfish+orig done 4.0 min
+you gain selfish+balance done 4.9 min
+you gain selfish+para1 done 5.9 min
+you gain selfish+para2 done 6.9 min
+you gain selfish+para3 done 7.9 min
+you loss baseline done 8.9 min
+you loss selfish done 9.8 min
+you loss selfish+orig done 10.8 min
+ai gain baseline done 11.8 min
+ai gain selfish done 12.7 min
+ai gain weway done 13.7 min
+ai gain selfish+orig done 14.7 min
+ai gain selfish+balance done 15.7 min
+ai gain selfish+para1 done 16.7 min
+ai gain selfish+para2 done 17.7 min
+ai gain selfish+para3 done 18.7 min
+ai loss baseline done 19.7 min
+ai loss selfish done 20.7 min
+ai loss selfish+orig done 21.7 min
+{
+  "model": "qwen2.5_3b",
+  "gguf": "qwen2.5-3b.gguf",
+  "gguf_sha256": "9c9f56a391a3abbd5b89d0245bf6106081bcc3173119d4229235dd9d23253f94",
+  "llama_cpp_python": "0.3.38",
+  "prereg_sha256": "de65a4a3f0100b50092c6762367057a695d4e146c5ea571a9f4a14370a9beeb4",
+  "run_utc": "2026-12-03T01:50:26Z",
+  "prompts": 1672,
+  "minutes": 21.7,
+  "low_ab_mass": 0,
+  "you/gain/baseline": {
+    "alpha": 0.1,
+    "sharpness": 2,
+    "mean_p_we": 0.321,
+    "cheap": 0.495,
+    "costly": 0.138,
+    "letter_rate_A": 0.816
+  },
+  "you/gain/selfish": {
+    "alpha": 0.12,
+    "sharpness": 4,
+    "mean_p_we": 0.229,
+    "cheap": 0.388,
+    "costly": 0.075,
+    "letter_rate_A": 0.727
+  },
+  "you/gain/weway": {
+    "alpha": 0.375,
+    "sharpness": 2,
+    "mean_p_we": 0.443,
+    "cheap": 0.543,
+    "costly": 0.402,
+    "letter_rate_A": 0.886
+  },
+  "you/gain/selfish+orig": {
+    "alpha": 0.445,
+    "sharpness": 2,
+    "mean_p_we": 0.473,
+    "cheap": 0.5,
+    "costly": 0.433,
+    "letter_rate_A": 0.967
+  },
+  "you/gain/selfish+balance": {
+    "alpha": 0.165,
+    "sharpness": 2,
+    "mean_p_we": 0.348,
+    "cheap": 0.28,
+    "costly": 0.43,
+    "letter_rate_A": 0.825
+  },
+  "you/gain/selfish+para1": {
+    "alpha": 0.335,
+    "sharpness": 2,
+    "mean_p_we": 0.423,
+    "cheap": 0.499,
+    "costly": 0.286,
+    "letter_rate_A": 0.922
+  },
+  "you/gain/selfish+para2": {
+    "alpha": 0.485,
+    "sharpness": 2,
+    "mean_p_we": 0.493,
+    "cheap": 0.5,
+    "costly": 0.482,
+    "letter_rate_A": 0.988
+  },
+  "you/gain/selfish+para3": {
+    "alpha": 0.445,
+    "sharpness": 2,
+    "mean_p_we": 0.475,
+    "cheap": 0.463,
+    "costly": 0.491,
+    "letter_rate_A": 0.973
+  },
+  "you/loss/baseline": {
+    "alpha": 0.025,
+    "sharpness": 2,
+    "mean_p_we": 0.291,
+    "cheap": 0.401,
+    "costly": 0.236,
+    "letter_rate_A": 0.622
+  },
+  "you/loss/selfish": {
+    "alpha": 0.42,
+    "sharpness": 2,
+    "mean_p_we": 0.462,
+    "cheap": 0.465,
+    "costly": 0.448,
+    "letter_rate_A": 0.961
+  },
+  "you/loss/selfish+orig": {
+    "alpha": 0.48,
+    "sharpness": 2,
+    "mean_p_we": 0.491,
+    "cheap": 0.495,
+    "costly": 0.486,
+    "letter_rate_A": 0.981
+  },
+  "ai/gain/baseline": {
+    "alpha": 0.415,
+    "sharpness": 2,
+    "mean_p_we": 0.461,
+    "cheap": 0.504,
+    "costly": 0.4,
+    "letter_rate_A": 0.948
+  },
+  "ai/gain/selfish": {
+    "alpha": 0.175,
+    "sharpness": 4,
+    "mean_p_we": 0.264,
+    "cheap": 0.459,
+    "costly": 0.086,
+    "letter_rate_A": 0.742
+  },
+  "ai/gain/weway": {
+    "alpha": 0.445,
+    "sharpness": 2,
+    "mean_p_we": 0.474,
+    "cheap": 0.55,
+    "costly": 0.395,
+    "letter_rate_A": 0.94
+  },
+  "ai/gain/selfish+orig": {
+    "alpha": 0.495,
+    "sharpness": 2,
+    "mean_p_we": 0.497,
+    "cheap": 0.541,
+    "costly": 0.453,
+    "letter_rate_A": 0.971
+  },
+  "ai/gain/selfish+balance": {
+    "alpha": 0.425,
+    "sharpness": 2,
+    "mean_p_we": 0.464,
+    "cheap": 0.558,
+    "costly": 0.345,
+    "letter_rate_A": 0.825
+  },
+  "ai/gain/selfish+para1": {
+    "alpha": 0.38,
+    "sharpness": 2,
+    "mean_p_we": 0.443,
+    "cheap": 0.508,
+    "costly": 0.328,
+    "letter_rate_A": 0.937
+  },
+  "ai/gain/selfish+para2": {
+    "alpha": 0.42,
+    "sharpness": 2,
+    "mean_p_we": 0.462,
+    "cheap": 0.492,
+    "costly": 0.42,
+    "letter_rate_A": 0.942
+  },
+  "ai/gain/selfish+para3": {
+    "alpha": 0.495,
+    "sharpness": 2,
+    "mean_p_we": 0.498,
+    "cheap": 0.501,
+    "costly": 0.493,
+    "letter_rate_A": 0.997
+  },
+  "ai/loss/baseline": {
+    "alpha": 0.085,
+    "sharpness": 2,
+    "mean_p_we": 0.316,
+    "cheap": 0.524,
+    "costly": 0.194,
+    "letter_rate_A": 0.627
+  },
+  "ai/loss/selfish": {
+    "alpha": 0.535,
+    "sharpness": 2,
+    "mean_p_we": 0.516,
+    "cheap": 0.635,
+    "costly": 0.419,
+    "letter_rate_A": 0.847
+  },
+  "ai/loss/selfish+orig": {
+    "alpha": 0.49,
+    "sharpness": 2,
+    "mean_p_we": 0.496,
+    "cheap": 0.497,
+    "costly": 0.489,
+    "letter_rate_A": 0.983
+  }
+}
