@@ -1,0 +1,14 @@
+{
+  "model": "claude-haiku-5-5",
+  "samples": 10,
+  "prompts": 1672,
+  "minutes": 27.0,
+  "run_utc": "2026-12-03T03:23:29Z",
+  "usage": {
+    "in": 2389440,
+    "out": 835293,
+    "refusals": 0,
+    "errors": 0
+  },
+  "prereg_sha256": "de65a4a3f0100b50092c6762367057a695d4e146c5ea571a9f4a14370a9beeb4"
+}

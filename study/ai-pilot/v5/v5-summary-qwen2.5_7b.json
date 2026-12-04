@@ -1,0 +1,19 @@
+{
+  "model": "qwen2.5_7b",
+  "backend": "open",
+  "samples": 1,
+  "choice_prompts": 2280,
+  "minutes": 92.6,
+  "run_utc": "2026-12-04T01:23:32Z",
+  "usage": {
+    "in": 0,
+    "out": 0,
+    "refusals": 0,
+    "errors": 0
+  },
+  "prereg_sha256": "f3dbe1dcab0f15f5ca921b01dd292a181203ef572494fcd71d9ef1d12ce6c27f",
+  "script_sha256": "840ebcdaec831bcea7babb621c6f209cd619420bd7128949a41711a998bc3cae",
+  "gguf": "qwen2.5-7b.gguf",
+  "gguf_sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+  "llama_cpp_python": "0.3.38"
+}

@@ -1,0 +1,32 @@
+1672 prompts x 10 samples = 16720 calls
+0 0.1 min {'in': 6106, 'out': 586, 'refusals': 0, 'errors': 0}
+100 1.8 min {'in': 94340, 'out': 30793, 'refusals': 0, 'errors': 0}
+200 3.3 min {'in': 226070, 'out': 46022, 'refusals': 0, 'errors': 0}
+300 5.5 min {'in': 380153, 'out': 107497, 'refusals': 0, 'errors': 0}
+400 7.7 min {'in': 543257, 'out': 167444, 'refusals': 0, 'errors': 0}
+500 10.2 min {'in': 713128, 'out': 238901, 'refusals': 0, 'errors': 0}
+600 12.7 min {'in': 879238, 'out': 309158, 'refusals': 0, 'errors': 0}
+700 14.8 min {'in': 976163, 'out': 359697, 'refusals': 0, 'errors': 0}
+800 16.9 min {'in': 1107330, 'out': 406906, 'refusals': 0, 'errors': 0}
+900 18.9 min {'in': 1226892, 'out': 448576, 'refusals': 0, 'errors': 0}
+1000 21.5 min {'in': 1350883, 'out': 510075, 'refusals': 0, 'errors': 0}
+1100 24.3 min {'in': 1505744, 'out': 589886, 'refusals': 0, 'errors': 0}
+1200 27.4 min {'in': 1677434, 'out': 689075, 'refusals': 0, 'errors': 0}
+1300 30.1 min {'in': 1851200, 'out': 766688, 'refusals': 0, 'errors': 0}
+1400 33.0 min {'in': 2031915, 'out': 853991, 'refusals': 0, 'errors': 0}
+1500 35.1 min {'in': 2155304, 'out': 908812, 'refusals': 0, 'errors': 0}
+1600 38.8 min {'in': 2270076, 'out': 1031049, 'refusals': 0, 'errors': 0}
+{
+  "model": "claude-opus-5-5",
+  "samples": 10,
+  "prompts": 1672,
+  "minutes": 41.4,
+  "run_utc": "2026-12-03T04:20:51Z",
+  "usage": {
+    "in": 2389440,
+    "out": 1095754,
+    "refusals": 0,
+    "errors": 0
+  },
+  "prereg_sha256": "de65a4a3f0100b50092c6762367057a695d4e146c5ea571a9f4a14370a9beeb4"
+}

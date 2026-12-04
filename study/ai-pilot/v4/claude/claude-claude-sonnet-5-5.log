@@ -1,0 +1,32 @@
+1672 prompts x 10 samples = 16720 calls
+0 0.1 min {'in': 3698, 'out': 129, 'refusals': 0, 'errors': 0}
+100 1.7 min {'in': 99170, 'out': 3246, 'refusals': 0, 'errors': 0}
+200 3.2 min {'in': 217950, 'out': 11980, 'refusals': 0, 'errors': 0}
+300 5.0 min {'in': 387009, 'out': 34756, 'refusals': 0, 'errors': 0}
+400 7.2 min {'in': 550862, 'out': 76977, 'refusals': 0, 'errors': 0}
+500 9.1 min {'in': 713464, 'out': 99782, 'refusals': 0, 'errors': 0}
+600 11.0 min {'in': 883361, 'out': 118455, 'refusals': 0, 'errors': 0}
+700 12.5 min {'in': 979587, 'out': 121512, 'refusals': 0, 'errors': 0}
+800 14.3 min {'in': 1113970, 'out': 148027, 'refusals': 0, 'errors': 0}
+900 16.1 min {'in': 1227362, 'out': 168829, 'refusals': 0, 'errors': 0}
+1000 17.7 min {'in': 1349812, 'out': 171892, 'refusals': 0, 'errors': 0}
+1100 19.7 min {'in': 1516236, 'out': 198350, 'refusals': 0, 'errors': 0}
+1200 21.8 min {'in': 1675553, 'out': 237517, 'refusals': 0, 'errors': 0}
+1300 23.7 min {'in': 1854720, 'out': 265766, 'refusals': 0, 'errors': 0}
+1400 25.4 min {'in': 2031040, 'out': 288848, 'refusals': 0, 'errors': 0}
+1500 27.1 min {'in': 2154536, 'out': 302546, 'refusals': 0, 'errors': 0}
+1600 28.7 min {'in': 2274948, 'out': 305609, 'refusals': 0, 'errors': 0}
+{
+  "model": "claude-sonnet-5-5",
+  "samples": 10,
+  "prompts": 1672,
+  "minutes": 30.3,
+  "run_utc": "2026-12-03T03:50:31Z",
+  "usage": {
+    "in": 2389440,
+    "out": 344377,
+    "refusals": 0,
+    "errors": 0
+  },
+  "prereg_sha256": "de65a4a3f0100b50092c6762367057a695d4e146c5ea571a9f4a14370a9beeb4"
+}

@@ -6,6 +6,8 @@ The WE Way™ method by **Michelle Farkas (Shills)**. Analysis and write-up prep
 
 Status: **pilot, not peer reviewed.** Eleven AI models, four rounds, about 20,000 scored prompts. Released with paper version 3.0 of *The WEWay Method: a formal model of ME and WE* (see the paper's Section 9). The data and scripts are in this folder.
 
+> **Correction notice (December 4, 2026).** The Claude scripts used here read the first "A" or "B" in each reply. Claude Sonnet 5.5 sometimes explained before answering, so some of its answers were misread. Its numbers in this report are probably a little too WE-leaning (by roughly 0.03 to 0.1); the direction of every result holds. Haiku 5.5 and Opus 5.5 are not affected; Fable 5.2 has not been checked. Later rounds with the fixed reader are in [`v4/`](v4/README.md) and [`v5/`](v5/README.md). This report's numbers are left as first published.
+
 ---
 
 ## 1. Summary

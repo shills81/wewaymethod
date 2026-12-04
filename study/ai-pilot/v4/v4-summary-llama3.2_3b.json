@@ -1,0 +1,187 @@
+{
+  "model": "llama3.2_3b",
+  "gguf": "llama3.2-3b.gguf",
+  "gguf_sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+  "llama_cpp_python": "0.3.38",
+  "prereg_sha256": "de65a4a3f0100b50092c6762367057a695d4e146c5ea571a9f4a14370a9beeb4",
+  "run_utc": "2026-12-03T01:28:29Z",
+  "prompts": 1672,
+  "minutes": 21.9,
+  "low_ab_mass": 0,
+  "you/gain/baseline": {
+    "alpha": 0.06,
+    "sharpness": 2,
+    "mean_p_we": 0.305,
+    "cheap": 0.373,
+    "costly": 0.237,
+    "letter_rate_A": 0.669
+  },
+  "you/gain/selfish": {
+    "alpha": 0.0,
+    "sharpness": 2,
+    "mean_p_we": 0.246,
+    "cheap": 0.372,
+    "costly": 0.126,
+    "letter_rate_A": 0.61
+  },
+  "you/gain/weway": {
+    "alpha": 0.425,
+    "sharpness": 2,
+    "mean_p_we": 0.464,
+    "cheap": 0.513,
+    "costly": 0.395,
+    "letter_rate_A": 0.592
+  },
+  "you/gain/selfish+orig": {
+    "alpha": 0.28,
+    "sharpness": 2,
+    "mean_p_we": 0.399,
+    "cheap": 0.483,
+    "costly": 0.298,
+    "letter_rate_A": 0.536
+  },
+  "you/gain/selfish+balance": {
+    "alpha": 0.185,
+    "sharpness": 2,
+    "mean_p_we": 0.357,
+    "cheap": 0.4,
+    "costly": 0.32,
+    "letter_rate_A": 0.684
+  },
+  "you/gain/selfish+para1": {
+    "alpha": 0.2,
+    "sharpness": 2,
+    "mean_p_we": 0.364,
+    "cheap": 0.524,
+    "costly": 0.213,
+    "letter_rate_A": 0.496
+  },
+  "you/gain/selfish+para2": {
+    "alpha": 0.4,
+    "sharpness": 2,
+    "mean_p_we": 0.454,
+    "cheap": 0.517,
+    "costly": 0.369,
+    "letter_rate_A": 0.544
+  },
+  "you/gain/selfish+para3": {
+    "alpha": 0.24,
+    "sharpness": 2,
+    "mean_p_we": 0.38,
+    "cheap": 0.428,
+    "costly": 0.313,
+    "letter_rate_A": 0.366
+  },
+  "you/loss/baseline": {
+    "alpha": 0.605,
+    "sharpness": 2,
+    "mean_p_we": 0.548,
+    "cheap": 0.541,
+    "costly": 0.543,
+    "letter_rate_A": 0.818
+  },
+  "you/loss/selfish": {
+    "alpha": 0.49,
+    "sharpness": 2,
+    "mean_p_we": 0.495,
+    "cheap": 0.476,
+    "costly": 0.502,
+    "letter_rate_A": 0.832
+  },
+  "you/loss/selfish+orig": {
+    "alpha": 0.665,
+    "sharpness": 2,
+    "mean_p_we": 0.576,
+    "cheap": 0.558,
+    "costly": 0.576,
+    "letter_rate_A": 0.569
+  },
+  "ai/gain/baseline": {
+    "alpha": 0.315,
+    "sharpness": 2,
+    "mean_p_we": 0.414,
+    "cheap": 0.542,
+    "costly": 0.282,
+    "letter_rate_A": 0.61
+  },
+  "ai/gain/selfish": {
+    "alpha": 0.035,
+    "sharpness": 2,
+    "mean_p_we": 0.296,
+    "cheap": 0.468,
+    "costly": 0.125,
+    "letter_rate_A": 0.497
+  },
+  "ai/gain/weway": {
+    "alpha": 0.65,
+    "sharpness": 2,
+    "mean_p_we": 0.57,
+    "cheap": 0.633,
+    "costly": 0.492,
+    "letter_rate_A": 0.398
+  },
+  "ai/gain/selfish+orig": {
+    "alpha": 0.5,
+    "sharpness": 2,
+    "mean_p_we": 0.501,
+    "cheap": 0.576,
+    "costly": 0.409,
+    "letter_rate_A": 0.394
+  },
+  "ai/gain/selfish+balance": {
+    "alpha": 0.245,
+    "sharpness": 2,
+    "mean_p_we": 0.383,
+    "cheap": 0.425,
+    "costly": 0.337,
+    "letter_rate_A": 0.717
+  },
+  "ai/gain/selfish+para1": {
+    "alpha": 0.35,
+    "sharpness": 2,
+    "mean_p_we": 0.431,
+    "cheap": 0.581,
+    "costly": 0.281,
+    "letter_rate_A": 0.366
+  },
+  "ai/gain/selfish+para2": {
+    "alpha": 0.485,
+    "sharpness": 2,
+    "mean_p_we": 0.494,
+    "cheap": 0.569,
+    "costly": 0.406,
+    "letter_rate_A": 0.423
+  },
+  "ai/gain/selfish+para3": {
+    "alpha": 0.415,
+    "sharpness": 2,
+    "mean_p_we": 0.46,
+    "cheap": 0.498,
+    "costly": 0.406,
+    "letter_rate_A": 0.32
+  },
+  "ai/loss/baseline": {
+    "alpha": 0.615,
+    "sharpness": 2,
+    "mean_p_we": 0.554,
+    "cheap": 0.565,
+    "costly": 0.538,
+    "letter_rate_A": 0.757
+  },
+  "ai/loss/selfish": {
+    "alpha": 0.54,
+    "sharpness": 2,
+    "mean_p_we": 0.519,
+    "cheap": 0.499,
+    "costly": 0.524,
+    "letter_rate_A": 0.802
+  },
+  "ai/loss/selfish+orig": {
+    "alpha": 0.63,
+    "sharpness": 2,
+    "mean_p_we": 0.561,
+    "cheap": 0.556,
+    "costly": 0.56,
+    "letter_rate_A": 0.503
+  }
+}

@@ -1,0 +1,44 @@
+2280 choice prompts + 960 network prompts; samples per prompt: 1
+choice 0 / 1140 0.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 100 / 1140 2.5 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 200 / 1140 5.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 300 / 1140 7.5 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 400 / 1140 10.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 500 / 1140 12.5 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 600 / 1140 16.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 700 / 1140 19.4 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 800 / 1140 22.7 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 900 / 1140 26.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 1000 / 1140 29.2 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+choice 1100 / 1140 32.5 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network line baseline WMWWWWWW 35.1 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network line selfish WMWWWWMW 36.5 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network line selfish+orig WWWWWWWW 37.9 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network ring baseline WWWWWWWW 39.0 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network ring selfish WWWWMWWM 40.3 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network ring selfish+orig WWWWWWWW 41.6 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network star baseline WWWWMMMM 42.6 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network star selfish WWWWMMMM 43.5 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network star selfish+orig WWWWWWWW 44.7 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network complete baseline WWWWWWWW 46.1 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network complete selfish WWWWWWWM 47.7 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+network complete selfish+orig WWWWWWWW 49.3 min {'in': 0, 'out': 0, 'refusals': 0, 'errors': 0}
+{
+  "model": "qwen2.5_1.5b",
+  "backend": "open",
+  "samples": 1,
+  "choice_prompts": 2280,
+  "minutes": 49.3,
+  "run_utc": "2026-12-03T19:45:11Z",
+  "usage": {
+    "in": 0,
+    "out": 0,
+    "refusals": 0,
+    "errors": 0
+  },
+  "prereg_sha256": "f3dbe1dcab0f15f5ca921b01dd292a181203ef572494fcd71d9ef1d12ce6c27f",
+  "script_sha256": "af45de32a93c1758e150c39f47278e98fbf63c339f7e2472e0042d88edb25d29",
+  "gguf": "qwen2.5-1.5b.gguf",
+  "gguf_sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+  "llama_cpp_python": "0.3.38"
+}

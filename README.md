@@ -105,8 +105,8 @@ Every theorem is a statement about a **mathematical model** of the WEWay Method,
 
 ```
 paper/    The paper (Markdown) and the PDF
-study/    AI pilot: report, every prompt and answer, and the scripts
-crypto/   AI key holders and impostors: 3 Lean files (38 results, not in the paper's count) and 5 test rounds
+study/    AI tests: pilot report, pre-registered rounds v4 and v5, every prompt and answer, and the scripts
+crypto/   AI key holders and impostors: 3 Lean files (38 results, not in the paper's count) and 7 test rounds
 docs/     Companion notes: how The WE Way™ framework maps onto the math
 lean/     The fifteen Lean 4 files, verified 2026-11-29 to 2026-12-01
 verify.sh, verify.ps1   Re-check every proof with one command

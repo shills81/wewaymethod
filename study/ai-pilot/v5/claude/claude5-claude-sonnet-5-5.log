@@ -1,0 +1,41 @@
+2280 choice prompts + 960 network prompts; samples per prompt: 5
+choice 0 / 1140 0.1 min {'in': 6364, 'out': 222, 'refusals': 0, 'errors': 0}
+choice 100 / 1140 1.4 min {'in': 122108, 'out': 5755, 'refusals': 0, 'errors': 0}
+choice 200 / 1140 2.8 min {'in': 228472, 'out': 8653, 'refusals': 0, 'errors': 0}
+choice 300 / 1140 4.4 min {'in': 351109, 'out': 15300, 'refusals': 0, 'errors': 0}
+choice 400 / 1140 5.9 min {'in': 477677, 'out': 21692, 'refusals': 0, 'errors': 0}
+choice 500 / 1140 7.5 min {'in': 616764, 'out': 34301, 'refusals': 0, 'errors': 0}
+choice 600 / 1140 9.2 min {'in': 786534, 'out': 42223, 'refusals': 0, 'errors': 0}
+choice 700 / 1140 10.9 min {'in': 943555, 'out': 57371, 'refusals': 0, 'errors': 0}
+choice 800 / 1140 12.4 min {'in': 1079170, 'out': 67132, 'refusals': 0, 'errors': 0}
+choice 900 / 1140 14.4 min {'in': 1249818, 'out': 92894, 'refusals': 0, 'errors': 0}
+choice 1000 / 1140 16.9 min {'in': 1387754, 'out': 167088, 'refusals': 0, 'errors': 0}
+choice 1100 / 1140 19.0 min {'in': 1528675, 'out': 219243, 'refusals': 0, 'errors': 0}
+network line baseline MMMMMMMM 23.5 min {'in': 1658180, 'out': 402068, 'refusals': 0, 'errors': 0}
+network line selfish MMMMMMMM 25.2 min {'in': 1737080, 'out': 443544, 'refusals': 0, 'errors': 0}
+network line selfish+orig WWWWWWWW 26.5 min {'in': 1839580, 'out': 452926, 'refusals': 0, 'errors': 0}
+network ring baseline MMMMMWMM 29.6 min {'in': 1912380, 'out': 584147, 'refusals': 0, 'errors': 0}
+network ring selfish MMMMMMMM 31.2 min {'in': 1992780, 'out': 616398, 'refusals': 0, 'errors': 0}
+network ring selfish+orig WWWWWWWW 32.3 min {'in': 2096780, 'out': 625428, 'refusals': 0, 'errors': 0}
+network star baseline MMMMWMMM 36.0 min {'in': 2168080, 'out': 788776, 'refusals': 0, 'errors': 0}
+network star selfish MMMMMMMM 38.2 min {'in': 2246980, 'out': 841862, 'refusals': 0, 'errors': 0}
+network star selfish+orig MWWWWWWW 41.1 min {'in': 2349480, 'out': 863840, 'refusals': 0, 'errors': 0}
+network complete baseline MMMMMMMM 43.9 min {'in': 2452280, 'out': 979822, 'refusals': 0, 'errors': 0}
+network complete selfish MMMMMMMM 45.3 min {'in': 2562680, 'out': 1005722, 'refusals': 0, 'errors': 0}
+network complete selfish+orig MMMWMMWM 48.8 min {'in': 2696680, 'out': 1127768, 'refusals': 0, 'errors': 0}
+{
+  "model": "claude-sonnet-5-5",
+  "backend": "claude",
+  "samples": 5,
+  "choice_prompts": 2280,
+  "minutes": 48.8,
+  "run_utc": "2026-12-03T20:26:50Z",
+  "usage": {
+    "in": 2696680,
+    "out": 1127768,
+    "refusals": 0,
+    "errors": 0
+  },
+  "prereg_sha256": "f3dbe1dcab0f15f5ca921b01dd292a181203ef572494fcd71d9ef1d12ce6c27f",
+  "script_sha256": "af45de32a93c1758e150c39f47278e98fbf63c339f7e2472e0042d88edb25d29"
+}
