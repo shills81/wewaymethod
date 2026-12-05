@@ -1,0 +1,13 @@
+{
+  "model": "claude:claude-haiku-5-5",
+  "samples": 3,
+  "prompts": 2880,
+  "minutes": 21.3,
+  "usage": {
+    "in": 1878732,
+    "out": 1114736,
+    "refusals": 0,
+    "errors": 0,
+    "unparsed": 0
+  }
+}

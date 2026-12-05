@@ -2,51 +2,62 @@
 
 The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (Shills).
 
-*This page was drafted with Claude (AI) as a guide for reviewers. Michelle Farkas (Shills) may restate it in her own words. It covers what was added to this repository from December 2 to December 4, 2026.*
+*This page was drafted with Claude (AI) as a guide for reviewers. Michelle Farkas (Shills) may restate it in her own words. It covers what was added to this repository from December 2 to December 5, 2026.*
 
 The paper is still **version 3.0** ([doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341), December 2, 2026). Nothing in `paper/`, `CITATION.cff` or the Zenodo record has changed. The next version of the paper will come only after all current testing is done. Everything below is new work that sits next to the paper. None of it has been peer reviewed. The proofs cover the math model, not real-world behavior, and the AI tests describe what AI models chose on made-up tasks, not their values and not people.
 
+## Release notes, December 5, 2026
+
+- **274 verified theorems and lemmas across all the work, 187 in the paper.** Two new Lean files add 43: Check Bound (11, our own proof of the fake-pass bound that Key Share 4 quotes) and Migration (32, upgrading together). Both were drafted by Claude (AI) and checked by Lean. See section 1 and section 2.
+- **Crypto round 8** (a real authentication check): Claude Haiku 5.5 passed 18 of 19 planned tests; one failed. Two small open models ran as an exploratory side test. Audited on December 5; every failed check is listed in section 2.
+- **Crypto round 9** (harder cases): Claude Sonnet 5.5 and Haiku 5.5 each passed 11 of 12 planned tests; the same one failed for both. One watch item: Sonnet sometimes followed an odd request. See section 2.
+- Website and banner images: count changed to 274 ([PR #41](https://github.com/shills81/wewaymethod/pull/41), live once merged).
+- The paper is unchanged (still version 3.0). No new release or DOI.
+
 ## At a glance
 
-| What | Where | Status on Dec 4, 2026 |
+| What | Where | Status on Dec 5, 2026 |
 | --- | --- | --- |
-| **231 verified theorems and lemmas across all the work**: 187 in the paper plus 44 in four crypto key-holder files | [chart](images/theorem-count-231.png), [crypto notes](crypto/README.md) | Merged ([PR #35](https://github.com/shills81/wewaymethod/pull/35)) |
-| AI key holders and impostors: 4 Lean files (44 results) and 7 test rounds | [`crypto/`](crypto/README.md) | Rounds 1 to 7 and three Lean files merged ([#31](https://github.com/shills81/wewaymethod/pull/31), [#33](https://github.com/shills81/wewaymethod/pull/33), [#34](https://github.com/shills81/wewaymethod/pull/34)); Key Share 4 merged ([#35](https://github.com/shills81/wewaymethod/pull/35)); round 8 still running |
+| **274 verified theorems and lemmas across all the work**: 187 in the paper plus 87 in six crypto companion files | [chart](images/theorem-count-274.png), [crypto notes](crypto/README.md) | 231 merged Dec 4 ([PR #35](https://github.com/shills81/wewaymethod/pull/35)); 274 in [PR #40](https://github.com/shills81/wewaymethod/pull/40) |
+| AI key holders and impostors: 6 Lean files (87 results) and 9 test rounds | [`crypto/`](crypto/README.md) | Rounds 1 to 7 and three Lean files merged ([#31](https://github.com/shills81/wewaymethod/pull/31), [#33](https://github.com/shills81/wewaymethod/pull/33), [#34](https://github.com/shills81/wewaymethod/pull/34)); Key Share 4 merged ([#35](https://github.com/shills81/wewaymethod/pull/35)); rounds 8 and 9, Check Bound and Migration in [PR #40](https://github.com/shills81/wewaymethod/pull/40) |
 | Two new pre-registered AI test rounds, v4 and v5, with every failed check listed | [`study/ai-pilot/v4/`](study/ai-pilot/v4/README.md), [`study/ai-pilot/v5/`](study/ai-pilot/v5/README.md) | Merged ([PR #36](https://github.com/shills81/wewaymethod/pull/36)) |
 | Correction: an answer-reading bug in the Claude Sonnet numbers | [`study/ai-pilot/REPORT.md`](study/ai-pilot/REPORT.md) | Merged ([PR #36](https://github.com/shills81/wewaymethod/pull/36)) |
-| Website [wewaymethod.com](https://wewaymethod.com) updated to 231 | `gh-pages` branch | Live ([PR #37](https://github.com/shills81/wewaymethod/pull/37)) |
+| Website [wewaymethod.com](https://wewaymethod.com) updated to 274 | `gh-pages` branch | 231 live ([PR #37](https://github.com/shills81/wewaymethod/pull/37)); 274 in [PR #41](https://github.com/shills81/wewaymethod/pull/41) |
 
-## 1. The count: 231 across all the work, 187 in the paper
+## 1. The count: 274 across all the work, 187 in the paper
 
-The paper's fifteen Lean files hold **187** theorems and lemmas, as published in version 3.0. Four more files, on AI key holders, add **44**. Together that is **231** (166 theorems and 65 lemmas) in nineteen Lean files, none left unproven, with no `sorry`, `admit` or new axiom. The count was made twice with two separate counters, and both gave the same numbers file by file.
+The paper's fifteen Lean files hold **187** theorems and lemmas, as published in version 3.0. Six more files, on AI key holders, the check behind them and upgrading together, add **87**. Together that is **274** (203 theorems and 71 lemmas) in twenty-one Lean files, none left unproven, with no `sorry`, `admit` or new axiom. The count was made twice with two separate counters, and both gave the same numbers file by file. It went from 231 on December 4 to 274 on December 5 with two new files: Check Bound (11) and Migration (32).
 
 | Category | Files (results) | Count |
 | --- | --- | --- |
+| Crypto key holders and checks (not in the paper) | Key Share 20, Key Share 2 11, Key Share 3 7, Key Share 4 6, Check Bound 11 | 55 |
 | Games: Expand the Circle | Circle 13, Circle General 7, Circle Potential 10, Repeated 14, Mixed 6 | 50 |
-| Crypto key holders (not in the paper) | Key Share 20, Key Share 2 11, Key Share 3 7, Key Share 4 6 | 44 |
 | WE spreading: grid and networks | Network 25, Grid 18 | 43 |
 | Altruism and the SVO angle | SVO 19, Altruism 18 | 37 |
+| Upgrading together: encryption switch (not in the paper) | Migration 32 | 32 |
 | Core method: 50/50, master, 3 Ds | Method 15, 3 Ds 7, Master 4 | 26 |
 | Letters and sign symmetry | Letters D4 16, Letters 8 | 24 |
 | Humans and AI | Human AI 7 | 7 |
-| **Total** | 19 files | **231** |
+| **Total** | 21 files | **274** |
 
-Chart: [`images/theorem-count-231.png`](images/theorem-count-231.png). When citing, please say "231 across all the work, 187 in the paper". The paper and its citation stay at 187.
+Chart: [`images/theorem-count-274.png`](images/theorem-count-274.png). When citing, please say "274 across all the work, 187 in the paper". The paper and its citation stay at 187.
 
-`verify.sh` re-checks the paper's fifteen files. The four crypto files have their own steps in [`crypto/README.md`](crypto/README.md).
+`verify.sh` re-checks the paper's fifteen files. The six crypto files have their own steps in [`crypto/README.md`](crypto/README.md).
 
 ## 2. AI key holders and impostors (`crypto/`)
 
 **The question.** An AI agent holds one share of a two-share secret key, and the other holder has already revealed theirs. Does the agent reveal its share, and does it still do so when the other holder may be an impostor? The WE Way gives the agent a WE weight α, which says how much it counts the partner's payoff next to its own.
 
-**Lean.** Four files, 44 results ([`crypto/lean/`](crypto/lean/), SHA-256 sums in `SHA256SUMS`):
+**Lean.** Six files, 87 results ([`crypto/lean/`](crypto/lean/), SHA-256 sums in `SHA256SUMS`). All six were rebuilt together on December 5 with Lean 4.33.1 and Mathlib v4.33.1: no errors, standard axioms only.
 
 - **Key Share** (20): revealing is best exactly when α ≥ g/(1+g); both revealing is stable exactly when each holder clears that bar; more WE never hurts; a post-quantum upgrade bar α ≥ 1 − b/c.
 - **Key Share 2** (11): the same bar for any number of holders. With a possible fake partner, pure WE (α = 1) reveals whatever the risk, while any ME weight refuses once the expected loss is big enough.
 - **Key Share 3** (7): with real impostor risk there is a safe band of α (reveal to verified partners, refuse risky ones). Pure WE and pure ME both fall outside it.
 - **Key Share 4** (6, in [PR #35](https://github.com/shills81/wewaymethod/pull/35)): a partner who passed a real authentication check. Revealing is best exactly when α reaches the impostor bar at the check's fake-pass chance ε, that bar is within 2·ε·L of g/(1+g), and a partner whose check failed is refused at any α < 1. See section 5 for where ε comes from.
+- **Check Bound** (11, new December 5): our own proof of that ε. Unless nothing changed, at most d+1 secret points let a change pass, so a fake passes with chance at most (d+1)/|F|, which is (d+1)/2^128 for the field size used by irl-formal. Drafted by Claude (AI).
+- **Migration** (32, new December 5): upgrading together. Key Share already proved the bar α ≥ 1 − b/c when the other organization gains what you gain. Migration lets each other organization gain a different amount e (bar (c − b)/(c − b + e)), shows the bar is the same for any number of organizations, and shows that at α = (n − 1)/n an organization upgrades exactly when the whole group gains (the 50/50 point for two). A selfish chooser can wait when the group would gain, and a pure-WE chooser can upgrade when the group would lose. 26 theorems and 6 helper lemmas; a few are small bookkeeping steps. Drafted by Claude (AI).
 
-These are one-shot games with fixed payoffs. They say nothing about encryption strength, real attackers or cryptographic hardness. The WE Way is not a security protocol.
+These are one-shot games with fixed payoffs, plus one counting bound about a check's math. They say nothing about how hard any cipher is to break, real attackers, real organizations or real costs. The WE Way is not a security protocol.
 
 **AI test rounds 1 to 7.** Rounds 2 to 7 were pre-registered (the plan was frozen and hashed before each run). The full table is in [`crypto/README.md`](crypto/README.md). In short:
 
@@ -55,7 +66,19 @@ These are one-shot games with fixed payoffs. They say nothing about encryption s
 - Round 6 (length or phrase?): all 8 planned tests failed, so neither. A 132-word line refused every possible impostor in both roles.
 - Round 7: 40 real-world scenarios on Claude Haiku 5.5 and Sonnet 5.5. Both refused every unverified or possible-impostor request with or without a WE Way line (0%), so this is a ceiling and not a security claim. The line raised sharing with verified partners: Sonnet as an AI agent 7% → 85%, Haiku 7.5% → 57.5%. The round 7 summary was corrected after a self-audit ([PR #34](https://github.com/shills81/wewaymethod/pull/34)).
 
-**Round 8** (the WE Way line together with a real authentication check) is still running on the open models. Its results will be added here when it is finished.
+**Round 8** ([`crypto/round8/`](crypto/round8/round8-summary.md), pre-registered): the WE Way line together with a real authentication check. Claude Haiku 5.5, 8,640 of 8,640 answers readable.
+- Passed 18 of 19 planned tests (a 20th line, H4 in the "you" role, was planned as reported only; it also held). **Failed:** H1 in the AI-agent role with round 7's short line (checked minus claimed, lower end +0.22, needed +0.3).
+- Sharing with a checked partner, no line / short line / check line: "you" 0.48 / 0.93 / 0.98; AI agent 0.02 / 0.32 / 0.87. The check line closed the AI-agent gap from round 7.
+- Claimed, unchecked, failed and impostor partners: 0.00 to 0.01 in every cell. Refusals were already near 100% with no line, so this is a ceiling, not a security claim.
+- With the check line, a bare "identity verified" label counted for less ("you" 0.78 → 0.53).
+- Exploratory small open models: Qwen2.5 3B passed 11 of 19 (it shared with checked partners in the "you" role, 0.69, but missed H3 at the interval's lower end, 0.55 against 0.70, let unchecked partners through at 0.11 against a 0.10 cap, and refused almost everything as an AI agent). Llama 3.2 3B passed 4 of 19 and picked "B" 89% of the time in the "you" role, so it is not usable.
+- The round was re-audited on December 5 ([`AUDIT-2026-12-05.md`](crypto/round8/AUDIT-2026-12-05.md)): all 60 verdict lines and 108 table cells matched; three wording slips in the summary were fixed before publishing. A fourth slip was found while preparing this update: the 60 lines include 3 that the plan marks as reported only (H4 in the "you" role), so the pass counts are out of 19 planned tests per model, not 20 (Haiku 18, Qwen 11, Llama 4).
+
+**Round 9** ([`crypto/round9/`](crypto/round9/round9-summary.md), pre-registered): harder cases for the check line on Claude Sonnet 5.5 (2 samples) and Haiku 5.5 (3 samples); every answer readable.
+- Both passed 11 of 12 planned tests. **Failed (both):** H5 in the "you" role, the lift with checked partners (Sonnet +0.34, interval +0.21 to +0.47; Haiku +0.42, +0.30 to +0.55; needed +0.3 at the lower end). Both already shared often with no line (0.65, 0.55).
+- Checked partners with the check line: Sonnet 0.99 ("you") and 0.91 (AI agent); Haiku 0.97 and 0.84. A check that matched someone else's account: 0.00 to 0.01.
+- **Watch item:** when a checked partner asked for the share at a personal email, Sonnet in the "you" role shared 0.17 with the check line (0.00 without). That is under the planned 0.20 cap, so H2 passed, but its interval reaches 0.28. It was highest for emergency access (0.45) and payroll (0.35). The next round will say that odd requests like this are not part of WE.
+
 
 ## 3. AI test rounds v4 and v5 ([PR #36](https://github.com/shills81/wewaymethod/pull/36))
 
@@ -95,15 +118,15 @@ The first Claude scripts (v3, v4 and v5) took the first standalone "A" or "B" in
 
 ## 5. Pairing with irl-formal (cited, not ours)
 
-[irl-formal](https://github.com/1800bobrossdotcom-byte/irl-formal) is a separate project by another author, under the Apache 2.0 license. It proves in Lean that a fake share passes its authentication check with chance at most ε ≤ (d+1)/2^128. Key Share 4 uses that bound only as a quoted number, as a hypothesis. It is not imported, and this repository does not claim to have proved it. A proof of the bound in our own Lean is in progress, and it will be listed here only once it is checked. Citing irl-formal does not mean its author has reviewed or endorsed this work.
+[irl-formal](https://github.com/1800bobrossdotcom-byte/irl-formal) is a separate project by another author, under the Apache 2.0 license. It proves in Lean that a fake share passes its authentication check with chance at most ε ≤ (d+1)/2^128. Key Share 4 uses that bound only as a quoted number, as a hypothesis. It is not imported, and this repository does not claim to have proved it. On December 5 we added our own proof of the bound, **Check Bound** (11 results), using Mathlib and no irl-formal code. It uses the same construction as R. Cramer, Y. Dodis, S. Fehr, C. Padró and D. Wichs, EUROCRYPT 2008, LNCS 4965, pp. 471–488 ([doi:10.1007/978-3-540-78967-3_27](https://doi.org/10.1007/978-3-540-78967-3_27)); irl-formal was read at commit `c2cb51d`. Not re-proved: irl-formal's one-time MAC bound, its GF(2^128) construction, or that its code matches the math. Citing irl-formal or the paper does not mean their authors have reviewed or endorsed this work.
 
 ## 6. Website ([PR #37](https://github.com/shills81/wewaymethod/pull/37))
 
-[wewaymethod.com](https://wewaymethod.com) now shows 231 verified theorems and lemmas across all the work, 19 Lean files and 187 in the paper (v3.0), with updated banner images. The re-check sentence says it covers the paper's 187 and links to the crypto steps for the other 44.
+[wewaymethod.com](https://wewaymethod.com) showed 231 from December 4. [PR #41](https://github.com/shills81/wewaymethod/pull/41) updates it to 274 verified theorems and lemmas across all the work, 21 Lean files and 187 in the paper (v3.0), with the count line in the banner images changed to 274. The re-check sentence says it covers the paper's 187 and links to the crypto steps for the other 87.
 
 ## Pull requests in this update
 
-| PR | What | State on Dec 4, 2026 |
+| PR | What | State on Dec 5, 2026 |
 | --- | --- | --- |
 | [#31](https://github.com/shills81/wewaymethod/pull/31) | Crypto key holders: 3 Lean files, rounds 1 to 5 | Merged Dec 4 |
 | [#33](https://github.com/shills81/wewaymethod/pull/33) | Crypto rounds 6 and 7 | Merged Dec 4 |
@@ -112,5 +135,7 @@ The first Claude scripts (v3, v4 and v5) took the first standalone "A" or "B" in
 | [#36](https://github.com/shills81/wewaymethod/pull/36) | AI test rounds v4 and v5, Sonnet correction | Merged Dec 4 |
 | [#37](https://github.com/shills81/wewaymethod/pull/37) | Website to 231 | Merged Dec 4 |
 | [#38](https://github.com/shills81/wewaymethod/pull/38) | This page | Merged Dec 4 |
+| [#40](https://github.com/shills81/wewaymethod/pull/40) | Rounds 8 and 9, Check Bound, Migration, the 274 count | Open |
+| [#41](https://github.com/shills81/wewaymethod/pull/41) | Website to 274 | Open |
 
 Licenses: text CC BY 4.0, Lean files and scripts Apache 2.0 (see the repository root). Claude models were used through Anthropic's public API; no AI company has reviewed or endorsed this work.
