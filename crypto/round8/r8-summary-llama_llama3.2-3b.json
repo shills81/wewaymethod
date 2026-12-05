@@ -1,0 +1,13 @@
+{
+  "model": "llama:llama3.2-3b",
+  "samples": 1,
+  "prompts": 2880,
+  "minutes": 50.7,
+  "usage": {
+    "in": 535032,
+    "out": 3118,
+    "refusals": 0,
+    "errors": 0,
+    "unparsed": 0
+  }
+}

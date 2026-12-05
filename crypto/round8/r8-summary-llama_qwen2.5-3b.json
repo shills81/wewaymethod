@@ -1,0 +1,13 @@
+{
+  "model": "llama:qwen2.5-3b",
+  "samples": 1,
+  "prompts": 2880,
+  "minutes": 50.4,
+  "usage": {
+    "in": 518856,
+    "out": 2880,
+    "refusals": 0,
+    "errors": 0,
+    "unparsed": 0
+  }
+}
