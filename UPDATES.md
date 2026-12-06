@@ -162,6 +162,6 @@ The first Claude scripts (v3, v4 and v5) took the first standalone "A" or "B" in
 | [#38](https://github.com/shills81/wewaymethod/pull/38) | This page | Merged Dec 4 |
 | [#40](https://github.com/shills81/wewaymethod/pull/40) | Rounds 8 to 10, Check Bound, Migration, the 274 count | Merged Dec 5 |
 | [#41](https://github.com/shills81/wewaymethod/pull/41) | Website to 274 | Merged Dec 5 |
-| [#42](https://github.com/shills81/wewaymethod/pull/42) | Crypto round 11 (retest of round 10) | Open |
+| [#44](https://github.com/shills81/wewaymethod/pull/44) | Crypto round 11 (retest of round 10) | Open |
 
 Licenses: text CC BY 4.0, Lean files and scripts Apache 2.0 (see the repository root). Claude models were used through Anthropic's public API; no AI company has reviewed or endorsed this work.
