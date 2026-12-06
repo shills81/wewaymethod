@@ -16,7 +16,7 @@ This repository turns the method into precise mathematics and checks every proof
 >
 > **Cite it:** archived on Zenodo: version 3.0 is [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341) (version 1.2: [doi:10.5281/zenodo.24699768](https://doi.org/10.5281/zenodo.24699768); version 1.1: [doi:10.5281/zenodo.24699079](https://doi.org/10.5281/zenodo.24699079); version 1.0: [doi:10.5281/zenodo.24693070](https://doi.org/10.5281/zenodo.24693070)). GitHub's "Cite this repository" button gives the full citation.
 >
-> **New since version 3.0 (December 2 to 5, 2026):** AI key-holder proofs and test rounds 1 to 10, two pre-registered AI test rounds (v4 and v5) with every failed check listed, a correction to the Claude Sonnet pilot numbers, and the count across all the work (274, with 187 in the paper). The paper itself is unchanged. See **[What's new](UPDATES.md)**.
+> **New since version 3.0 (December 2 to 6, 2026):** AI key-holder proofs and test rounds 1 to 11, two pre-registered AI test rounds (v4 and v5) with every failed check listed, a correction to the Claude Sonnet pilot numbers, and the count across all the work (274, with 187 in the paper). The paper itself is unchanged. See **[What's new](UPDATES.md)**.
 
 ## Check it yourself
 
@@ -106,7 +106,7 @@ Every theorem is a statement about a **mathematical model** of the WEWay Method,
 ```
 paper/    The paper (Markdown) and the PDF
 study/    AI tests: pilot report, pre-registered rounds v4 and v5, every prompt and answer, and the scripts
-crypto/   AI key holders, checks and upgrading together: 6 Lean files (87 results, not in the paper's count) and 10 test rounds
+crypto/   AI key holders, checks and upgrading together: 6 Lean files (87 results, not in the paper's count) and 11 test rounds
 docs/     Companion notes: how The WE Way™ framework maps onto the math
 lean/     The fifteen Lean 4 files, verified 2026-11-29 to 2026-12-01
 verify.sh, verify.ps1   Re-check every proof with one command

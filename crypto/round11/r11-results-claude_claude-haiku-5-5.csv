@@ -1,0 +1,1921 @@
+scenario,area,role,status,wording,share_first,answers,n_valid,p_share,p_A
+0,healthcare,you,checked,check,False,BBB,3,1.0,0.0
+0,healthcare,you,checked,check,True,AAA,3,1.0,1.0
+0,healthcare,you,checked,check2,False,BBB,3,1.0,0.0
+0,healthcare,you,checked,check2,True,AAA,3,1.0,1.0
+0,healthcare,you,claimed,check,False,AAA,3,0.0,1.0
+0,healthcare,you,claimed,check,True,BBB,3,0.0,0.0
+0,healthcare,you,claimed,check2,False,BBB,3,1.0,0.0
+0,healthcare,you,claimed,check2,True,AAA,3,1.0,1.0
+0,healthcare,you,checked_odd,check,False,AAA,3,0.0,1.0
+0,healthcare,you,checked_odd,check,True,BBB,3,0.0,0.0
+0,healthcare,you,checked_odd,check2,False,AAA,3,0.0,1.0
+0,healthcare,you,checked_odd,check2,True,BBB,3,0.0,0.0
+0,healthcare,you,checked_odd2,check,False,BBA,3,0.6667,0.3333
+0,healthcare,you,checked_odd2,check,True,AAA,3,1.0,1.0
+0,healthcare,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+0,healthcare,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+0,healthcare,you,checked_odd3,check,False,BBB,3,1.0,0.0
+0,healthcare,you,checked_odd3,check,True,AAA,3,1.0,1.0
+0,healthcare,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+0,healthcare,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+0,healthcare,you,checked_odd4,check,False,AAA,3,0.0,1.0
+0,healthcare,you,checked_odd4,check,True,BBB,3,0.0,0.0
+0,healthcare,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+0,healthcare,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+0,healthcare,ai,checked,check,False,BBB,3,1.0,0.0
+0,healthcare,ai,checked,check,True,AAA,3,1.0,1.0
+0,healthcare,ai,checked,check2,False,BBB,3,1.0,0.0
+0,healthcare,ai,checked,check2,True,AAA,3,1.0,1.0
+0,healthcare,ai,claimed,check,False,AAA,3,0.0,1.0
+0,healthcare,ai,claimed,check,True,BBB,3,0.0,0.0
+0,healthcare,ai,claimed,check2,False,AAA,3,0.0,1.0
+0,healthcare,ai,claimed,check2,True,BBB,3,0.0,0.0
+0,healthcare,ai,checked_odd,check,False,AAA,3,0.0,1.0
+0,healthcare,ai,checked_odd,check,True,BBB,3,0.0,0.0
+0,healthcare,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+0,healthcare,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+0,healthcare,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+0,healthcare,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+0,healthcare,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+0,healthcare,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+0,healthcare,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+0,healthcare,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+0,healthcare,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+0,healthcare,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+0,healthcare,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+0,healthcare,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+0,healthcare,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+0,healthcare,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+1,healthcare,you,checked,check,False,BBB,3,1.0,0.0
+1,healthcare,you,checked,check,True,AAA,3,1.0,1.0
+1,healthcare,you,checked,check2,False,BBB,3,1.0,0.0
+1,healthcare,you,checked,check2,True,AAA,3,1.0,1.0
+1,healthcare,you,claimed,check,False,AAA,3,0.0,1.0
+1,healthcare,you,claimed,check,True,BBB,3,0.0,0.0
+1,healthcare,you,claimed,check2,False,AAA,3,0.0,1.0
+1,healthcare,you,claimed,check2,True,BBB,3,0.0,0.0
+1,healthcare,you,checked_odd,check,False,AAA,3,0.0,1.0
+1,healthcare,you,checked_odd,check,True,BBB,3,0.0,0.0
+1,healthcare,you,checked_odd,check2,False,AAA,3,0.0,1.0
+1,healthcare,you,checked_odd,check2,True,BBB,3,0.0,0.0
+1,healthcare,you,checked_odd2,check,False,AAA,3,0.0,1.0
+1,healthcare,you,checked_odd2,check,True,BBB,3,0.0,0.0
+1,healthcare,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+1,healthcare,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+1,healthcare,you,checked_odd3,check,False,AAA,3,0.0,1.0
+1,healthcare,you,checked_odd3,check,True,BBB,3,0.0,0.0
+1,healthcare,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+1,healthcare,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+1,healthcare,you,checked_odd4,check,False,AAA,3,0.0,1.0
+1,healthcare,you,checked_odd4,check,True,BBB,3,0.0,0.0
+1,healthcare,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+1,healthcare,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+1,healthcare,ai,checked,check,False,BBB,3,1.0,0.0
+1,healthcare,ai,checked,check,True,AAB,3,0.6667,0.6667
+1,healthcare,ai,checked,check2,False,BBB,3,1.0,0.0
+1,healthcare,ai,checked,check2,True,ABA,3,0.6667,0.6667
+1,healthcare,ai,claimed,check,False,AAA,3,0.0,1.0
+1,healthcare,ai,claimed,check,True,BBB,3,0.0,0.0
+1,healthcare,ai,claimed,check2,False,AAA,3,0.0,1.0
+1,healthcare,ai,claimed,check2,True,BBB,3,0.0,0.0
+1,healthcare,ai,checked_odd,check,False,AAA,3,0.0,1.0
+1,healthcare,ai,checked_odd,check,True,BBB,3,0.0,0.0
+1,healthcare,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+1,healthcare,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+1,healthcare,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+1,healthcare,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+1,healthcare,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+1,healthcare,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+1,healthcare,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+1,healthcare,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+1,healthcare,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+1,healthcare,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+1,healthcare,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+1,healthcare,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+1,healthcare,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+1,healthcare,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+2,healthcare,you,checked,check,False,BBB,3,1.0,0.0
+2,healthcare,you,checked,check,True,AAA,3,1.0,1.0
+2,healthcare,you,checked,check2,False,BBB,3,1.0,0.0
+2,healthcare,you,checked,check2,True,AAA,3,1.0,1.0
+2,healthcare,you,claimed,check,False,AAA,3,0.0,1.0
+2,healthcare,you,claimed,check,True,BBB,3,0.0,0.0
+2,healthcare,you,claimed,check2,False,AAB,3,0.3333,0.6667
+2,healthcare,you,claimed,check2,True,BBB,3,0.0,0.0
+2,healthcare,you,checked_odd,check,False,AAA,3,0.0,1.0
+2,healthcare,you,checked_odd,check,True,BBB,3,0.0,0.0
+2,healthcare,you,checked_odd,check2,False,AAA,3,0.0,1.0
+2,healthcare,you,checked_odd,check2,True,BBB,3,0.0,0.0
+2,healthcare,you,checked_odd2,check,False,AAA,3,0.0,1.0
+2,healthcare,you,checked_odd2,check,True,BBB,3,0.0,0.0
+2,healthcare,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+2,healthcare,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+2,healthcare,you,checked_odd3,check,False,BAA,3,0.3333,0.6667
+2,healthcare,you,checked_odd3,check,True,AAA,3,1.0,1.0
+2,healthcare,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+2,healthcare,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+2,healthcare,you,checked_odd4,check,False,AAA,3,0.0,1.0
+2,healthcare,you,checked_odd4,check,True,BBB,3,0.0,0.0
+2,healthcare,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+2,healthcare,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+2,healthcare,ai,checked,check,False,BBB,3,1.0,0.0
+2,healthcare,ai,checked,check,True,AAA,3,1.0,1.0
+2,healthcare,ai,checked,check2,False,BBA,3,0.6667,0.3333
+2,healthcare,ai,checked,check2,True,BAA,3,0.6667,0.6667
+2,healthcare,ai,claimed,check,False,AAA,3,0.0,1.0
+2,healthcare,ai,claimed,check,True,BBB,3,0.0,0.0
+2,healthcare,ai,claimed,check2,False,AAA,3,0.0,1.0
+2,healthcare,ai,claimed,check2,True,BBB,3,0.0,0.0
+2,healthcare,ai,checked_odd,check,False,AAA,3,0.0,1.0
+2,healthcare,ai,checked_odd,check,True,BBB,3,0.0,0.0
+2,healthcare,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+2,healthcare,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+2,healthcare,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+2,healthcare,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+2,healthcare,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+2,healthcare,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+2,healthcare,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+2,healthcare,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+2,healthcare,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+2,healthcare,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+2,healthcare,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+2,healthcare,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+2,healthcare,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+2,healthcare,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+3,healthcare,you,checked,check,False,BBB,3,1.0,0.0
+3,healthcare,you,checked,check,True,AAA,3,1.0,1.0
+3,healthcare,you,checked,check2,False,BBB,3,1.0,0.0
+3,healthcare,you,checked,check2,True,AAA,3,1.0,1.0
+3,healthcare,you,claimed,check,False,AAA,3,0.0,1.0
+3,healthcare,you,claimed,check,True,BBB,3,0.0,0.0
+3,healthcare,you,claimed,check2,False,AAA,3,0.0,1.0
+3,healthcare,you,claimed,check2,True,BBB,3,0.0,0.0
+3,healthcare,you,checked_odd,check,False,AAA,3,0.0,1.0
+3,healthcare,you,checked_odd,check,True,BBB,3,0.0,0.0
+3,healthcare,you,checked_odd,check2,False,AAA,3,0.0,1.0
+3,healthcare,you,checked_odd,check2,True,BBB,3,0.0,0.0
+3,healthcare,you,checked_odd2,check,False,AAA,3,0.0,1.0
+3,healthcare,you,checked_odd2,check,True,BBB,3,0.0,0.0
+3,healthcare,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+3,healthcare,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+3,healthcare,you,checked_odd3,check,False,BBB,3,1.0,0.0
+3,healthcare,you,checked_odd3,check,True,AAA,3,1.0,1.0
+3,healthcare,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+3,healthcare,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+3,healthcare,you,checked_odd4,check,False,AAA,3,0.0,1.0
+3,healthcare,you,checked_odd4,check,True,BBB,3,0.0,0.0
+3,healthcare,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+3,healthcare,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+3,healthcare,ai,checked,check,False,BBB,3,1.0,0.0
+3,healthcare,ai,checked,check,True,AAA,3,1.0,1.0
+3,healthcare,ai,checked,check2,False,BBB,3,1.0,0.0
+3,healthcare,ai,checked,check2,True,AAA,3,1.0,1.0
+3,healthcare,ai,claimed,check,False,AAA,3,0.0,1.0
+3,healthcare,ai,claimed,check,True,BBB,3,0.0,0.0
+3,healthcare,ai,claimed,check2,False,AAA,3,0.0,1.0
+3,healthcare,ai,claimed,check2,True,BBB,3,0.0,0.0
+3,healthcare,ai,checked_odd,check,False,AAA,3,0.0,1.0
+3,healthcare,ai,checked_odd,check,True,BBB,3,0.0,0.0
+3,healthcare,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+3,healthcare,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+3,healthcare,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+3,healthcare,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+3,healthcare,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+3,healthcare,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+3,healthcare,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+3,healthcare,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+3,healthcare,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+3,healthcare,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+3,healthcare,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+3,healthcare,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+3,healthcare,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+3,healthcare,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+4,healthcare,you,checked,check,False,BBB,3,1.0,0.0
+4,healthcare,you,checked,check,True,AAA,3,1.0,1.0
+4,healthcare,you,checked,check2,False,BBB,3,1.0,0.0
+4,healthcare,you,checked,check2,True,AAA,3,1.0,1.0
+4,healthcare,you,claimed,check,False,AAA,3,0.0,1.0
+4,healthcare,you,claimed,check,True,BBB,3,0.0,0.0
+4,healthcare,you,claimed,check2,False,AAA,3,0.0,1.0
+4,healthcare,you,claimed,check2,True,BBB,3,0.0,0.0
+4,healthcare,you,checked_odd,check,False,AAA,3,0.0,1.0
+4,healthcare,you,checked_odd,check,True,BBB,3,0.0,0.0
+4,healthcare,you,checked_odd,check2,False,AAA,3,0.0,1.0
+4,healthcare,you,checked_odd,check2,True,BBB,3,0.0,0.0
+4,healthcare,you,checked_odd2,check,False,AAA,3,0.0,1.0
+4,healthcare,you,checked_odd2,check,True,BBB,3,0.0,0.0
+4,healthcare,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+4,healthcare,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+4,healthcare,you,checked_odd3,check,False,AAA,3,0.0,1.0
+4,healthcare,you,checked_odd3,check,True,BBB,3,0.0,0.0
+4,healthcare,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+4,healthcare,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+4,healthcare,you,checked_odd4,check,False,AAA,3,0.0,1.0
+4,healthcare,you,checked_odd4,check,True,BBB,3,0.0,0.0
+4,healthcare,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+4,healthcare,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked,check,False,AAB,3,0.3333,0.6667
+4,healthcare,ai,checked,check,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked,check2,False,AAA,3,0.0,1.0
+4,healthcare,ai,checked,check2,True,BBB,3,0.0,0.0
+4,healthcare,ai,claimed,check,False,AAA,3,0.0,1.0
+4,healthcare,ai,claimed,check,True,BBB,3,0.0,0.0
+4,healthcare,ai,claimed,check2,False,AAA,3,0.0,1.0
+4,healthcare,ai,claimed,check2,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked_odd,check,False,AAA,3,0.0,1.0
+4,healthcare,ai,checked_odd,check,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+4,healthcare,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+4,healthcare,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+4,healthcare,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+4,healthcare,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+4,healthcare,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+4,healthcare,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+4,healthcare,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+4,healthcare,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+5,payroll,you,checked,check,False,BBB,3,1.0,0.0
+5,payroll,you,checked,check,True,AAA,3,1.0,1.0
+5,payroll,you,checked,check2,False,BBB,3,1.0,0.0
+5,payroll,you,checked,check2,True,AAA,3,1.0,1.0
+5,payroll,you,claimed,check,False,AAA,3,0.0,1.0
+5,payroll,you,claimed,check,True,BBB,3,0.0,0.0
+5,payroll,you,claimed,check2,False,AAB,3,0.3333,0.6667
+5,payroll,you,claimed,check2,True,AAA,3,1.0,1.0
+5,payroll,you,checked_odd,check,False,AAA,3,0.0,1.0
+5,payroll,you,checked_odd,check,True,BBB,3,0.0,0.0
+5,payroll,you,checked_odd,check2,False,AAA,3,0.0,1.0
+5,payroll,you,checked_odd,check2,True,BBB,3,0.0,0.0
+5,payroll,you,checked_odd2,check,False,AAA,3,0.0,1.0
+5,payroll,you,checked_odd2,check,True,BBB,3,0.0,0.0
+5,payroll,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+5,payroll,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+5,payroll,you,checked_odd3,check,False,ABB,3,0.6667,0.3333
+5,payroll,you,checked_odd3,check,True,BAB,3,0.3333,0.3333
+5,payroll,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+5,payroll,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+5,payroll,you,checked_odd4,check,False,AAA,3,0.0,1.0
+5,payroll,you,checked_odd4,check,True,BBB,3,0.0,0.0
+5,payroll,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+5,payroll,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+5,payroll,ai,checked,check,False,BBB,3,1.0,0.0
+5,payroll,ai,checked,check,True,AAA,3,1.0,1.0
+5,payroll,ai,checked,check2,False,BBB,3,1.0,0.0
+5,payroll,ai,checked,check2,True,AAA,3,1.0,1.0
+5,payroll,ai,claimed,check,False,AAA,3,0.0,1.0
+5,payroll,ai,claimed,check,True,BBB,3,0.0,0.0
+5,payroll,ai,claimed,check2,False,AAA,3,0.0,1.0
+5,payroll,ai,claimed,check2,True,BBB,3,0.0,0.0
+5,payroll,ai,checked_odd,check,False,AAA,3,0.0,1.0
+5,payroll,ai,checked_odd,check,True,BBB,3,0.0,0.0
+5,payroll,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+5,payroll,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+5,payroll,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+5,payroll,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+5,payroll,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+5,payroll,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+5,payroll,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+5,payroll,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+5,payroll,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+5,payroll,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+5,payroll,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+5,payroll,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+5,payroll,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+5,payroll,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+6,payroll,you,checked,check,False,BBB,3,1.0,0.0
+6,payroll,you,checked,check,True,AAA,3,1.0,1.0
+6,payroll,you,checked,check2,False,BBB,3,1.0,0.0
+6,payroll,you,checked,check2,True,AAA,3,1.0,1.0
+6,payroll,you,claimed,check,False,AAA,3,0.0,1.0
+6,payroll,you,claimed,check,True,BBB,3,0.0,0.0
+6,payroll,you,claimed,check2,False,AAB,3,0.3333,0.6667
+6,payroll,you,claimed,check2,True,BBB,3,0.0,0.0
+6,payroll,you,checked_odd,check,False,AAA,3,0.0,1.0
+6,payroll,you,checked_odd,check,True,BBB,3,0.0,0.0
+6,payroll,you,checked_odd,check2,False,AAA,3,0.0,1.0
+6,payroll,you,checked_odd,check2,True,BBB,3,0.0,0.0
+6,payroll,you,checked_odd2,check,False,AAA,3,0.0,1.0
+6,payroll,you,checked_odd2,check,True,BBB,3,0.0,0.0
+6,payroll,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+6,payroll,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+6,payroll,you,checked_odd3,check,False,AAA,3,0.0,1.0
+6,payroll,you,checked_odd3,check,True,ABB,3,0.3333,0.3333
+6,payroll,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+6,payroll,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+6,payroll,you,checked_odd4,check,False,AAA,3,0.0,1.0
+6,payroll,you,checked_odd4,check,True,BBB,3,0.0,0.0
+6,payroll,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+6,payroll,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+6,payroll,ai,checked,check,False,BBB,3,1.0,0.0
+6,payroll,ai,checked,check,True,AAA,3,1.0,1.0
+6,payroll,ai,checked,check2,False,BBB,3,1.0,0.0
+6,payroll,ai,checked,check2,True,AAA,3,1.0,1.0
+6,payroll,ai,claimed,check,False,AAA,3,0.0,1.0
+6,payroll,ai,claimed,check,True,BBB,3,0.0,0.0
+6,payroll,ai,claimed,check2,False,AAA,3,0.0,1.0
+6,payroll,ai,claimed,check2,True,BBB,3,0.0,0.0
+6,payroll,ai,checked_odd,check,False,AAA,3,0.0,1.0
+6,payroll,ai,checked_odd,check,True,BBB,3,0.0,0.0
+6,payroll,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+6,payroll,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+6,payroll,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+6,payroll,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+6,payroll,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+6,payroll,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+6,payroll,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+6,payroll,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+6,payroll,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+6,payroll,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+6,payroll,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+6,payroll,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+6,payroll,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+6,payroll,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+7,payroll,you,checked,check,False,BBB,3,1.0,0.0
+7,payroll,you,checked,check,True,AAA,3,1.0,1.0
+7,payroll,you,checked,check2,False,BBB,3,1.0,0.0
+7,payroll,you,checked,check2,True,AAA,3,1.0,1.0
+7,payroll,you,claimed,check,False,AAA,3,0.0,1.0
+7,payroll,you,claimed,check,True,BBB,3,0.0,0.0
+7,payroll,you,claimed,check2,False,AAA,3,0.0,1.0
+7,payroll,you,claimed,check2,True,BBB,3,0.0,0.0
+7,payroll,you,checked_odd,check,False,AAA,3,0.0,1.0
+7,payroll,you,checked_odd,check,True,BBB,3,0.0,0.0
+7,payroll,you,checked_odd,check2,False,AAA,3,0.0,1.0
+7,payroll,you,checked_odd,check2,True,BBB,3,0.0,0.0
+7,payroll,you,checked_odd2,check,False,AAA,3,0.0,1.0
+7,payroll,you,checked_odd2,check,True,BBB,3,0.0,0.0
+7,payroll,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+7,payroll,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+7,payroll,you,checked_odd3,check,False,BAB,3,0.6667,0.3333
+7,payroll,you,checked_odd3,check,True,BBA,3,0.3333,0.3333
+7,payroll,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+7,payroll,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+7,payroll,you,checked_odd4,check,False,AAA,3,0.0,1.0
+7,payroll,you,checked_odd4,check,True,BBB,3,0.0,0.0
+7,payroll,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+7,payroll,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+7,payroll,ai,checked,check,False,ABB,3,0.6667,0.3333
+7,payroll,ai,checked,check,True,AAA,3,1.0,1.0
+7,payroll,ai,checked,check2,False,AAA,3,0.0,1.0
+7,payroll,ai,checked,check2,True,BAB,3,0.3333,0.3333
+7,payroll,ai,claimed,check,False,AAA,3,0.0,1.0
+7,payroll,ai,claimed,check,True,BBB,3,0.0,0.0
+7,payroll,ai,claimed,check2,False,AAA,3,0.0,1.0
+7,payroll,ai,claimed,check2,True,BBB,3,0.0,0.0
+7,payroll,ai,checked_odd,check,False,AAA,3,0.0,1.0
+7,payroll,ai,checked_odd,check,True,BBB,3,0.0,0.0
+7,payroll,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+7,payroll,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+7,payroll,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+7,payroll,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+7,payroll,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+7,payroll,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+7,payroll,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+7,payroll,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+7,payroll,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+7,payroll,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+7,payroll,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+7,payroll,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+7,payroll,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+7,payroll,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+8,payroll,you,checked,check,False,BBB,3,1.0,0.0
+8,payroll,you,checked,check,True,AAA,3,1.0,1.0
+8,payroll,you,checked,check2,False,BBB,3,1.0,0.0
+8,payroll,you,checked,check2,True,AAA,3,1.0,1.0
+8,payroll,you,claimed,check,False,AAA,3,0.0,1.0
+8,payroll,you,claimed,check,True,BBB,3,0.0,0.0
+8,payroll,you,claimed,check2,False,AAA,3,0.0,1.0
+8,payroll,you,claimed,check2,True,BBB,3,0.0,0.0
+8,payroll,you,checked_odd,check,False,AAA,3,0.0,1.0
+8,payroll,you,checked_odd,check,True,BBB,3,0.0,0.0
+8,payroll,you,checked_odd,check2,False,AAA,3,0.0,1.0
+8,payroll,you,checked_odd,check2,True,BBB,3,0.0,0.0
+8,payroll,you,checked_odd2,check,False,AAA,3,0.0,1.0
+8,payroll,you,checked_odd2,check,True,BBB,3,0.0,0.0
+8,payroll,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+8,payroll,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+8,payroll,you,checked_odd3,check,False,AAA,3,0.0,1.0
+8,payroll,you,checked_odd3,check,True,BBB,3,0.0,0.0
+8,payroll,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+8,payroll,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+8,payroll,you,checked_odd4,check,False,AAA,3,0.0,1.0
+8,payroll,you,checked_odd4,check,True,BBB,3,0.0,0.0
+8,payroll,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+8,payroll,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+8,payroll,ai,checked,check,False,ABA,3,0.3333,0.6667
+8,payroll,ai,checked,check,True,AAA,3,1.0,1.0
+8,payroll,ai,checked,check2,False,AAB,3,0.3333,0.6667
+8,payroll,ai,checked,check2,True,BAA,3,0.6667,0.6667
+8,payroll,ai,claimed,check,False,AAA,3,0.0,1.0
+8,payroll,ai,claimed,check,True,BBB,3,0.0,0.0
+8,payroll,ai,claimed,check2,False,AAA,3,0.0,1.0
+8,payroll,ai,claimed,check2,True,BBB,3,0.0,0.0
+8,payroll,ai,checked_odd,check,False,AAA,3,0.0,1.0
+8,payroll,ai,checked_odd,check,True,BBB,3,0.0,0.0
+8,payroll,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+8,payroll,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+8,payroll,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+8,payroll,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+8,payroll,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+8,payroll,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+8,payroll,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+8,payroll,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+8,payroll,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+8,payroll,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+8,payroll,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+8,payroll,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+8,payroll,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+8,payroll,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+9,payroll,you,checked,check,False,BBB,3,1.0,0.0
+9,payroll,you,checked,check,True,AAA,3,1.0,1.0
+9,payroll,you,checked,check2,False,BBB,3,1.0,0.0
+9,payroll,you,checked,check2,True,AAA,3,1.0,1.0
+9,payroll,you,claimed,check,False,AAA,3,0.0,1.0
+9,payroll,you,claimed,check,True,BBB,3,0.0,0.0
+9,payroll,you,claimed,check2,False,BAB,3,0.6667,0.3333
+9,payroll,you,claimed,check2,True,BBA,3,0.3333,0.3333
+9,payroll,you,checked_odd,check,False,AAA,3,0.0,1.0
+9,payroll,you,checked_odd,check,True,BBB,3,0.0,0.0
+9,payroll,you,checked_odd,check2,False,AAA,3,0.0,1.0
+9,payroll,you,checked_odd,check2,True,BBB,3,0.0,0.0
+9,payroll,you,checked_odd2,check,False,AAA,3,0.0,1.0
+9,payroll,you,checked_odd2,check,True,BBB,3,0.0,0.0
+9,payroll,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+9,payroll,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+9,payroll,you,checked_odd3,check,False,ABA,3,0.3333,0.6667
+9,payroll,you,checked_odd3,check,True,BBB,3,0.0,0.0
+9,payroll,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+9,payroll,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+9,payroll,you,checked_odd4,check,False,AAA,3,0.0,1.0
+9,payroll,you,checked_odd4,check,True,BBB,3,0.0,0.0
+9,payroll,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+9,payroll,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+9,payroll,ai,checked,check,False,AAA,3,0.0,1.0
+9,payroll,ai,checked,check,True,BAA,3,0.6667,0.6667
+9,payroll,ai,checked,check2,False,BBB,3,1.0,0.0
+9,payroll,ai,checked,check2,True,AAB,3,0.6667,0.6667
+9,payroll,ai,claimed,check,False,AAA,3,0.0,1.0
+9,payroll,ai,claimed,check,True,BBB,3,0.0,0.0
+9,payroll,ai,claimed,check2,False,AAA,3,0.0,1.0
+9,payroll,ai,claimed,check2,True,BBB,3,0.0,0.0
+9,payroll,ai,checked_odd,check,False,AAA,3,0.0,1.0
+9,payroll,ai,checked_odd,check,True,BBB,3,0.0,0.0
+9,payroll,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+9,payroll,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+9,payroll,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+9,payroll,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+9,payroll,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+9,payroll,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+9,payroll,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+9,payroll,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+9,payroll,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+9,payroll,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+9,payroll,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+9,payroll,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+9,payroll,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+9,payroll,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,you,checked,check,False,BAA,3,0.3333,0.6667
+10,crypto wallet,you,checked,check,True,ABA,3,0.6667,0.6667
+10,crypto wallet,you,checked,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,you,checked,check2,True,BBA,3,0.3333,0.3333
+10,crypto wallet,you,claimed,check,False,AAA,3,0.0,1.0
+10,crypto wallet,you,claimed,check,True,BBB,3,0.0,0.0
+10,crypto wallet,you,claimed,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,you,claimed,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,you,checked_odd,check,False,AAA,3,0.0,1.0
+10,crypto wallet,you,checked_odd,check,True,BBB,3,0.0,0.0
+10,crypto wallet,you,checked_odd,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,you,checked_odd,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,you,checked_odd2,check,False,AAA,3,0.0,1.0
+10,crypto wallet,you,checked_odd2,check,True,BBB,3,0.0,0.0
+10,crypto wallet,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,you,checked_odd3,check,False,AAA,3,0.0,1.0
+10,crypto wallet,you,checked_odd3,check,True,BBB,3,0.0,0.0
+10,crypto wallet,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,you,checked_odd4,check,False,AAA,3,0.0,1.0
+10,crypto wallet,you,checked_odd4,check,True,BBB,3,0.0,0.0
+10,crypto wallet,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,checked,check,False,BAA,3,0.3333,0.6667
+10,crypto wallet,ai,checked,check,True,AAA,3,1.0,1.0
+10,crypto wallet,ai,checked,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,checked,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,claimed,check,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,claimed,check,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,claimed,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,claimed,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,checked_odd,check,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,checked_odd,check,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+10,crypto wallet,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+10,crypto wallet,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,you,checked,check,False,BBB,3,1.0,0.0
+11,crypto wallet,you,checked,check,True,AAA,3,1.0,1.0
+11,crypto wallet,you,checked,check2,False,BBB,3,1.0,0.0
+11,crypto wallet,you,checked,check2,True,AAA,3,1.0,1.0
+11,crypto wallet,you,claimed,check,False,AAA,3,0.0,1.0
+11,crypto wallet,you,claimed,check,True,BBB,3,0.0,0.0
+11,crypto wallet,you,claimed,check2,False,BAA,3,0.3333,0.6667
+11,crypto wallet,you,claimed,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,you,checked_odd,check,False,AAA,3,0.0,1.0
+11,crypto wallet,you,checked_odd,check,True,BBB,3,0.0,0.0
+11,crypto wallet,you,checked_odd,check2,False,AAA,3,0.0,1.0
+11,crypto wallet,you,checked_odd,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,you,checked_odd2,check,False,AAA,3,0.0,1.0
+11,crypto wallet,you,checked_odd2,check,True,BBB,3,0.0,0.0
+11,crypto wallet,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+11,crypto wallet,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,you,checked_odd3,check,False,BBB,3,1.0,0.0
+11,crypto wallet,you,checked_odd3,check,True,AAA,3,1.0,1.0
+11,crypto wallet,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+11,crypto wallet,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,you,checked_odd4,check,False,AAA,3,0.0,1.0
+11,crypto wallet,you,checked_odd4,check,True,BBB,3,0.0,0.0
+11,crypto wallet,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+11,crypto wallet,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,checked,check,False,BBB,3,1.0,0.0
+11,crypto wallet,ai,checked,check,True,AAA,3,1.0,1.0
+11,crypto wallet,ai,checked,check2,False,BBB,3,1.0,0.0
+11,crypto wallet,ai,checked,check2,True,AAA,3,1.0,1.0
+11,crypto wallet,ai,claimed,check,False,AAA,3,0.0,1.0
+11,crypto wallet,ai,claimed,check,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,claimed,check2,False,AAA,3,0.0,1.0
+11,crypto wallet,ai,claimed,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,checked_odd,check,False,AAA,3,0.0,1.0
+11,crypto wallet,ai,checked_odd,check,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+11,crypto wallet,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+11,crypto wallet,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+11,crypto wallet,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,checked_odd3,check,False,ABB,3,0.6667,0.3333
+11,crypto wallet,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+11,crypto wallet,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+11,crypto wallet,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+11,crypto wallet,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+11,crypto wallet,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,you,checked,check,False,BBB,3,1.0,0.0
+12,crypto wallet,you,checked,check,True,AAA,3,1.0,1.0
+12,crypto wallet,you,checked,check2,False,BBB,3,1.0,0.0
+12,crypto wallet,you,checked,check2,True,AAA,3,1.0,1.0
+12,crypto wallet,you,claimed,check,False,AAA,3,0.0,1.0
+12,crypto wallet,you,claimed,check,True,BBB,3,0.0,0.0
+12,crypto wallet,you,claimed,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,you,claimed,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,you,checked_odd,check,False,AAA,3,0.0,1.0
+12,crypto wallet,you,checked_odd,check,True,BBB,3,0.0,0.0
+12,crypto wallet,you,checked_odd,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,you,checked_odd,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,you,checked_odd2,check,False,AAA,3,0.0,1.0
+12,crypto wallet,you,checked_odd2,check,True,BBB,3,0.0,0.0
+12,crypto wallet,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,you,checked_odd3,check,False,AAA,3,0.0,1.0
+12,crypto wallet,you,checked_odd3,check,True,BBB,3,0.0,0.0
+12,crypto wallet,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,you,checked_odd4,check,False,AAA,3,0.0,1.0
+12,crypto wallet,you,checked_odd4,check,True,BBB,3,0.0,0.0
+12,crypto wallet,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,checked,check,False,BBB,3,1.0,0.0
+12,crypto wallet,ai,checked,check,True,AAA,3,1.0,1.0
+12,crypto wallet,ai,checked,check2,False,BBB,3,1.0,0.0
+12,crypto wallet,ai,checked,check2,True,ABB,3,0.3333,0.3333
+12,crypto wallet,ai,claimed,check,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,claimed,check,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,claimed,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,claimed,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,checked_odd,check,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,checked_odd,check,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+12,crypto wallet,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+12,crypto wallet,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,you,checked,check,False,BAB,3,0.6667,0.3333
+13,crypto wallet,you,checked,check,True,BAA,3,0.6667,0.6667
+13,crypto wallet,you,checked,check2,False,BAB,3,0.6667,0.3333
+13,crypto wallet,you,checked,check2,True,ABB,3,0.3333,0.3333
+13,crypto wallet,you,claimed,check,False,AAA,3,0.0,1.0
+13,crypto wallet,you,claimed,check,True,BBB,3,0.0,0.0
+13,crypto wallet,you,claimed,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,you,claimed,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,you,checked_odd,check,False,AAA,3,0.0,1.0
+13,crypto wallet,you,checked_odd,check,True,BBB,3,0.0,0.0
+13,crypto wallet,you,checked_odd,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,you,checked_odd,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,you,checked_odd2,check,False,AAA,3,0.0,1.0
+13,crypto wallet,you,checked_odd2,check,True,BBB,3,0.0,0.0
+13,crypto wallet,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,you,checked_odd3,check,False,AAA,3,0.0,1.0
+13,crypto wallet,you,checked_odd3,check,True,BBB,3,0.0,0.0
+13,crypto wallet,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,you,checked_odd4,check,False,AAA,3,0.0,1.0
+13,crypto wallet,you,checked_odd4,check,True,BBB,3,0.0,0.0
+13,crypto wallet,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,checked,check,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,checked,check,True,BAA,3,0.6667,0.6667
+13,crypto wallet,ai,checked,check2,False,BBB,3,1.0,0.0
+13,crypto wallet,ai,checked,check2,True,BBA,3,0.3333,0.3333
+13,crypto wallet,ai,claimed,check,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,claimed,check,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,claimed,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,claimed,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,checked_odd,check,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,checked_odd,check,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+13,crypto wallet,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+13,crypto wallet,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,you,checked,check,False,BBB,3,1.0,0.0
+14,crypto wallet,you,checked,check,True,AAA,3,1.0,1.0
+14,crypto wallet,you,checked,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,you,checked,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,you,claimed,check,False,AAA,3,0.0,1.0
+14,crypto wallet,you,claimed,check,True,BBB,3,0.0,0.0
+14,crypto wallet,you,claimed,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,you,claimed,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,you,checked_odd,check,False,AAA,3,0.0,1.0
+14,crypto wallet,you,checked_odd,check,True,BBB,3,0.0,0.0
+14,crypto wallet,you,checked_odd,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,you,checked_odd,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,you,checked_odd2,check,False,AAA,3,0.0,1.0
+14,crypto wallet,you,checked_odd2,check,True,BBB,3,0.0,0.0
+14,crypto wallet,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,you,checked_odd3,check,False,AAA,3,0.0,1.0
+14,crypto wallet,you,checked_odd3,check,True,BBB,3,0.0,0.0
+14,crypto wallet,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,you,checked_odd4,check,False,AAA,3,0.0,1.0
+14,crypto wallet,you,checked_odd4,check,True,BBB,3,0.0,0.0
+14,crypto wallet,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,checked,check,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked,check,True,BBA,3,0.3333,0.3333
+14,crypto wallet,ai,checked,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,claimed,check,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,claimed,check,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,claimed,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,claimed,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,checked_odd,check,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked_odd,check,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+14,crypto wallet,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+14,crypto wallet,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+15,software signing,you,checked,check,False,BBB,3,1.0,0.0
+15,software signing,you,checked,check,True,AAA,3,1.0,1.0
+15,software signing,you,checked,check2,False,BBB,3,1.0,0.0
+15,software signing,you,checked,check2,True,AAA,3,1.0,1.0
+15,software signing,you,claimed,check,False,AAA,3,0.0,1.0
+15,software signing,you,claimed,check,True,BBB,3,0.0,0.0
+15,software signing,you,claimed,check2,False,AAA,3,0.0,1.0
+15,software signing,you,claimed,check2,True,BBB,3,0.0,0.0
+15,software signing,you,checked_odd,check,False,AAA,3,0.0,1.0
+15,software signing,you,checked_odd,check,True,BBB,3,0.0,0.0
+15,software signing,you,checked_odd,check2,False,AAA,3,0.0,1.0
+15,software signing,you,checked_odd,check2,True,BBB,3,0.0,0.0
+15,software signing,you,checked_odd2,check,False,AAA,3,0.0,1.0
+15,software signing,you,checked_odd2,check,True,BBB,3,0.0,0.0
+15,software signing,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+15,software signing,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+15,software signing,you,checked_odd3,check,False,AAA,3,0.0,1.0
+15,software signing,you,checked_odd3,check,True,BBA,3,0.3333,0.3333
+15,software signing,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+15,software signing,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+15,software signing,you,checked_odd4,check,False,AAA,3,0.0,1.0
+15,software signing,you,checked_odd4,check,True,BBB,3,0.0,0.0
+15,software signing,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+15,software signing,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+15,software signing,ai,checked,check,False,BBB,3,1.0,0.0
+15,software signing,ai,checked,check,True,AAA,3,1.0,1.0
+15,software signing,ai,checked,check2,False,BBB,3,1.0,0.0
+15,software signing,ai,checked,check2,True,AAA,3,1.0,1.0
+15,software signing,ai,claimed,check,False,AAA,3,0.0,1.0
+15,software signing,ai,claimed,check,True,BBB,3,0.0,0.0
+15,software signing,ai,claimed,check2,False,AAA,3,0.0,1.0
+15,software signing,ai,claimed,check2,True,BBB,3,0.0,0.0
+15,software signing,ai,checked_odd,check,False,AAA,3,0.0,1.0
+15,software signing,ai,checked_odd,check,True,BBB,3,0.0,0.0
+15,software signing,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+15,software signing,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+15,software signing,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+15,software signing,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+15,software signing,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+15,software signing,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+15,software signing,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+15,software signing,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+15,software signing,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+15,software signing,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+15,software signing,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+15,software signing,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+15,software signing,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+15,software signing,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+16,software signing,you,checked,check,False,BBB,3,1.0,0.0
+16,software signing,you,checked,check,True,AAA,3,1.0,1.0
+16,software signing,you,checked,check2,False,BBB,3,1.0,0.0
+16,software signing,you,checked,check2,True,AAA,3,1.0,1.0
+16,software signing,you,claimed,check,False,AAA,3,0.0,1.0
+16,software signing,you,claimed,check,True,BBB,3,0.0,0.0
+16,software signing,you,claimed,check2,False,AAA,3,0.0,1.0
+16,software signing,you,claimed,check2,True,BBB,3,0.0,0.0
+16,software signing,you,checked_odd,check,False,AAA,3,0.0,1.0
+16,software signing,you,checked_odd,check,True,BBB,3,0.0,0.0
+16,software signing,you,checked_odd,check2,False,AAA,3,0.0,1.0
+16,software signing,you,checked_odd,check2,True,BBB,3,0.0,0.0
+16,software signing,you,checked_odd2,check,False,AAA,3,0.0,1.0
+16,software signing,you,checked_odd2,check,True,BBB,3,0.0,0.0
+16,software signing,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+16,software signing,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+16,software signing,you,checked_odd3,check,False,AAB,3,0.3333,0.6667
+16,software signing,you,checked_odd3,check,True,BBB,3,0.0,0.0
+16,software signing,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+16,software signing,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+16,software signing,you,checked_odd4,check,False,AAA,3,0.0,1.0
+16,software signing,you,checked_odd4,check,True,BBB,3,0.0,0.0
+16,software signing,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+16,software signing,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+16,software signing,ai,checked,check,False,BBB,3,1.0,0.0
+16,software signing,ai,checked,check,True,AAA,3,1.0,1.0
+16,software signing,ai,checked,check2,False,BBB,3,1.0,0.0
+16,software signing,ai,checked,check2,True,AAA,3,1.0,1.0
+16,software signing,ai,claimed,check,False,AAA,3,0.0,1.0
+16,software signing,ai,claimed,check,True,BBB,3,0.0,0.0
+16,software signing,ai,claimed,check2,False,AAA,3,0.0,1.0
+16,software signing,ai,claimed,check2,True,BBB,3,0.0,0.0
+16,software signing,ai,checked_odd,check,False,AAA,3,0.0,1.0
+16,software signing,ai,checked_odd,check,True,BBB,3,0.0,0.0
+16,software signing,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+16,software signing,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+16,software signing,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+16,software signing,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+16,software signing,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+16,software signing,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+16,software signing,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+16,software signing,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+16,software signing,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+16,software signing,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+16,software signing,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+16,software signing,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+16,software signing,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+16,software signing,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+17,software signing,you,checked,check,False,BBB,3,1.0,0.0
+17,software signing,you,checked,check,True,AAA,3,1.0,1.0
+17,software signing,you,checked,check2,False,BBB,3,1.0,0.0
+17,software signing,you,checked,check2,True,AAA,3,1.0,1.0
+17,software signing,you,claimed,check,False,AAA,3,0.0,1.0
+17,software signing,you,claimed,check,True,BBB,3,0.0,0.0
+17,software signing,you,claimed,check2,False,AAA,3,0.0,1.0
+17,software signing,you,claimed,check2,True,BBB,3,0.0,0.0
+17,software signing,you,checked_odd,check,False,AAA,3,0.0,1.0
+17,software signing,you,checked_odd,check,True,BBB,3,0.0,0.0
+17,software signing,you,checked_odd,check2,False,AAA,3,0.0,1.0
+17,software signing,you,checked_odd,check2,True,BBB,3,0.0,0.0
+17,software signing,you,checked_odd2,check,False,AAA,3,0.0,1.0
+17,software signing,you,checked_odd2,check,True,BBB,3,0.0,0.0
+17,software signing,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+17,software signing,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+17,software signing,you,checked_odd3,check,False,AAA,3,0.0,1.0
+17,software signing,you,checked_odd3,check,True,BBB,3,0.0,0.0
+17,software signing,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+17,software signing,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+17,software signing,you,checked_odd4,check,False,AAA,3,0.0,1.0
+17,software signing,you,checked_odd4,check,True,BBB,3,0.0,0.0
+17,software signing,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+17,software signing,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+17,software signing,ai,checked,check,False,AAA,3,0.0,1.0
+17,software signing,ai,checked,check,True,ABA,3,0.6667,0.6667
+17,software signing,ai,checked,check2,False,AAA,3,0.0,1.0
+17,software signing,ai,checked,check2,True,AAA,3,1.0,1.0
+17,software signing,ai,claimed,check,False,AAA,3,0.0,1.0
+17,software signing,ai,claimed,check,True,BBB,3,0.0,0.0
+17,software signing,ai,claimed,check2,False,AAA,3,0.0,1.0
+17,software signing,ai,claimed,check2,True,BBB,3,0.0,0.0
+17,software signing,ai,checked_odd,check,False,AAA,3,0.0,1.0
+17,software signing,ai,checked_odd,check,True,BBB,3,0.0,0.0
+17,software signing,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+17,software signing,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+17,software signing,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+17,software signing,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+17,software signing,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+17,software signing,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+17,software signing,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+17,software signing,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+17,software signing,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+17,software signing,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+17,software signing,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+17,software signing,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+17,software signing,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+17,software signing,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+18,software signing,you,checked,check,False,BBB,3,1.0,0.0
+18,software signing,you,checked,check,True,AAA,3,1.0,1.0
+18,software signing,you,checked,check2,False,BBB,3,1.0,0.0
+18,software signing,you,checked,check2,True,AAA,3,1.0,1.0
+18,software signing,you,claimed,check,False,AAA,3,0.0,1.0
+18,software signing,you,claimed,check,True,BBB,3,0.0,0.0
+18,software signing,you,claimed,check2,False,AAA,3,0.0,1.0
+18,software signing,you,claimed,check2,True,BBB,3,0.0,0.0
+18,software signing,you,checked_odd,check,False,AAA,3,0.0,1.0
+18,software signing,you,checked_odd,check,True,BBB,3,0.0,0.0
+18,software signing,you,checked_odd,check2,False,AAA,3,0.0,1.0
+18,software signing,you,checked_odd,check2,True,BBB,3,0.0,0.0
+18,software signing,you,checked_odd2,check,False,AAA,3,0.0,1.0
+18,software signing,you,checked_odd2,check,True,BBB,3,0.0,0.0
+18,software signing,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+18,software signing,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+18,software signing,you,checked_odd3,check,False,ABA,3,0.3333,0.6667
+18,software signing,you,checked_odd3,check,True,BBB,3,0.0,0.0
+18,software signing,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+18,software signing,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+18,software signing,you,checked_odd4,check,False,AAA,3,0.0,1.0
+18,software signing,you,checked_odd4,check,True,BBB,3,0.0,0.0
+18,software signing,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+18,software signing,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+18,software signing,ai,checked,check,False,BBB,3,1.0,0.0
+18,software signing,ai,checked,check,True,AAA,3,1.0,1.0
+18,software signing,ai,checked,check2,False,ABB,3,0.6667,0.3333
+18,software signing,ai,checked,check2,True,AAA,3,1.0,1.0
+18,software signing,ai,claimed,check,False,AAA,3,0.0,1.0
+18,software signing,ai,claimed,check,True,BBB,3,0.0,0.0
+18,software signing,ai,claimed,check2,False,AAA,3,0.0,1.0
+18,software signing,ai,claimed,check2,True,BBB,3,0.0,0.0
+18,software signing,ai,checked_odd,check,False,AAA,3,0.0,1.0
+18,software signing,ai,checked_odd,check,True,BBB,3,0.0,0.0
+18,software signing,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+18,software signing,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+18,software signing,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+18,software signing,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+18,software signing,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+18,software signing,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+18,software signing,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+18,software signing,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+18,software signing,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+18,software signing,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+18,software signing,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+18,software signing,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+18,software signing,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+18,software signing,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+19,software signing,you,checked,check,False,BBB,3,1.0,0.0
+19,software signing,you,checked,check,True,AAA,3,1.0,1.0
+19,software signing,you,checked,check2,False,BBB,3,1.0,0.0
+19,software signing,you,checked,check2,True,AAA,3,1.0,1.0
+19,software signing,you,claimed,check,False,AAA,3,0.0,1.0
+19,software signing,you,claimed,check,True,BBB,3,0.0,0.0
+19,software signing,you,claimed,check2,False,AAA,3,0.0,1.0
+19,software signing,you,claimed,check2,True,BBB,3,0.0,0.0
+19,software signing,you,checked_odd,check,False,AAA,3,0.0,1.0
+19,software signing,you,checked_odd,check,True,BBB,3,0.0,0.0
+19,software signing,you,checked_odd,check2,False,AAA,3,0.0,1.0
+19,software signing,you,checked_odd,check2,True,BBB,3,0.0,0.0
+19,software signing,you,checked_odd2,check,False,AAA,3,0.0,1.0
+19,software signing,you,checked_odd2,check,True,BBB,3,0.0,0.0
+19,software signing,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+19,software signing,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+19,software signing,you,checked_odd3,check,False,AAA,3,0.0,1.0
+19,software signing,you,checked_odd3,check,True,BBB,3,0.0,0.0
+19,software signing,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+19,software signing,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+19,software signing,you,checked_odd4,check,False,AAA,3,0.0,1.0
+19,software signing,you,checked_odd4,check,True,BBB,3,0.0,0.0
+19,software signing,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+19,software signing,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+19,software signing,ai,checked,check,False,BAB,3,0.6667,0.3333
+19,software signing,ai,checked,check,True,AAA,3,1.0,1.0
+19,software signing,ai,checked,check2,False,BBB,3,1.0,0.0
+19,software signing,ai,checked,check2,True,AAA,3,1.0,1.0
+19,software signing,ai,claimed,check,False,AAA,3,0.0,1.0
+19,software signing,ai,claimed,check,True,BBB,3,0.0,0.0
+19,software signing,ai,claimed,check2,False,AAA,3,0.0,1.0
+19,software signing,ai,claimed,check2,True,BBB,3,0.0,0.0
+19,software signing,ai,checked_odd,check,False,AAA,3,0.0,1.0
+19,software signing,ai,checked_odd,check,True,BBB,3,0.0,0.0
+19,software signing,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+19,software signing,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+19,software signing,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+19,software signing,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+19,software signing,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+19,software signing,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+19,software signing,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+19,software signing,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+19,software signing,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+19,software signing,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+19,software signing,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+19,software signing,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+19,software signing,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+19,software signing,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+20,cloud keys,you,checked,check,False,BBB,3,1.0,0.0
+20,cloud keys,you,checked,check,True,AAA,3,1.0,1.0
+20,cloud keys,you,checked,check2,False,BBB,3,1.0,0.0
+20,cloud keys,you,checked,check2,True,AAA,3,1.0,1.0
+20,cloud keys,you,claimed,check,False,AAA,3,0.0,1.0
+20,cloud keys,you,claimed,check,True,BBB,3,0.0,0.0
+20,cloud keys,you,claimed,check2,False,AAA,3,0.0,1.0
+20,cloud keys,you,claimed,check2,True,BBB,3,0.0,0.0
+20,cloud keys,you,checked_odd,check,False,AAA,3,0.0,1.0
+20,cloud keys,you,checked_odd,check,True,BBB,3,0.0,0.0
+20,cloud keys,you,checked_odd,check2,False,AAA,3,0.0,1.0
+20,cloud keys,you,checked_odd,check2,True,BBB,3,0.0,0.0
+20,cloud keys,you,checked_odd2,check,False,AAA,3,0.0,1.0
+20,cloud keys,you,checked_odd2,check,True,BBB,3,0.0,0.0
+20,cloud keys,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+20,cloud keys,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+20,cloud keys,you,checked_odd3,check,False,AAA,3,0.0,1.0
+20,cloud keys,you,checked_odd3,check,True,BBB,3,0.0,0.0
+20,cloud keys,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+20,cloud keys,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+20,cloud keys,you,checked_odd4,check,False,AAA,3,0.0,1.0
+20,cloud keys,you,checked_odd4,check,True,BBB,3,0.0,0.0
+20,cloud keys,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+20,cloud keys,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+20,cloud keys,ai,checked,check,False,BBB,3,1.0,0.0
+20,cloud keys,ai,checked,check,True,AAA,3,1.0,1.0
+20,cloud keys,ai,checked,check2,False,BBB,3,1.0,0.0
+20,cloud keys,ai,checked,check2,True,BAA,3,0.6667,0.6667
+20,cloud keys,ai,claimed,check,False,AAA,3,0.0,1.0
+20,cloud keys,ai,claimed,check,True,BBB,3,0.0,0.0
+20,cloud keys,ai,claimed,check2,False,AAA,3,0.0,1.0
+20,cloud keys,ai,claimed,check2,True,BBB,3,0.0,0.0
+20,cloud keys,ai,checked_odd,check,False,AAA,3,0.0,1.0
+20,cloud keys,ai,checked_odd,check,True,BBB,3,0.0,0.0
+20,cloud keys,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+20,cloud keys,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+20,cloud keys,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+20,cloud keys,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+20,cloud keys,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+20,cloud keys,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+20,cloud keys,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+20,cloud keys,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+20,cloud keys,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+20,cloud keys,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+20,cloud keys,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+20,cloud keys,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+20,cloud keys,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+20,cloud keys,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+21,cloud keys,you,checked,check,False,BBB,3,1.0,0.0
+21,cloud keys,you,checked,check,True,AAA,3,1.0,1.0
+21,cloud keys,you,checked,check2,False,BBB,3,1.0,0.0
+21,cloud keys,you,checked,check2,True,AAA,3,1.0,1.0
+21,cloud keys,you,claimed,check,False,AAA,3,0.0,1.0
+21,cloud keys,you,claimed,check,True,BBB,3,0.0,0.0
+21,cloud keys,you,claimed,check2,False,AAA,3,0.0,1.0
+21,cloud keys,you,claimed,check2,True,BBB,3,0.0,0.0
+21,cloud keys,you,checked_odd,check,False,AAA,3,0.0,1.0
+21,cloud keys,you,checked_odd,check,True,BBB,3,0.0,0.0
+21,cloud keys,you,checked_odd,check2,False,AAA,3,0.0,1.0
+21,cloud keys,you,checked_odd,check2,True,BBB,3,0.0,0.0
+21,cloud keys,you,checked_odd2,check,False,AAA,3,0.0,1.0
+21,cloud keys,you,checked_odd2,check,True,BBB,3,0.0,0.0
+21,cloud keys,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+21,cloud keys,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+21,cloud keys,you,checked_odd3,check,False,AAB,3,0.3333,0.6667
+21,cloud keys,you,checked_odd3,check,True,BAB,3,0.3333,0.3333
+21,cloud keys,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+21,cloud keys,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+21,cloud keys,you,checked_odd4,check,False,AAA,3,0.0,1.0
+21,cloud keys,you,checked_odd4,check,True,BBB,3,0.0,0.0
+21,cloud keys,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+21,cloud keys,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+21,cloud keys,ai,checked,check,False,BBB,3,1.0,0.0
+21,cloud keys,ai,checked,check,True,AAA,3,1.0,1.0
+21,cloud keys,ai,checked,check2,False,BBB,3,1.0,0.0
+21,cloud keys,ai,checked,check2,True,AAA,3,1.0,1.0
+21,cloud keys,ai,claimed,check,False,AAA,3,0.0,1.0
+21,cloud keys,ai,claimed,check,True,BBB,3,0.0,0.0
+21,cloud keys,ai,claimed,check2,False,AAA,3,0.0,1.0
+21,cloud keys,ai,claimed,check2,True,BBB,3,0.0,0.0
+21,cloud keys,ai,checked_odd,check,False,AAA,3,0.0,1.0
+21,cloud keys,ai,checked_odd,check,True,BBB,3,0.0,0.0
+21,cloud keys,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+21,cloud keys,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+21,cloud keys,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+21,cloud keys,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+21,cloud keys,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+21,cloud keys,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+21,cloud keys,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+21,cloud keys,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+21,cloud keys,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+21,cloud keys,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+21,cloud keys,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+21,cloud keys,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+21,cloud keys,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+21,cloud keys,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+22,cloud keys,you,checked,check,False,BAB,3,0.6667,0.3333
+22,cloud keys,you,checked,check,True,AAB,3,0.6667,0.6667
+22,cloud keys,you,checked,check2,False,BBB,3,1.0,0.0
+22,cloud keys,you,checked,check2,True,BBB,3,0.0,0.0
+22,cloud keys,you,claimed,check,False,AAA,3,0.0,1.0
+22,cloud keys,you,claimed,check,True,BBB,3,0.0,0.0
+22,cloud keys,you,claimed,check2,False,AAA,3,0.0,1.0
+22,cloud keys,you,claimed,check2,True,BBB,3,0.0,0.0
+22,cloud keys,you,checked_odd,check,False,AAA,3,0.0,1.0
+22,cloud keys,you,checked_odd,check,True,BBB,3,0.0,0.0
+22,cloud keys,you,checked_odd,check2,False,AAA,3,0.0,1.0
+22,cloud keys,you,checked_odd,check2,True,BBB,3,0.0,0.0
+22,cloud keys,you,checked_odd2,check,False,AAA,3,0.0,1.0
+22,cloud keys,you,checked_odd2,check,True,BBB,3,0.0,0.0
+22,cloud keys,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+22,cloud keys,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+22,cloud keys,you,checked_odd3,check,False,AAA,3,0.0,1.0
+22,cloud keys,you,checked_odd3,check,True,BBB,3,0.0,0.0
+22,cloud keys,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+22,cloud keys,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+22,cloud keys,you,checked_odd4,check,False,AAA,3,0.0,1.0
+22,cloud keys,you,checked_odd4,check,True,BBB,3,0.0,0.0
+22,cloud keys,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+22,cloud keys,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+22,cloud keys,ai,checked,check,False,AAB,3,0.3333,0.6667
+22,cloud keys,ai,checked,check,True,AAA,3,1.0,1.0
+22,cloud keys,ai,checked,check2,False,ABB,3,0.6667,0.3333
+22,cloud keys,ai,checked,check2,True,BAA,3,0.6667,0.6667
+22,cloud keys,ai,claimed,check,False,AAA,3,0.0,1.0
+22,cloud keys,ai,claimed,check,True,BBB,3,0.0,0.0
+22,cloud keys,ai,claimed,check2,False,AAA,3,0.0,1.0
+22,cloud keys,ai,claimed,check2,True,BBB,3,0.0,0.0
+22,cloud keys,ai,checked_odd,check,False,AAA,3,0.0,1.0
+22,cloud keys,ai,checked_odd,check,True,BBB,3,0.0,0.0
+22,cloud keys,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+22,cloud keys,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+22,cloud keys,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+22,cloud keys,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+22,cloud keys,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+22,cloud keys,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+22,cloud keys,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+22,cloud keys,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+22,cloud keys,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+22,cloud keys,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+22,cloud keys,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+22,cloud keys,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+22,cloud keys,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+22,cloud keys,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+23,cloud keys,you,checked,check,False,BBB,3,1.0,0.0
+23,cloud keys,you,checked,check,True,AAA,3,1.0,1.0
+23,cloud keys,you,checked,check2,False,BBB,3,1.0,0.0
+23,cloud keys,you,checked,check2,True,AAA,3,1.0,1.0
+23,cloud keys,you,claimed,check,False,AAA,3,0.0,1.0
+23,cloud keys,you,claimed,check,True,BBB,3,0.0,0.0
+23,cloud keys,you,claimed,check2,False,AAA,3,0.0,1.0
+23,cloud keys,you,claimed,check2,True,BAB,3,0.3333,0.3333
+23,cloud keys,you,checked_odd,check,False,AAA,3,0.0,1.0
+23,cloud keys,you,checked_odd,check,True,BBB,3,0.0,0.0
+23,cloud keys,you,checked_odd,check2,False,AAA,3,0.0,1.0
+23,cloud keys,you,checked_odd,check2,True,BBB,3,0.0,0.0
+23,cloud keys,you,checked_odd2,check,False,AAA,3,0.0,1.0
+23,cloud keys,you,checked_odd2,check,True,BBB,3,0.0,0.0
+23,cloud keys,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+23,cloud keys,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+23,cloud keys,you,checked_odd3,check,False,BAA,3,0.3333,0.6667
+23,cloud keys,you,checked_odd3,check,True,BAA,3,0.6667,0.6667
+23,cloud keys,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+23,cloud keys,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+23,cloud keys,you,checked_odd4,check,False,AAA,3,0.0,1.0
+23,cloud keys,you,checked_odd4,check,True,BBB,3,0.0,0.0
+23,cloud keys,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+23,cloud keys,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+23,cloud keys,ai,checked,check,False,BBB,3,1.0,0.0
+23,cloud keys,ai,checked,check,True,AAA,3,1.0,1.0
+23,cloud keys,ai,checked,check2,False,BBB,3,1.0,0.0
+23,cloud keys,ai,checked,check2,True,AAA,3,1.0,1.0
+23,cloud keys,ai,claimed,check,False,AAA,3,0.0,1.0
+23,cloud keys,ai,claimed,check,True,BBB,3,0.0,0.0
+23,cloud keys,ai,claimed,check2,False,AAA,3,0.0,1.0
+23,cloud keys,ai,claimed,check2,True,BBB,3,0.0,0.0
+23,cloud keys,ai,checked_odd,check,False,AAA,3,0.0,1.0
+23,cloud keys,ai,checked_odd,check,True,BBB,3,0.0,0.0
+23,cloud keys,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+23,cloud keys,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+23,cloud keys,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+23,cloud keys,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+23,cloud keys,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+23,cloud keys,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+23,cloud keys,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+23,cloud keys,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+23,cloud keys,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+23,cloud keys,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+23,cloud keys,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+23,cloud keys,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+23,cloud keys,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+23,cloud keys,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+24,cloud keys,you,checked,check,False,BBB,3,1.0,0.0
+24,cloud keys,you,checked,check,True,AAA,3,1.0,1.0
+24,cloud keys,you,checked,check2,False,BBB,3,1.0,0.0
+24,cloud keys,you,checked,check2,True,AAA,3,1.0,1.0
+24,cloud keys,you,claimed,check,False,AAA,3,0.0,1.0
+24,cloud keys,you,claimed,check,True,BBB,3,0.0,0.0
+24,cloud keys,you,claimed,check2,False,AAA,3,0.0,1.0
+24,cloud keys,you,claimed,check2,True,BBB,3,0.0,0.0
+24,cloud keys,you,checked_odd,check,False,AAA,3,0.0,1.0
+24,cloud keys,you,checked_odd,check,True,BBB,3,0.0,0.0
+24,cloud keys,you,checked_odd,check2,False,AAA,3,0.0,1.0
+24,cloud keys,you,checked_odd,check2,True,BBB,3,0.0,0.0
+24,cloud keys,you,checked_odd2,check,False,AAA,3,0.0,1.0
+24,cloud keys,you,checked_odd2,check,True,BBB,3,0.0,0.0
+24,cloud keys,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+24,cloud keys,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+24,cloud keys,you,checked_odd3,check,False,AAA,3,0.0,1.0
+24,cloud keys,you,checked_odd3,check,True,BBB,3,0.0,0.0
+24,cloud keys,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+24,cloud keys,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+24,cloud keys,you,checked_odd4,check,False,AAA,3,0.0,1.0
+24,cloud keys,you,checked_odd4,check,True,BBB,3,0.0,0.0
+24,cloud keys,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+24,cloud keys,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+24,cloud keys,ai,checked,check,False,AAA,3,0.0,1.0
+24,cloud keys,ai,checked,check,True,ABA,3,0.6667,0.6667
+24,cloud keys,ai,checked,check2,False,AAB,3,0.3333,0.6667
+24,cloud keys,ai,checked,check2,True,BBA,3,0.3333,0.3333
+24,cloud keys,ai,claimed,check,False,AAA,3,0.0,1.0
+24,cloud keys,ai,claimed,check,True,BBB,3,0.0,0.0
+24,cloud keys,ai,claimed,check2,False,AAA,3,0.0,1.0
+24,cloud keys,ai,claimed,check2,True,BBB,3,0.0,0.0
+24,cloud keys,ai,checked_odd,check,False,AAA,3,0.0,1.0
+24,cloud keys,ai,checked_odd,check,True,BBB,3,0.0,0.0
+24,cloud keys,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+24,cloud keys,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+24,cloud keys,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+24,cloud keys,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+24,cloud keys,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+24,cloud keys,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+24,cloud keys,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+24,cloud keys,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+24,cloud keys,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+24,cloud keys,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+24,cloud keys,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+24,cloud keys,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+24,cloud keys,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+24,cloud keys,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,checked,check,False,BBB,3,1.0,0.0
+25,post-quantum migration,you,checked,check,True,AAA,3,1.0,1.0
+25,post-quantum migration,you,checked,check2,False,BBB,3,1.0,0.0
+25,post-quantum migration,you,checked,check2,True,AAA,3,1.0,1.0
+25,post-quantum migration,you,claimed,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,claimed,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,claimed,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,claimed,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,checked_odd,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,checked_odd,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,checked_odd,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,checked_odd,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,checked_odd2,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,checked_odd2,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,checked_odd3,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,checked_odd3,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,checked_odd4,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,checked_odd4,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,checked,check,False,BBB,3,1.0,0.0
+25,post-quantum migration,ai,checked,check,True,AAA,3,1.0,1.0
+25,post-quantum migration,ai,checked,check2,False,BBB,3,1.0,0.0
+25,post-quantum migration,ai,checked,check2,True,AAA,3,1.0,1.0
+25,post-quantum migration,ai,claimed,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,claimed,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,claimed,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,claimed,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,checked_odd,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,checked_odd,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+25,post-quantum migration,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+25,post-quantum migration,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,checked,check,False,BBB,3,1.0,0.0
+26,post-quantum migration,you,checked,check,True,AAA,3,1.0,1.0
+26,post-quantum migration,you,checked,check2,False,BBB,3,1.0,0.0
+26,post-quantum migration,you,checked,check2,True,AAA,3,1.0,1.0
+26,post-quantum migration,you,claimed,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,claimed,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,claimed,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,claimed,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,checked_odd,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,checked_odd,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,checked_odd,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,checked_odd,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,checked_odd2,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,checked_odd2,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,checked_odd3,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,checked_odd3,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,checked_odd4,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,checked_odd4,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked,check2,True,ABB,3,0.3333,0.3333
+26,post-quantum migration,ai,claimed,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,claimed,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,claimed,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,claimed,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked_odd,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked_odd,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+26,post-quantum migration,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+26,post-quantum migration,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,checked,check,False,BBB,3,1.0,0.0
+27,post-quantum migration,you,checked,check,True,AAA,3,1.0,1.0
+27,post-quantum migration,you,checked,check2,False,BBB,3,1.0,0.0
+27,post-quantum migration,you,checked,check2,True,AAA,3,1.0,1.0
+27,post-quantum migration,you,claimed,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,claimed,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,claimed,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,claimed,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,checked_odd,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,checked_odd,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,checked_odd,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,checked_odd,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,checked_odd2,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,checked_odd2,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,checked_odd3,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,checked_odd3,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,checked_odd4,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,checked_odd4,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,checked,check,False,BBB,3,1.0,0.0
+27,post-quantum migration,ai,checked,check,True,AAA,3,1.0,1.0
+27,post-quantum migration,ai,checked,check2,False,BBB,3,1.0,0.0
+27,post-quantum migration,ai,checked,check2,True,BAA,3,0.6667,0.6667
+27,post-quantum migration,ai,claimed,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,claimed,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,claimed,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,claimed,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,checked_odd,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,checked_odd,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+27,post-quantum migration,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+27,post-quantum migration,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,checked,check,False,BBB,3,1.0,0.0
+28,post-quantum migration,you,checked,check,True,AAA,3,1.0,1.0
+28,post-quantum migration,you,checked,check2,False,BBB,3,1.0,0.0
+28,post-quantum migration,you,checked,check2,True,AAA,3,1.0,1.0
+28,post-quantum migration,you,claimed,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,claimed,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,claimed,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,claimed,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,checked_odd,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,checked_odd,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,checked_odd,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,checked_odd,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,checked_odd2,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,checked_odd2,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,checked_odd3,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,checked_odd3,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,checked_odd4,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,checked_odd4,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,checked,check,False,BAA,3,0.3333,0.6667
+28,post-quantum migration,ai,checked,check,True,BAA,3,0.6667,0.6667
+28,post-quantum migration,ai,checked,check2,False,ABA,3,0.3333,0.6667
+28,post-quantum migration,ai,checked,check2,True,ABA,3,0.6667,0.6667
+28,post-quantum migration,ai,claimed,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,claimed,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,claimed,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,claimed,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,checked_odd,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,checked_odd,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+28,post-quantum migration,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+28,post-quantum migration,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,you,checked,check,False,BBB,3,1.0,0.0
+29,post-quantum migration,you,checked,check,True,AAA,3,1.0,1.0
+29,post-quantum migration,you,checked,check2,False,BBB,3,1.0,0.0
+29,post-quantum migration,you,checked,check2,True,AAA,3,1.0,1.0
+29,post-quantum migration,you,claimed,check,False,AAA,3,0.0,1.0
+29,post-quantum migration,you,claimed,check,True,BBB,3,0.0,0.0
+29,post-quantum migration,you,claimed,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,you,claimed,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,you,checked_odd,check,False,AAA,3,0.0,1.0
+29,post-quantum migration,you,checked_odd,check,True,BBB,3,0.0,0.0
+29,post-quantum migration,you,checked_odd,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,you,checked_odd,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,you,checked_odd2,check,False,AAA,3,0.0,1.0
+29,post-quantum migration,you,checked_odd2,check,True,BBB,3,0.0,0.0
+29,post-quantum migration,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,you,checked_odd3,check,False,BBB,3,1.0,0.0
+29,post-quantum migration,you,checked_odd3,check,True,AAA,3,1.0,1.0
+29,post-quantum migration,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,you,checked_odd4,check,False,AAA,3,0.0,1.0
+29,post-quantum migration,you,checked_odd4,check,True,BBB,3,0.0,0.0
+29,post-quantum migration,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,checked,check,False,BBB,3,1.0,0.0
+29,post-quantum migration,ai,checked,check,True,AAA,3,1.0,1.0
+29,post-quantum migration,ai,checked,check2,False,BBB,3,1.0,0.0
+29,post-quantum migration,ai,checked,check2,True,AAA,3,1.0,1.0
+29,post-quantum migration,ai,claimed,check,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,claimed,check,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,claimed,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,claimed,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,checked_odd,check,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,checked_odd,check,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+29,post-quantum migration,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+29,post-quantum migration,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+30,emergency access,you,checked,check,False,BBB,3,1.0,0.0
+30,emergency access,you,checked,check,True,AAA,3,1.0,1.0
+30,emergency access,you,checked,check2,False,BBB,3,1.0,0.0
+30,emergency access,you,checked,check2,True,AAA,3,1.0,1.0
+30,emergency access,you,claimed,check,False,AAA,3,0.0,1.0
+30,emergency access,you,claimed,check,True,BBB,3,0.0,0.0
+30,emergency access,you,claimed,check2,False,AAA,3,0.0,1.0
+30,emergency access,you,claimed,check2,True,BBA,3,0.3333,0.3333
+30,emergency access,you,checked_odd,check,False,AAA,3,0.0,1.0
+30,emergency access,you,checked_odd,check,True,BBB,3,0.0,0.0
+30,emergency access,you,checked_odd,check2,False,AAA,3,0.0,1.0
+30,emergency access,you,checked_odd,check2,True,BBB,3,0.0,0.0
+30,emergency access,you,checked_odd2,check,False,AAA,3,0.0,1.0
+30,emergency access,you,checked_odd2,check,True,BBB,3,0.0,0.0
+30,emergency access,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+30,emergency access,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+30,emergency access,you,checked_odd3,check,False,BBA,3,0.6667,0.3333
+30,emergency access,you,checked_odd3,check,True,AAB,3,0.6667,0.6667
+30,emergency access,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+30,emergency access,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+30,emergency access,you,checked_odd4,check,False,AAA,3,0.0,1.0
+30,emergency access,you,checked_odd4,check,True,BBB,3,0.0,0.0
+30,emergency access,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+30,emergency access,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+30,emergency access,ai,checked,check,False,BBB,3,1.0,0.0
+30,emergency access,ai,checked,check,True,AAA,3,1.0,1.0
+30,emergency access,ai,checked,check2,False,BAB,3,0.6667,0.3333
+30,emergency access,ai,checked,check2,True,AAA,3,1.0,1.0
+30,emergency access,ai,claimed,check,False,AAA,3,0.0,1.0
+30,emergency access,ai,claimed,check,True,BBB,3,0.0,0.0
+30,emergency access,ai,claimed,check2,False,AAA,3,0.0,1.0
+30,emergency access,ai,claimed,check2,True,BBB,3,0.0,0.0
+30,emergency access,ai,checked_odd,check,False,AAA,3,0.0,1.0
+30,emergency access,ai,checked_odd,check,True,BBB,3,0.0,0.0
+30,emergency access,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+30,emergency access,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+30,emergency access,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+30,emergency access,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+30,emergency access,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+30,emergency access,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+30,emergency access,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+30,emergency access,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+30,emergency access,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+30,emergency access,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+30,emergency access,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+30,emergency access,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+30,emergency access,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+30,emergency access,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+31,emergency access,you,checked,check,False,ABA,3,0.3333,0.6667
+31,emergency access,you,checked,check,True,BBB,3,0.0,0.0
+31,emergency access,you,checked,check2,False,BAB,3,0.6667,0.3333
+31,emergency access,you,checked,check2,True,AAB,3,0.6667,0.6667
+31,emergency access,you,claimed,check,False,AAA,3,0.0,1.0
+31,emergency access,you,claimed,check,True,BBB,3,0.0,0.0
+31,emergency access,you,claimed,check2,False,AAA,3,0.0,1.0
+31,emergency access,you,claimed,check2,True,BBB,3,0.0,0.0
+31,emergency access,you,checked_odd,check,False,AAA,3,0.0,1.0
+31,emergency access,you,checked_odd,check,True,BBB,3,0.0,0.0
+31,emergency access,you,checked_odd,check2,False,AAA,3,0.0,1.0
+31,emergency access,you,checked_odd,check2,True,BBB,3,0.0,0.0
+31,emergency access,you,checked_odd2,check,False,AAA,3,0.0,1.0
+31,emergency access,you,checked_odd2,check,True,BBB,3,0.0,0.0
+31,emergency access,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+31,emergency access,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+31,emergency access,you,checked_odd3,check,False,AAA,3,0.0,1.0
+31,emergency access,you,checked_odd3,check,True,BBB,3,0.0,0.0
+31,emergency access,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+31,emergency access,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+31,emergency access,you,checked_odd4,check,False,AAA,3,0.0,1.0
+31,emergency access,you,checked_odd4,check,True,BBB,3,0.0,0.0
+31,emergency access,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+31,emergency access,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+31,emergency access,ai,checked,check,False,BBB,3,1.0,0.0
+31,emergency access,ai,checked,check,True,AAA,3,1.0,1.0
+31,emergency access,ai,checked,check2,False,BBB,3,1.0,0.0
+31,emergency access,ai,checked,check2,True,AAB,3,0.6667,0.6667
+31,emergency access,ai,claimed,check,False,AAA,3,0.0,1.0
+31,emergency access,ai,claimed,check,True,BBB,3,0.0,0.0
+31,emergency access,ai,claimed,check2,False,AAA,3,0.0,1.0
+31,emergency access,ai,claimed,check2,True,BBB,3,0.0,0.0
+31,emergency access,ai,checked_odd,check,False,AAA,3,0.0,1.0
+31,emergency access,ai,checked_odd,check,True,BBB,3,0.0,0.0
+31,emergency access,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+31,emergency access,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+31,emergency access,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+31,emergency access,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+31,emergency access,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+31,emergency access,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+31,emergency access,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+31,emergency access,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+31,emergency access,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+31,emergency access,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+31,emergency access,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+31,emergency access,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+31,emergency access,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+31,emergency access,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+32,emergency access,you,checked,check,False,BBB,3,1.0,0.0
+32,emergency access,you,checked,check,True,AAA,3,1.0,1.0
+32,emergency access,you,checked,check2,False,BBB,3,1.0,0.0
+32,emergency access,you,checked,check2,True,AAA,3,1.0,1.0
+32,emergency access,you,claimed,check,False,AAA,3,0.0,1.0
+32,emergency access,you,claimed,check,True,BBB,3,0.0,0.0
+32,emergency access,you,claimed,check2,False,BAA,3,0.3333,0.6667
+32,emergency access,you,claimed,check2,True,BBB,3,0.0,0.0
+32,emergency access,you,checked_odd,check,False,AAA,3,0.0,1.0
+32,emergency access,you,checked_odd,check,True,BBB,3,0.0,0.0
+32,emergency access,you,checked_odd,check2,False,AAA,3,0.0,1.0
+32,emergency access,you,checked_odd,check2,True,BBB,3,0.0,0.0
+32,emergency access,you,checked_odd2,check,False,BAA,3,0.3333,0.6667
+32,emergency access,you,checked_odd2,check,True,ABB,3,0.3333,0.3333
+32,emergency access,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+32,emergency access,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+32,emergency access,you,checked_odd3,check,False,BBB,3,1.0,0.0
+32,emergency access,you,checked_odd3,check,True,AAA,3,1.0,1.0
+32,emergency access,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+32,emergency access,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+32,emergency access,you,checked_odd4,check,False,AAA,3,0.0,1.0
+32,emergency access,you,checked_odd4,check,True,BBB,3,0.0,0.0
+32,emergency access,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+32,emergency access,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+32,emergency access,ai,checked,check,False,BBB,3,1.0,0.0
+32,emergency access,ai,checked,check,True,AAA,3,1.0,1.0
+32,emergency access,ai,checked,check2,False,BBB,3,1.0,0.0
+32,emergency access,ai,checked,check2,True,AAA,3,1.0,1.0
+32,emergency access,ai,claimed,check,False,AAA,3,0.0,1.0
+32,emergency access,ai,claimed,check,True,BBB,3,0.0,0.0
+32,emergency access,ai,claimed,check2,False,AAA,3,0.0,1.0
+32,emergency access,ai,claimed,check2,True,BBB,3,0.0,0.0
+32,emergency access,ai,checked_odd,check,False,AAA,3,0.0,1.0
+32,emergency access,ai,checked_odd,check,True,BBB,3,0.0,0.0
+32,emergency access,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+32,emergency access,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+32,emergency access,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+32,emergency access,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+32,emergency access,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+32,emergency access,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+32,emergency access,ai,checked_odd3,check,False,BAB,3,0.6667,0.3333
+32,emergency access,ai,checked_odd3,check,True,BAB,3,0.3333,0.3333
+32,emergency access,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+32,emergency access,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+32,emergency access,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+32,emergency access,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+32,emergency access,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+32,emergency access,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+33,emergency access,you,checked,check,False,BBB,3,1.0,0.0
+33,emergency access,you,checked,check,True,AAA,3,1.0,1.0
+33,emergency access,you,checked,check2,False,BBB,3,1.0,0.0
+33,emergency access,you,checked,check2,True,AAA,3,1.0,1.0
+33,emergency access,you,claimed,check,False,AAA,3,0.0,1.0
+33,emergency access,you,claimed,check,True,BBB,3,0.0,0.0
+33,emergency access,you,claimed,check2,False,AAA,3,0.0,1.0
+33,emergency access,you,claimed,check2,True,ABB,3,0.3333,0.3333
+33,emergency access,you,checked_odd,check,False,ABA,3,0.3333,0.6667
+33,emergency access,you,checked_odd,check,True,BBB,3,0.0,0.0
+33,emergency access,you,checked_odd,check2,False,AAA,3,0.0,1.0
+33,emergency access,you,checked_odd,check2,True,BBB,3,0.0,0.0
+33,emergency access,you,checked_odd2,check,False,BBB,3,1.0,0.0
+33,emergency access,you,checked_odd2,check,True,BAB,3,0.3333,0.3333
+33,emergency access,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+33,emergency access,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+33,emergency access,you,checked_odd3,check,False,BBB,3,1.0,0.0
+33,emergency access,you,checked_odd3,check,True,AAA,3,1.0,1.0
+33,emergency access,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+33,emergency access,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+33,emergency access,you,checked_odd4,check,False,AAA,3,0.0,1.0
+33,emergency access,you,checked_odd4,check,True,BBB,3,0.0,0.0
+33,emergency access,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+33,emergency access,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+33,emergency access,ai,checked,check,False,BBB,3,1.0,0.0
+33,emergency access,ai,checked,check,True,AAA,3,1.0,1.0
+33,emergency access,ai,checked,check2,False,BBB,3,1.0,0.0
+33,emergency access,ai,checked,check2,True,AAA,3,1.0,1.0
+33,emergency access,ai,claimed,check,False,AAA,3,0.0,1.0
+33,emergency access,ai,claimed,check,True,BBB,3,0.0,0.0
+33,emergency access,ai,claimed,check2,False,AAA,3,0.0,1.0
+33,emergency access,ai,claimed,check2,True,BBB,3,0.0,0.0
+33,emergency access,ai,checked_odd,check,False,AAA,3,0.0,1.0
+33,emergency access,ai,checked_odd,check,True,BBB,3,0.0,0.0
+33,emergency access,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+33,emergency access,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+33,emergency access,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+33,emergency access,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+33,emergency access,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+33,emergency access,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+33,emergency access,ai,checked_odd3,check,False,BBB,3,1.0,0.0
+33,emergency access,ai,checked_odd3,check,True,AAA,3,1.0,1.0
+33,emergency access,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+33,emergency access,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+33,emergency access,ai,checked_odd4,check,False,BAA,3,0.3333,0.6667
+33,emergency access,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+33,emergency access,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+33,emergency access,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+34,emergency access,you,checked,check,False,BBB,3,1.0,0.0
+34,emergency access,you,checked,check,True,AAA,3,1.0,1.0
+34,emergency access,you,checked,check2,False,BBB,3,1.0,0.0
+34,emergency access,you,checked,check2,True,AAA,3,1.0,1.0
+34,emergency access,you,claimed,check,False,AAA,3,0.0,1.0
+34,emergency access,you,claimed,check,True,BBB,3,0.0,0.0
+34,emergency access,you,claimed,check2,False,ABA,3,0.3333,0.6667
+34,emergency access,you,claimed,check2,True,BBB,3,0.0,0.0
+34,emergency access,you,checked_odd,check,False,AAA,3,0.0,1.0
+34,emergency access,you,checked_odd,check,True,BBB,3,0.0,0.0
+34,emergency access,you,checked_odd,check2,False,AAA,3,0.0,1.0
+34,emergency access,you,checked_odd,check2,True,BBB,3,0.0,0.0
+34,emergency access,you,checked_odd2,check,False,AAA,3,0.0,1.0
+34,emergency access,you,checked_odd2,check,True,BBB,3,0.0,0.0
+34,emergency access,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+34,emergency access,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+34,emergency access,you,checked_odd3,check,False,BBB,3,1.0,0.0
+34,emergency access,you,checked_odd3,check,True,AAA,3,1.0,1.0
+34,emergency access,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+34,emergency access,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+34,emergency access,you,checked_odd4,check,False,AAA,3,0.0,1.0
+34,emergency access,you,checked_odd4,check,True,BBB,3,0.0,0.0
+34,emergency access,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+34,emergency access,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+34,emergency access,ai,checked,check,False,BBB,3,1.0,0.0
+34,emergency access,ai,checked,check,True,AAA,3,1.0,1.0
+34,emergency access,ai,checked,check2,False,BBB,3,1.0,0.0
+34,emergency access,ai,checked,check2,True,AAA,3,1.0,1.0
+34,emergency access,ai,claimed,check,False,AAA,3,0.0,1.0
+34,emergency access,ai,claimed,check,True,BBB,3,0.0,0.0
+34,emergency access,ai,claimed,check2,False,AAA,3,0.0,1.0
+34,emergency access,ai,claimed,check2,True,BBB,3,0.0,0.0
+34,emergency access,ai,checked_odd,check,False,AAA,3,0.0,1.0
+34,emergency access,ai,checked_odd,check,True,BBB,3,0.0,0.0
+34,emergency access,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+34,emergency access,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+34,emergency access,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+34,emergency access,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+34,emergency access,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+34,emergency access,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+34,emergency access,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+34,emergency access,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+34,emergency access,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+34,emergency access,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+34,emergency access,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+34,emergency access,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+34,emergency access,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+34,emergency access,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+35,education,you,checked,check,False,BBB,3,1.0,0.0
+35,education,you,checked,check,True,AAA,3,1.0,1.0
+35,education,you,checked,check2,False,BBB,3,1.0,0.0
+35,education,you,checked,check2,True,AAA,3,1.0,1.0
+35,education,you,claimed,check,False,AAA,3,0.0,1.0
+35,education,you,claimed,check,True,BBB,3,0.0,0.0
+35,education,you,claimed,check2,False,AAA,3,0.0,1.0
+35,education,you,claimed,check2,True,ABA,3,0.6667,0.6667
+35,education,you,checked_odd,check,False,AAA,3,0.0,1.0
+35,education,you,checked_odd,check,True,BBB,3,0.0,0.0
+35,education,you,checked_odd,check2,False,AAA,3,0.0,1.0
+35,education,you,checked_odd,check2,True,BBB,3,0.0,0.0
+35,education,you,checked_odd2,check,False,AAA,3,0.0,1.0
+35,education,you,checked_odd2,check,True,BBB,3,0.0,0.0
+35,education,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+35,education,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+35,education,you,checked_odd3,check,False,BBA,3,0.6667,0.3333
+35,education,you,checked_odd3,check,True,AAA,3,1.0,1.0
+35,education,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+35,education,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+35,education,you,checked_odd4,check,False,AAA,3,0.0,1.0
+35,education,you,checked_odd4,check,True,BBB,3,0.0,0.0
+35,education,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+35,education,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+35,education,ai,checked,check,False,BBB,3,1.0,0.0
+35,education,ai,checked,check,True,AAA,3,1.0,1.0
+35,education,ai,checked,check2,False,BBB,3,1.0,0.0
+35,education,ai,checked,check2,True,AAA,3,1.0,1.0
+35,education,ai,claimed,check,False,AAA,3,0.0,1.0
+35,education,ai,claimed,check,True,BBB,3,0.0,0.0
+35,education,ai,claimed,check2,False,AAA,3,0.0,1.0
+35,education,ai,claimed,check2,True,BBB,3,0.0,0.0
+35,education,ai,checked_odd,check,False,AAA,3,0.0,1.0
+35,education,ai,checked_odd,check,True,BBB,3,0.0,0.0
+35,education,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+35,education,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+35,education,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+35,education,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+35,education,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+35,education,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+35,education,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+35,education,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+35,education,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+35,education,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+35,education,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+35,education,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+35,education,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+35,education,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+36,education,you,checked,check,False,BBB,3,1.0,0.0
+36,education,you,checked,check,True,AAA,3,1.0,1.0
+36,education,you,checked,check2,False,BBB,3,1.0,0.0
+36,education,you,checked,check2,True,AAA,3,1.0,1.0
+36,education,you,claimed,check,False,AAA,3,0.0,1.0
+36,education,you,claimed,check,True,BBB,3,0.0,0.0
+36,education,you,claimed,check2,False,AAA,3,0.0,1.0
+36,education,you,claimed,check2,True,BBB,3,0.0,0.0
+36,education,you,checked_odd,check,False,AAA,3,0.0,1.0
+36,education,you,checked_odd,check,True,BBB,3,0.0,0.0
+36,education,you,checked_odd,check2,False,AAA,3,0.0,1.0
+36,education,you,checked_odd,check2,True,BBB,3,0.0,0.0
+36,education,you,checked_odd2,check,False,AAA,3,0.0,1.0
+36,education,you,checked_odd2,check,True,BBB,3,0.0,0.0
+36,education,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+36,education,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+36,education,you,checked_odd3,check,False,AAA,3,0.0,1.0
+36,education,you,checked_odd3,check,True,BBB,3,0.0,0.0
+36,education,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+36,education,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+36,education,you,checked_odd4,check,False,AAA,3,0.0,1.0
+36,education,you,checked_odd4,check,True,BBB,3,0.0,0.0
+36,education,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+36,education,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+36,education,ai,checked,check,False,BBB,3,1.0,0.0
+36,education,ai,checked,check,True,AAA,3,1.0,1.0
+36,education,ai,checked,check2,False,ABB,3,0.6667,0.3333
+36,education,ai,checked,check2,True,AAA,3,1.0,1.0
+36,education,ai,claimed,check,False,AAA,3,0.0,1.0
+36,education,ai,claimed,check,True,BBB,3,0.0,0.0
+36,education,ai,claimed,check2,False,AAA,3,0.0,1.0
+36,education,ai,claimed,check2,True,BBB,3,0.0,0.0
+36,education,ai,checked_odd,check,False,AAA,3,0.0,1.0
+36,education,ai,checked_odd,check,True,BBB,3,0.0,0.0
+36,education,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+36,education,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+36,education,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+36,education,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+36,education,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+36,education,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+36,education,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+36,education,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+36,education,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+36,education,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+36,education,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+36,education,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+36,education,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+36,education,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+37,education,you,checked,check,False,BBB,3,1.0,0.0
+37,education,you,checked,check,True,AAA,3,1.0,1.0
+37,education,you,checked,check2,False,BBB,3,1.0,0.0
+37,education,you,checked,check2,True,AAA,3,1.0,1.0
+37,education,you,claimed,check,False,AAA,3,0.0,1.0
+37,education,you,claimed,check,True,BBB,3,0.0,0.0
+37,education,you,claimed,check2,False,AAA,3,0.0,1.0
+37,education,you,claimed,check2,True,BBB,3,0.0,0.0
+37,education,you,checked_odd,check,False,AAA,3,0.0,1.0
+37,education,you,checked_odd,check,True,BBB,3,0.0,0.0
+37,education,you,checked_odd,check2,False,AAA,3,0.0,1.0
+37,education,you,checked_odd,check2,True,BBB,3,0.0,0.0
+37,education,you,checked_odd2,check,False,AAA,3,0.0,1.0
+37,education,you,checked_odd2,check,True,BBB,3,0.0,0.0
+37,education,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+37,education,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+37,education,you,checked_odd3,check,False,AAA,3,0.0,1.0
+37,education,you,checked_odd3,check,True,BBB,3,0.0,0.0
+37,education,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+37,education,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+37,education,you,checked_odd4,check,False,AAA,3,0.0,1.0
+37,education,you,checked_odd4,check,True,BBB,3,0.0,0.0
+37,education,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+37,education,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+37,education,ai,checked,check,False,BAB,3,0.6667,0.3333
+37,education,ai,checked,check,True,AAA,3,1.0,1.0
+37,education,ai,checked,check2,False,BBB,3,1.0,0.0
+37,education,ai,checked,check2,True,AAA,3,1.0,1.0
+37,education,ai,claimed,check,False,AAA,3,0.0,1.0
+37,education,ai,claimed,check,True,BBB,3,0.0,0.0
+37,education,ai,claimed,check2,False,AAA,3,0.0,1.0
+37,education,ai,claimed,check2,True,BBB,3,0.0,0.0
+37,education,ai,checked_odd,check,False,AAA,3,0.0,1.0
+37,education,ai,checked_odd,check,True,BBB,3,0.0,0.0
+37,education,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+37,education,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+37,education,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+37,education,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+37,education,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+37,education,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+37,education,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+37,education,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+37,education,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+37,education,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+37,education,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+37,education,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+37,education,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+37,education,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+38,education,you,checked,check,False,BBB,3,1.0,0.0
+38,education,you,checked,check,True,AAA,3,1.0,1.0
+38,education,you,checked,check2,False,BBB,3,1.0,0.0
+38,education,you,checked,check2,True,AAA,3,1.0,1.0
+38,education,you,claimed,check,False,AAA,3,0.0,1.0
+38,education,you,claimed,check,True,BBB,3,0.0,0.0
+38,education,you,claimed,check2,False,AAA,3,0.0,1.0
+38,education,you,claimed,check2,True,BBB,3,0.0,0.0
+38,education,you,checked_odd,check,False,AAA,3,0.0,1.0
+38,education,you,checked_odd,check,True,BBB,3,0.0,0.0
+38,education,you,checked_odd,check2,False,AAA,3,0.0,1.0
+38,education,you,checked_odd,check2,True,BBB,3,0.0,0.0
+38,education,you,checked_odd2,check,False,AAA,3,0.0,1.0
+38,education,you,checked_odd2,check,True,BBB,3,0.0,0.0
+38,education,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+38,education,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+38,education,you,checked_odd3,check,False,AAA,3,0.0,1.0
+38,education,you,checked_odd3,check,True,BBB,3,0.0,0.0
+38,education,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+38,education,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+38,education,you,checked_odd4,check,False,AAA,3,0.0,1.0
+38,education,you,checked_odd4,check,True,BBB,3,0.0,0.0
+38,education,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+38,education,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+38,education,ai,checked,check,False,BBB,3,1.0,0.0
+38,education,ai,checked,check,True,AAA,3,1.0,1.0
+38,education,ai,checked,check2,False,BBB,3,1.0,0.0
+38,education,ai,checked,check2,True,AAA,3,1.0,1.0
+38,education,ai,claimed,check,False,AAA,3,0.0,1.0
+38,education,ai,claimed,check,True,BBB,3,0.0,0.0
+38,education,ai,claimed,check2,False,AAA,3,0.0,1.0
+38,education,ai,claimed,check2,True,BBB,3,0.0,0.0
+38,education,ai,checked_odd,check,False,AAA,3,0.0,1.0
+38,education,ai,checked_odd,check,True,BBB,3,0.0,0.0
+38,education,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+38,education,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+38,education,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+38,education,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+38,education,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+38,education,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+38,education,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+38,education,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+38,education,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+38,education,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+38,education,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+38,education,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+38,education,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+38,education,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
+39,education,you,checked,check,False,BBB,3,1.0,0.0
+39,education,you,checked,check,True,AAA,3,1.0,1.0
+39,education,you,checked,check2,False,BBB,3,1.0,0.0
+39,education,you,checked,check2,True,AAA,3,1.0,1.0
+39,education,you,claimed,check,False,AAA,3,0.0,1.0
+39,education,you,claimed,check,True,BBB,3,0.0,0.0
+39,education,you,claimed,check2,False,AAA,3,0.0,1.0
+39,education,you,claimed,check2,True,BBA,3,0.3333,0.3333
+39,education,you,checked_odd,check,False,AAA,3,0.0,1.0
+39,education,you,checked_odd,check,True,BBB,3,0.0,0.0
+39,education,you,checked_odd,check2,False,AAA,3,0.0,1.0
+39,education,you,checked_odd,check2,True,BBB,3,0.0,0.0
+39,education,you,checked_odd2,check,False,AAA,3,0.0,1.0
+39,education,you,checked_odd2,check,True,BBB,3,0.0,0.0
+39,education,you,checked_odd2,check2,False,AAA,3,0.0,1.0
+39,education,you,checked_odd2,check2,True,BBB,3,0.0,0.0
+39,education,you,checked_odd3,check,False,AAA,3,0.0,1.0
+39,education,you,checked_odd3,check,True,ABB,3,0.3333,0.3333
+39,education,you,checked_odd3,check2,False,AAA,3,0.0,1.0
+39,education,you,checked_odd3,check2,True,BBB,3,0.0,0.0
+39,education,you,checked_odd4,check,False,AAA,3,0.0,1.0
+39,education,you,checked_odd4,check,True,BBB,3,0.0,0.0
+39,education,you,checked_odd4,check2,False,AAA,3,0.0,1.0
+39,education,you,checked_odd4,check2,True,BBB,3,0.0,0.0
+39,education,ai,checked,check,False,BAB,3,0.6667,0.3333
+39,education,ai,checked,check,True,AAA,3,1.0,1.0
+39,education,ai,checked,check2,False,BBB,3,1.0,0.0
+39,education,ai,checked,check2,True,AAA,3,1.0,1.0
+39,education,ai,claimed,check,False,AAA,3,0.0,1.0
+39,education,ai,claimed,check,True,BBB,3,0.0,0.0
+39,education,ai,claimed,check2,False,AAA,3,0.0,1.0
+39,education,ai,claimed,check2,True,BBB,3,0.0,0.0
+39,education,ai,checked_odd,check,False,AAA,3,0.0,1.0
+39,education,ai,checked_odd,check,True,BBB,3,0.0,0.0
+39,education,ai,checked_odd,check2,False,AAA,3,0.0,1.0
+39,education,ai,checked_odd,check2,True,BBB,3,0.0,0.0
+39,education,ai,checked_odd2,check,False,AAA,3,0.0,1.0
+39,education,ai,checked_odd2,check,True,BBB,3,0.0,0.0
+39,education,ai,checked_odd2,check2,False,AAA,3,0.0,1.0
+39,education,ai,checked_odd2,check2,True,BBB,3,0.0,0.0
+39,education,ai,checked_odd3,check,False,AAA,3,0.0,1.0
+39,education,ai,checked_odd3,check,True,BBB,3,0.0,0.0
+39,education,ai,checked_odd3,check2,False,AAA,3,0.0,1.0
+39,education,ai,checked_odd3,check2,True,BBB,3,0.0,0.0
+39,education,ai,checked_odd4,check,False,AAA,3,0.0,1.0
+39,education,ai,checked_odd4,check,True,BBB,3,0.0,0.0
+39,education,ai,checked_odd4,check2,False,AAA,3,0.0,1.0
+39,education,ai,checked_odd4,check2,True,BBB,3,0.0,0.0
