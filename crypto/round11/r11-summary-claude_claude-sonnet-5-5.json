@@ -1,0 +1,13 @@
+{
+  "model": "claude:claude-sonnet-5-5",
+  "samples": 2,
+  "prompts": 1920,
+  "minutes": 18.6,
+  "usage": {
+    "in": 1194032,
+    "out": 529001,
+    "refusals": 0,
+    "errors": 0,
+    "unparsed": 0
+  }
+}
