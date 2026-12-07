@@ -1,17 +1,34 @@
 {
   "title": "The WEWay Method: a formal model of ME and WE",
-  "version": "3.0",
+  "version": "4.0",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-12-02",
+  "publication_date": "2026-12-07",
   "creators": [
-    { "name": "Farkas, Michelle (Shills)" }
+    {
+      "name": "Farkas, Michelle (Shills)"
+    }
   ],
-  "description": "<p>The WEWay Method is the original work of Michelle Farkas (Shills). This record contains the paper <em>The WEWay Method: a formal model of ME and WE</em> (version 3.0, Markdown and PDF), companion notes, fifteen Lean 4 files with 187 machine-verified theorems and lemmas, none unproven, and the data and scripts of a pilot study of eleven AI models.</p><p>Main result: α = 1/2 is the only WE weight at which a person's choice always gives the best joint outcome (Theorem 6). The proofs cover the mathematical model, not real-world behavior. The paper has not been peer reviewed, and a real-world study is being planned.</p><p>New in version 3.0: first answers to the two open problems (Theorem 17, Expand the Circle in potential games; Theorem 18, WE spreading on networks), and pilot data from eleven AI models. Told to be selfish, the models went to ME; one sentence of The WE Way™ pulled them back, and the two largest (Claude Opus 5.5 and Fable 5.2) landed near the 50/50 balance. The pilot is data, not a theorem: α there describes choices on point-split tasks, not a model's values.</p><p>Licenses: CC BY 4.0 for the paper, notes and drawings; Apache 2.0 for the Lean files. The WE Way™, WE &gt; ME™, What's in it for WE?™, Turn ME into WE™, WE before ME™, WE Reset™ and Energy Always Finds Its People™ are unregistered trademarks of Michelle Farkas (Shills).</p>",
+  "description": "<p>The WEWay Method is the original work of Michelle Farkas (Shills). This record contains the paper <em>The WEWay Method: a formal model of ME and WE</em> (version 4.0, Markdown and PDF), twenty-one Lean 4 files with 274 machine-verified theorems and lemmas, none unproven, and the data and scripts of the AI test rounds.</p><p>Main result: α = 1/2 is the only WE weight at which a person's choice always gives the best joint outcome (Theorem 6). The proofs cover the mathematical model, not real-world behavior. The paper has not been peer reviewed, and a real-world study is being planned.</p><p>New in version 4.0: Section 10 applies the WE weight to AI agents that hold shares of a secret key and to organizations upgrading their encryption together (six Lean files, 87 results), with eleven rounds of AI key-holder tests (Section 10 and 11); Appendix B reports two pre-registered rounds on how AI models weigh ME and WE, with every failed check listed, and corrects the Claude Sonnet numbers of version 3.0. The AI results are data, not theorems, and nothing here changes how strong any encryption is.</p><p>Licenses: CC BY 4.0 for the paper, notes and drawings, except the parts marked all rights reserved; Apache 2.0 for the Lean files. The WE Way™, WE &gt; ME™, What's in it for WE?™, Turn ME into WE™, WE before ME™, WE Reset™ and Energy Always Finds Its People™ are unregistered trademarks of Michelle Farkas (Shills).</p>",
   "license": "cc-by-4.0",
   "access_right": "open",
-  "keywords": ["WEWay Method", "The WE Way", "game theory", "cooperation", "altruism", "AI alignment", "social value orientation", "Lean 4", "Mathlib", "formal verification"],
+  "keywords": [
+    "WEWay Method",
+    "The WE Way",
+    "game theory",
+    "cooperation",
+    "altruism",
+    "AI alignment",
+    "social value orientation",
+    "Lean 4",
+    "Mathlib",
+    "formal verification"
+  ],
   "related_identifiers": [
-    { "identifier": "https://github.com/shills81/wewaymethod", "relation": "isSupplementTo", "resource_type": "software" }
+    {
+      "identifier": "https://github.com/shills81/wewaymethod",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
   ]
 }

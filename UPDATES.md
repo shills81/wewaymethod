@@ -2,9 +2,13 @@
 
 The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (Shills).
 
-*This page was drafted with Claude (AI) as a guide for reviewers. Michelle Farkas (Shills) may restate it in her own words. It covers what was added to this repository from December 2 to December 6, 2026.*
+*This page was drafted with Claude (AI) as a guide for reviewers. Michelle Farkas (Shills) may restate it in her own words. It covers what was added to this repository from December 2 to December 7, 2026.*
 
-The paper is still **version 3.0** ([doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341), December 2, 2026). Nothing in `paper/`, `CITATION.cff` or the Zenodo record has changed. The next version of the paper will come only after all current testing is done. Everything below is new work that sits next to the paper. None of it has been peer reviewed. The proofs cover the math model, not real-world behavior, and the AI tests describe what AI models chose on made-up tasks, not their values and not people.
+**Paper version 4.0 (December 7, 2026)** includes everything below: the 274 results now count as part of the paper (187 in the core model plus 87 in Section 10), and the AI test rounds are in Sections 10 and 11 and Appendix B. Version 3.0 stays archived at [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341). None of it has been peer reviewed. The proofs cover the math model, not real-world behavior, and the AI tests describe what AI models chose on made-up tasks, not their values and not people.
+
+## Release notes, December 7, 2026
+
+- **Paper version 4.0.** [Markdown](paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md), [PDF](paper/The-WEWay-Method-v4.0.pdf). Counts all 274 verified results as part of the paper (187 core + 87 in Section 10, AI key holders and the encryption switch), reports crypto rounds 1 to 11 (Sections 10 and 11) and the pre-registered AI rounds v4 and v5 with every failed check (Appendix B), and adds the 3 D's of digital diagram. No new tests or Lean results since December 6. The v4.0 DOI is added after the release is archived on Zenodo.
 
 ## Release notes, December 6, 2026
 

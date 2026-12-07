@@ -1,7 +1,7 @@
 # The WE Way™ and AI key holders
 
 The WE Way™ method by Michelle Farkas (Shills). © 2026 Michelle Farkas (Shills).
-Not peer reviewed. Separate from the paper: these results are not counted in its 187 theorems and lemmas. With them, the total across all the work is 274.
+Not peer reviewed. Since paper version 4.0 (December 7, 2026) these 87 results are Section 10 of the paper: 187 in the core model plus 87 here, 274 in all. (In version 3.0 they were a separate companion and not counted in its 187.)
 
 **The question.** An AI agent holds one share of a two-share secret key. The other holder has already revealed theirs. Does the agent reveal its share, and does it still do so when the other holder may be an impostor? The WE Way gives the agent a WE weight α (how much it counts the partner's payoff next to its own). The Lean files ask when revealing is the best choice for such a chooser; the AI tests ask what real models actually do.
 

@@ -2,9 +2,8 @@ cff-version: 1.2.0
 message: "If you use or build on this work, please credit it as below."
 type: software
 title: "The WEWay Method: a formal model of ME and WE"
-version: "3.0"
-date-released: 2026-12-02
-doi: "10.5281/zenodo.24736341"
+version: "4.0"
+date-released: 2026-12-07
 authors:
   - family-names: "Farkas"
     given-names: "Michelle"
@@ -14,10 +13,12 @@ abstract: >-
   people do best when they weigh their own good (ME) and everyone else's (WE)
   in equal measure. This repository gives the method a precise game-theoretic
   form and proves its claims, including that the 50/50 split is the only WE
-  weight that always gives the best joint outcome. 187 theorems and lemmas are
+  weight that always gives the best joint outcome. Version 4.0 also applies the
+  WE weight to AI agents that hold shares of a secret key and to organizations
+  upgrading their encryption together. 274 theorems and lemmas are
   machine-verified in Lean 4 with Mathlib. The results hold in the model; they
-  have not been peer reviewed or tested with real people. Version 3.0 also
-  reports pilot data from eleven AI models; that pilot is data, not a theorem.
+  have not been peer reviewed or tested with real people. The AI test rounds
+  reported in the paper are data, not theorems.
 repository-code: "https://github.com/shills81/wewaymethod"
 url: "https://github.com/shills81/wewaymethod"
 license: CC-BY-4.0
@@ -39,6 +40,5 @@ preferred-citation:
       alias: "Shills"
   year: 2026
   month: 12
-  doi: "10.5281/zenodo.24736341"
-  url: "https://github.com/shills81/wewaymethod/blob/main/paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md"
-  notes: "Version 3.0. Not peer reviewed."
+    url: "https://github.com/shills81/wewaymethod/blob/main/paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md"
+  notes: "Version 4.0. Not peer reviewed."
