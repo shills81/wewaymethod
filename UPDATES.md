@@ -8,6 +8,7 @@ The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (S
 
 ## Release notes, December 7, 2026
 
+- **Appendix C: Charts and graphs** ([page](paper/appendix-c/README.md), [PDF](paper/appendix-c/The-WEWay-Method-v4.0-Appendix-C-charts.pdf)): 11 charts of the v4.0 results, from the numbers in the paper. A companion added after the release; not part of the archived v4.0 record. Captions and chart layout made with AI assistance (Claude).
 - **Paper version 4.0.** [Markdown](paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md), [PDF](paper/The-WEWay-Method-v4.0.pdf). Counts all 274 verified results as part of the paper (187 core + 87 in Section 10, AI key holders and the encryption switch), reports crypto rounds 1 to 11 (Sections 10 and 11) and the pre-registered AI rounds v4 and v5 with every failed check (Appendix B), and adds the 3 D's of digital diagram. No new tests or Lean results since December 6. Archived on Zenodo: [doi:10.5281/zenodo.24953344](https://doi.org/10.5281/zenodo.24953344).
 
 ## Release notes, December 6, 2026
