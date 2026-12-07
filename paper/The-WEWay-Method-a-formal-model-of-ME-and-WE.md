@@ -580,6 +580,6 @@ The WEWay Method, its claims, its notation, the sign, the drawings and the 3 D�
 
 Except as noted below, the text, figures and hand drawings of this paper are licensed under [CC BY 4.0](https://github.com/shills81/wewaymethod/blob/main/LICENSE-CC-BY-4.0.txt); the Lean files are licensed under [Apache 2.0](https://github.com/shills81/wewaymethod/blob/main/LICENSE-APACHE-2.0.txt). The WE Way™, WE \> ME™, What’s in it for WE?™, Turn ME into WE™, WE before ME™, WE Reset™ and Energy Always Finds Its People™ are unregistered trademarks of Michelle Farkas (Shills); see [TRADEMARKS.md](https://github.com/shills81/wewaymethod/blob/main/TRADEMARKS.md).
 
-Not covered by CC BY 4.0: the Author’s foreword, the section The 3 D’s as the circle of WE, A note from the author, and the 3 D’s of digital diagram (Figure 3). These are © 2026 Michelle Farkas (Shills), all rights reserved.
+Not covered by CC BY 4.0: the Author’s foreword, the section The 3 D’s as the circle of WE, A note from the author, and the 3 D’s of digital diagram (Figure 3). These are © 2026 Michelle Farkas (Shills), all rights reserved. Version 3.0 of this paper was filed for U.S. copyright registration on December 3, 2026 (registration pending).
 
 Please cite as: Michelle Farkas (Shills), *The WEWay Method: a formal model of ME and WE*, version 4.0, December 2026. https://github.com/shills81/wewaymethod
