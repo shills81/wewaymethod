@@ -6,7 +6,7 @@
 
 # The WEWay Method as mathematics
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24736341.svg)](https://doi.org/10.5281/zenodo.24736341)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24953344.svg)](https://doi.org/10.5281/zenodo.24953344)
 
 **The WEWay Method is the original work of Michelle Farkas (Shills).** She built it through practice from 2018 to 2022, presented its earlier form, the 3 D's of digital, in public in 2023, and has taught it since as The WE Way™.
 
@@ -14,7 +14,7 @@ This repository turns the method into precise mathematics and checks every proof
 
 > **Status: paper version 4.0 (December 7, 2026).** The [paper](paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md) ([PDF](paper/The-WEWay-Method-v4.0.pdf)) by Michelle Farkas (Shills) has **274 theorems and lemmas** verified in Lean across twenty-one files, none unproven and no `sorry`: 187 in the core model (Sections 2 to 8, fifteen files) and 87 in Section 10, on AI agents that hold shares of a secret key and organizations upgrading their encryption together (six [crypto files](crypto/README.md)) ([chart](images/theorem-count-274.png)). New in version 4.0: Section 10 and eleven rounds of AI key-holder tests (Sections 10 and 11), two pre-registered rounds on how AI models weigh ME and WE with every failed check listed (Appendix B), a correction to the Claude Sonnet numbers of version 3.0, and the 3 D's of digital diagram. Answered in earlier versions: [mixed WE weights](https://github.com/shills81/wewaymethod/issues/3), [Offer before Ask over many rounds](https://github.com/shills81/wewaymethod/issues/4), which symmetric games [Expand the Circle always helps](https://github.com/shills81/wewaymethod/issues/2), and first answers to the two open problems (Theorem 17, potential games; Theorem 18, a [network](https://github.com/shills81/wewaymethod/issues/5)), which stay open in general. The AI tests are data, not theorems: α there describes choices on made-up tasks, not a model's values, and nothing here changes how strong any encryption is. The paper has not been peer reviewed, and the proofs cover the model, not real-world behavior. The [real-world study](https://github.com/shills81/wewaymethod/issues/6) is being planned. See all [open issues](https://github.com/shills81/wewaymethod/issues).
 >
-> **Cite it:** archived on Zenodo. Version 4.0: DOI to be added once the release is archived. Version 3.0 is [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341) (version 1.2: [doi:10.5281/zenodo.24699768](https://doi.org/10.5281/zenodo.24699768); version 1.1: [doi:10.5281/zenodo.24699079](https://doi.org/10.5281/zenodo.24699079); version 1.0: [doi:10.5281/zenodo.24693070](https://doi.org/10.5281/zenodo.24693070)). GitHub's "Cite this repository" button gives the full citation.
+> **Cite it:** archived on Zenodo: version 4.0 is [doi:10.5281/zenodo.24953344](https://doi.org/10.5281/zenodo.24953344) (version 3.0: [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341); version 1.2: [doi:10.5281/zenodo.24699768](https://doi.org/10.5281/zenodo.24699768); version 1.1: [doi:10.5281/zenodo.24699079](https://doi.org/10.5281/zenodo.24699079); version 1.0: [doi:10.5281/zenodo.24693070](https://doi.org/10.5281/zenodo.24693070)). GitHub's "Cite this repository" button gives the full citation.
 >
 > **What changed since version 3.0:** see **[What's new](UPDATES.md)** for the dated release notes.
 
