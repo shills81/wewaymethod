@@ -38,6 +38,8 @@ The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (S
 
 ## 1. The count: 274 across all the work, 187 in the paper
 
+*Update, December 7, 2026: since paper version 4.0, all 274 are part of the paper: 187 in the core model (Sections 2 to 8) and 87 in Section 10. The text below is the December 5 note, written while the paper was at version 3.0.*
+
 The paper's fifteen Lean files hold **187** theorems and lemmas, as published in version 3.0. Six more files, on AI key holders, the check behind them and upgrading together, add **87**. Together that is **274** (203 theorems and 71 lemmas) in twenty-one Lean files, none left unproven, with no `sorry`, `admit` or new axiom. The count was made twice with two separate counters, and both gave the same numbers file by file. It went from 231 on December 4 to 274 on December 5 with two new files: Check Bound (11) and Migration (32).
 
 | Category | Files (results) | Count |
@@ -52,7 +54,7 @@ The paper's fifteen Lean files hold **187** theorems and lemmas, as published in
 | Humans and AI | Human AI 7 | 7 |
 | **Total** | 21 files | **274** |
 
-Chart: [`images/theorem-count-274.png`](images/theorem-count-274.png). When citing, please say "274 across all the work, 187 in the paper". The paper and its citation stay at 187.
+Chart: [`images/theorem-count-274.png`](images/theorem-count-274.png). When citing version 4.0, please say "274 in the paper: 187 in the core model and 87 in Section 10". (Version 3.0 and its citation stay at 187.)
 
 `verify.sh` re-checks the paper's fifteen files. The six crypto files have their own steps in [`crypto/README.md`](crypto/README.md).
 
