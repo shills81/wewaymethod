@@ -23,6 +23,16 @@ abstract: >-
 repository-code: "https://github.com/shills81/wewaymethod"
 url: "https://github.com/shills81/wewaymethod"
 license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24953344"
+    description: "Version 4.0, archived on Zenodo"
+  - type: doi
+    value: "10.2139/ssrn.7798002"
+    description: "Version 4.0 on SSRN"
+  - type: url
+    value: "https://ssrn.com/abstract=7798002"
+    description: "SSRN abstract page"
 keywords:
   - WEWay Method
   - The WE Way
@@ -41,5 +51,5 @@ preferred-citation:
       alias: "Shills"
   year: 2026
   month: 12
-    url: "https://github.com/shills81/wewaymethod/blob/main/paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md"
+  url: "https://github.com/shills81/wewaymethod/blob/main/paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md"
   notes: "Version 4.0. Not peer reviewed."

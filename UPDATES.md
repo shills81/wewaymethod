@@ -6,6 +6,12 @@ The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (S
 
 **Paper version 4.0 (December 7, 2026)** includes everything below: the 274 results now count as part of the paper (187 in the core model plus 87 in Section 10), and the AI test rounds are in Sections 10 and 11 and Appendix B. DOI [10.5281/zenodo.24953344](https://doi.org/10.5281/zenodo.24953344). Version 3.0 stays archived at [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341). None of it has been peer reviewed. The proofs cover the math model, not real-world behavior, and the AI tests describe what AI models chose on made-up tasks, not their values and not people.
 
+## Release notes, December 17, 2026
+
+- **Paper version 4.0 is on SSRN**: [ssrn.com/abstract=7798002](https://ssrn.com/abstract=7798002), posted December 17, 2026, with SSRN DOI [10.2139/ssrn.7798002](https://doi.org/10.2139/ssrn.7798002). Author page: [ssrn.com/author=14215768](https://ssrn.com/author=14215768). It is the same version 4.0 paper (42 pages, dated December 7, 2026). SSRN is a preprint server, so this is not peer review. Links added to the README and CITATION.cff.
+- Fixed CITATION.cff so it is valid again (one line was indented wrong), which GitHub's "Cite this repository" button needs.
+- No new tests or Lean results. The count stays 274 (187 in the core model). No new release; the Zenodo DOI stays [10.5281/zenodo.24953344](https://doi.org/10.5281/zenodo.24953344).
+
 ## Release notes, December 7, 2026
 
 - **Appendix C: Charts and graphs** ([page](paper/appendix-c/README.md), [PDF](paper/appendix-c/The-WEWay-Method-v4.0-Appendix-C-charts.pdf)): 11 charts of the v4.0 results, from the numbers in the paper. A companion added after the release; not part of the archived v4.0 record. Captions and chart layout made with AI assistance (Claude).
