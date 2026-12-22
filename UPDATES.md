@@ -6,6 +6,14 @@ The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (S
 
 **Paper version 4.0 (December 7, 2026)** includes everything below: the 274 results now count as part of the paper (187 in the core model plus 87 in Section 10), and the AI test rounds are in Sections 10 and 11 and Appendix B. DOI [10.5281/zenodo.24953344](https://doi.org/10.5281/zenodo.24953344). Version 3.0 stays archived at [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341). None of it has been peer reviewed. The proofs cover the math model, not real-world behavior, and the AI tests describe what AI models chose on made-up tasks, not their values and not people.
 
+## Release notes, December 22, 2026
+
+- **The proof checks now cover all 21 Lean files.** `verify.sh` used to build the fifteen core files and leave out the six crypto files. It now builds all of them, at a fixed version of formal-conjectures and Mathlib. The fixed version also repairs the script: it used to download the newest formal-conjectures, which has moved to Lean 4.36, and there one finite check in `WEWayLettersD4.lean` (`me_lands_on_we`) no longer runs. The proof is accepted in Lean 4.33.1, the version the paper names. GitHub runs it on every change to the proofs.
+- **New audit.** `checks/run.sh` checks by machine that each of the 274 results rests only on Lean's three standard axioms. Until now that was a comment in each file, checked by hand. It also keeps a fingerprint of every statement, so no statement can change unnoticed. The audit programs come from [crypto-notes](https://github.com/anthropics/crypto-notes) (MIT or CC0); using them does not mean that its authors endorse this work.
+- **Worked cases.** [checks/WEWayWitness.lean](checks/WEWayWitness.lean) applies each main theorem that has conditions to actual numbers, which shows that the conditions can be met. These are checks, not new results.
+- **[SOUNDNESS.md](SOUNDNESS.md)** labels each claim as proved, tested, argued, trusted or open, and lists the gaps we know of. Two are new. Six of the 274 statements are word-for-word repeats of another one (Theorem 1 and Theorem 5 are the same inequality with the letters renamed), and one more is in two files. And the paper's sentence that WE takes over a star "exactly when" b·(m − 1) > c·k (Theorem 18) needs the words "if at least one neighbor is ME", and its tie case is not proved in Lean. The Lean theorems are correct as they stand. The README now says it precisely; the paper is unchanged.
+- No new Lean results. The count stays 274. No new release or DOI. The scripts, worked cases and SOUNDNESS.md were drafted by Claude (AI) for Michelle Farkas (Shills)' review.
+
 ## Release notes, December 17, 2026
 
 - **Paper version 4.0 is on SSRN**: [ssrn.com/abstract=7798002](https://ssrn.com/abstract=7798002), posted December 17, 2026, with SSRN DOI [10.2139/ssrn.7798002](https://doi.org/10.2139/ssrn.7798002). Author page: [ssrn.com/author=14215768](https://ssrn.com/author=14215768). It is the same version 4.0 paper (42 pages, dated December 7, 2026). SSRN is a preprint server, so this is not peer review. Links added to the README and CITATION.cff.
@@ -62,7 +70,7 @@ The paper's fifteen Lean files hold **187** theorems and lemmas, as published in
 
 Chart: [`images/theorem-count-274.png`](images/theorem-count-274.png). When citing version 4.0, please say "274 in the paper: 187 in the core model and 87 in Section 10". (Version 3.0 and its citation stay at 187.)
 
-`verify.sh` re-checks the paper's fifteen files. The six crypto files have their own steps in [`crypto/README.md`](crypto/README.md).
+`verify.sh` re-checks all twenty-one files (until December 22, 2026 it covered only the first fifteen).
 
 ## 2. AI key holders and impostors (`crypto/`)
 

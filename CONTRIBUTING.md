@@ -12,7 +12,7 @@ Run `./verify.sh` (or `.\verify.ps1` on Windows) as the README describes. Then o
 
 A success report is useful: it shows the proofs check on machines other than ours. If the build fails, paste the full error.
 
-To see what each theorem rests on, add `#print axioms <name>` to a file and build. Every theorem should use only `propext`, `Classical.choice` and `Quot.sound`, or fewer.
+To see what each theorem rests on, add `#print axioms <name>` to a file and build. Every theorem should use only `propext`, `Classical.choice` and `Quot.sound`, or fewer. `checks/run.sh` (Linux) checks this for all of them at once. [SOUNDNESS.md](SOUNDNESS.md) lists the gaps we know of.
 
 ## 2. Try to break the model
 
@@ -30,7 +30,8 @@ The open problems are issues labelled [help wanted](https://github.com/shills81/
 
 1. Fork the repo and add or extend a file in `lean/`, in the same style (formal-conjectures conventions, a header comment that says what is proved).
 2. Run `./verify.sh` and make sure it passes with no `sorry`. A statement with `sorry` is welcome too, as long as it is clearly marked as open.
-3. Open a pull request that says which issue it addresses.
+3. If you add or change a statement, run `checks/run.sh --write` and commit `checks/claims.lock`, so that the change is visible in review. For a new main theorem, add a worked case to `checks/WEWayWitness.lean`.
+4. Open a pull request that says which issue it addresses.
 
 Counterexamples are results. If you show a conjecture is false, prove the counterexample in Lean the way `expand_circle_naive_false` does.
 
