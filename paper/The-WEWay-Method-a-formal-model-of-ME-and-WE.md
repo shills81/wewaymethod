@@ -1,6 +1,6 @@
 # The WEWay Method: a formal model of ME and WE
 
-**Version 4.0** · Michelle Farkas (Shills) · December 2026
+**Version 4.0** · Michelle Farkas (Shills) · December 2026 · Theorem 18 corrected on December 22, 2026 (see [Corrections](#corrections))
 
 © 2026 Michelle Farkas (Shills). Not peer reviewed.
 
@@ -42,7 +42,7 @@ This paper asks what the method looks like as mathematics. We model “how much 
 
 10. **Expand the Circle when payoffs differ (Section 6).** In every two-person potential game, with any payoffs and any actions, the WE game is again a potential game, a stable outcome always exists, and raising α toward 1/2 never lowers the group total of the potential-maximizing outcome (Theorem 17).
 
-11. **WE on networks (Section 7).** Under copy-the-better-scorer, WE needs at least three neighbors to win anyone over, never spreads along a line or a ring, loses at once when everyone is connected to everyone, and takes over a star exactly when the hub’s WE circle is big enough (Theorem 18).
+11. **WE on networks (Section 7).** Under copy-the-better-scorer, WE needs at least three neighbors to win anyone over, never spreads along a line or a ring, loses at once when everyone is connected to everyone, and takes over a star from a WE hub when the hub’s WE circle is big enough (Theorem 18).
 
 12. **Machine verification (Section 8).** Every result is checked in Lean 4.
 
@@ -210,7 +210,7 @@ On an n × n grid, a person adopts WE once at least two of their neighbors (left
 
 The statement is the classical two-dimensional case of smallest percolating sets in bootstrap percolation (the general d-dimensional case is proved by Przykucki and Shelton). It is included because it is the model of Shills’ principle Energy Always Finds Its People™: WE spreads from a small group that is placed well, and no smaller group can do it. The full proof is verified in Lean (`energy_finds_its_people_grid`).
 
-**WE on a network (Theorem 18).** Theorem 9 lets a person adopt WE when enough neighbors have. A harsher rule is copying: people sit on a graph, each neighbor pair plays the giving game (giving costs the giver c and brings the other person b, with 0 ≤ c ≤ b, the donation form of cooperate-or-betray), a person’s score is their total ME payoff over all their neighbors, and people change type only by copying a neighbor who scored strictly more, for example the best-scoring neighbor (Nowak and May 1992). A WE person (α ≥ 1/2) gives to every neighbor and a ME person (α = 0) gives to no one (`we_gives`, `me_keeps`). Then:
+**WE on a network (Theorem 18).** Theorem 9 lets a person adopt WE when enough neighbors have. A harsher rule is copying: people sit on a graph, each neighbor pair plays the giving game (giving costs the giver c and brings the other person b, with 0 \< c ≤ b, the donation form of cooperate-or-betray), a person’s score is their total ME payoff over all their neighbors, and people change type only by copying a neighbor who scored strictly more, for example the best-scoring neighbor (Nowak and May 1992). A WE person (α ≥ 1/2) gives to every neighbor and a ME person (α = 0) gives to no one (`we_gives`, `me_keeps`). Then:
 
 - **Any graph.** A WE person with k neighbors can outscore a ME neighbor only if b·(k − 2) \> c·k (`we_wins_neighbor_needs`). So WE needs at least three neighbors to win anyone over, and the more neighbors, the closer b/c may come to 1.
 
@@ -218,7 +218,7 @@ The statement is the classical two-dimensional case of smallest percolating sets
 
 - **Everyone connected to everyone.** A WE person never outscores a ME person who shares the same circle (`same_circle_me_ahead`), so one ME person turns everyone ME after one round of copying the best (`me_takes_over_complete`).
 
-- **A star** (one hub, k people around it, m of them WE). If the hub is WE, everyone is WE after one round exactly when b·(m − 1) \> c·k (`star_takeover`); if b·(m − 1) \< c·k the hub turns ME (`star_collapse`), and a ME hub turns everyone ME in one round (`me_hub_wins`). Everyone WE stays everyone WE under any copying rule (`all_we_stays`).
+- **A star** (one hub, k people around it, m of them WE). If the hub is WE and b·(m − 1) \> c·k, everyone is WE after one round (`star_takeover`). If the hub is WE, b·(m − 1) \< c·k and at least one neighbor is ME, the hub turns ME (`star_collapse`). At a tie, b·(m − 1) = c·k, nobody changes type: the hub scores exactly b, the same as each ME neighbor, so neither copies the other, and a WE neighbor can only copy the WE hub. So if at least one neighbor is ME, a WE hub wins everyone over in one round exactly when b·(m − 1) \> c·k. The tie is argued here in words and is not checked in Lean. A ME hub turns everyone ME in one round (`me_hub_wins`). Everyone WE stays everyone WE under any copying rule (`all_we_stays`).
 
 Under copying, then, Energy Always Finds Its People™ through a hub with a big enough WE circle, and cannot travel along a line or a ring. Simulations agree. Starting with half the people WE at random, on a ring of 400 WE dies out when b/c ≤ 2 and otherwise keeps only about 13%, never more than it started with; on a 20 × 20 grid (wrapped at the edges) with four or eight neighbors each, WE ends up the majority (72% to 94%) only when b/c is about 6 or more, and at b/c = 4 or below it almost disappears. These are first results; general graphs remain open.
 
@@ -575,6 +575,10 @@ The WEWay Method, its claims, its notation, the sign, the drawings and the 3 D�
 - Anthropic and OpenAI, “Joint statement on cryptography”, December 5, 2026. [anthropic.com/news/joint-statement-cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 
 - Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle, “Joint statement on post-quantum cryptography”, December 2, 2026. [anthropic.com/news/joint-statement-post-quantum-cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+
+## Corrections
+
+**December 22, 2026, Theorem 18 (Section 7).** Version 4.0 as released on December 7, 2026 said that when the hub of a star is WE, everyone is WE after one round “exactly when” b·(m − 1) \> c·k. That needs the words “if at least one neighbor is ME”: when every neighbor is already WE, everyone stays WE whatever the inequality says. The text now says so, treats the tie b·(m − 1) = c·k separately, and takes the cost c to be more than 0, as `me_keeps`, `star_collapse` and `me_hub_wins` already do. Contribution 11 in the introduction was reworded to match. The Lean theorems did not change. The PDF and the archived copies of version 4.0 still have the earlier wording. This correction was drafted by Claude (AI).
 
 ## License and citation
 
