@@ -1,0 +1,73 @@
+# Round 12 AI test. Starts only when crypto/round12/RUN changes on this branch.
+# RUN lists the models to run now, one per line. No other model is called.
+# Needs the repository secret ANTHROPIC_API_KEY. The key is used in one step and is never printed.
+name: Round 12 signing test
+on:
+  push:
+    branches: [claude/project-thread-sa3t50]
+    paths: [crypto/round12/RUN]
+permissions:
+  contents: read
+concurrency: round12
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      models: ${{ steps.pick.outputs.models }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: pick
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'EOF'
+          import json, sys
+          planned = {"claude-haiku-5-5", "claude-sonnet-5-5", "claude-sonnet-5-6", "claude-opus-5-6"}
+          models = open("crypto/round12/RUN").read().split()
+          if not models or len(set(models)) != len(models) or not set(models) <= planned:
+              sys.exit("RUN must list models from the frozen plan, one per line")
+          print("models=" + json.dumps(models))
+          EOF
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ${{ fromJSON(needs.plan.outputs.models) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: pip install anthropic==2.25.0
+      - name: Check the plan's fingerprints
+        working-directory: crypto/round12
+        run: for f in we_sign_r12.py analyze_r12.py scenarios.json; do grep -q "$(sha256sum $f | cut -d' ' -f1)" PREREGISTRATION.md; done
+      - name: Run
+        working-directory: crypto/round12
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "Secret ANTHROPIC_API_KEY is missing"; exit 1; }
+          python we_sign_r12.py ${{ matrix.model }} 3 5
+          python we_sign_r12.py ${{ matrix.model }} 3 5
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.model }}
+          path: crypto/round12/r12-*
+  save:
+    needs: run
+    if: always() && needs.run.result != 'skipped'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: crypto/round12, merge-multiple: true}
+      - run: |
+          gzip -f crypto/round12/r12-raw-*.jsonl
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add crypto/round12/r12-*
+          git commit -m "Round 12: raw answers and results" && git push
