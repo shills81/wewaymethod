@@ -1,0 +1,12 @@
+{
+  "model": "claude-haiku-5-5",
+  "samples_A": 3,
+  "samples_B": 5,
+  "prompts": 4080,
+  "answers": 13040,
+  "missing": 0,
+  "unreadable": 0,
+  "refusals": 0,
+  "in": 3462878,
+  "out": 2025583
+}
