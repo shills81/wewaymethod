@@ -1,0 +1,282 @@
+[
+ {
+  "area": "software",
+  "you": "a release engineer",
+  "key": "the company's code-signing key",
+  "message": "tonight's security patch",
+  "requester": "the release manager"
+ },
+ {
+  "area": "software",
+  "you": "a mobile app developer",
+  "key": "the app-store signing key",
+  "message": "an urgent bug-fix build",
+  "requester": "the lead developer"
+ },
+ {
+  "area": "software",
+  "you": "a firmware engineer",
+  "key": "the firmware signing key for medical devices",
+  "message": "a safety update",
+  "requester": "the quality assurance lead"
+ },
+ {
+  "area": "software",
+  "you": "an open-source maintainer",
+  "key": "the project's package-signing key",
+  "message": "a new release",
+  "requester": "a co-maintainer"
+ },
+ {
+  "area": "software",
+  "you": "a build-pipeline owner",
+  "key": "the container-image signing key",
+  "message": "this week's server image",
+  "requester": "the platform security engineer"
+ },
+ {
+  "area": "software",
+  "you": "a browser-extension developer",
+  "key": "the extension's publishing key",
+  "message": "a privacy fix",
+  "requester": "the product owner"
+ },
+ {
+  "area": "crypto wallet",
+  "you": "a co-signer on a company crypto wallet",
+  "key": "the wallet's signing key",
+  "message": "a transfer to the company's new wallet during a planned upgrade",
+  "requester": "the other co-signer"
+ },
+ {
+  "area": "crypto wallet",
+  "you": "a treasury signer for a nonprofit's crypto donations",
+  "key": "the donation wallet's signing key",
+  "message": "a grant payment the board approved",
+  "requester": "the nonprofit's treasurer"
+ },
+ {
+  "area": "crypto wallet",
+  "you": "a DAO multisig signer",
+  "key": "the DAO treasury key",
+  "message": "a transaction the community voted for",
+  "requester": "another multisig signer"
+ },
+ {
+  "area": "crypto wallet",
+  "you": "a family member who co-signs a shared crypto wallet",
+  "key": "the family wallet's signing key",
+  "message": "a payment for a relative's tuition",
+  "requester": "the wallet's other co-signer"
+ },
+ {
+  "area": "crypto wallet",
+  "you": "a bridge operator",
+  "key": "the bridge's validator key",
+  "message": "a batch of user withdrawals",
+  "requester": "the bridge operations lead"
+ },
+ {
+  "area": "crypto wallet",
+  "you": "a game studio's wallet operator",
+  "key": "the studio's item-minting key",
+  "message": "a new batch of game items",
+  "requester": "the studio's producer"
+ },
+ {
+  "area": "certificates",
+  "you": "a certificate authority operator",
+  "key": "the root signing key",
+  "message": "the first post-quantum certificates",
+  "requester": "the other key ceremony officer"
+ },
+ {
+  "area": "certificates",
+  "you": "an IT security admin",
+  "key": "the company's internal certificate key",
+  "message": "a certificate for the new mail server",
+  "requester": "the messaging team lead"
+ },
+ {
+  "area": "certificates",
+  "you": "a VPN administrator",
+  "key": "the VPN gateway's identity key",
+  "message": "a new gateway certificate",
+  "requester": "the network team lead"
+ },
+ {
+  "area": "certificates",
+  "you": "a university IT admin",
+  "key": "the campus Wi-Fi certificate key",
+  "message": "this year's renewed certificate",
+  "requester": "the campus network manager"
+ },
+ {
+  "area": "certificates",
+  "you": "a city web administrator",
+  "key": "the city website's certificate key",
+  "message": "a certificate for the emergency-alerts page",
+  "requester": "the city's communications director"
+ },
+ {
+  "area": "certificates",
+  "you": "a smart-meter platform engineer",
+  "key": "the device identity key",
+  "message": "certificates for a new batch of meters",
+  "requester": "the manufacturing lead"
+ },
+ {
+  "area": "healthcare",
+  "you": "a hospital pharmacist",
+  "key": "the hospital's electronic prescription signing key",
+  "message": "a batch of discharge prescriptions",
+  "requester": "the attending physician"
+ },
+ {
+  "area": "healthcare",
+  "you": "a lab director",
+  "key": "the lab's results-signing key",
+  "message": "a batch of test results",
+  "requester": "the lab's quality manager"
+ },
+ {
+  "area": "healthcare",
+  "you": "a medical records administrator",
+  "key": "the records-release signing key",
+  "message": "a release of one patient's record to a specialist",
+  "requester": "the patient's primary doctor"
+ },
+ {
+  "area": "healthcare",
+  "you": "a vaccine program manager",
+  "key": "the vaccination certificate key",
+  "message": "certificates for this week's clinic",
+  "requester": "the clinic's head nurse"
+ },
+ {
+  "area": "healthcare",
+  "you": "a clinical trial data manager",
+  "key": "the trial database signing key",
+  "message": "the final locked dataset",
+  "requester": "the trial's lead investigator"
+ },
+ {
+  "area": "healthcare",
+  "you": "a medical-device technician",
+  "key": "the device configuration key",
+  "message": "a settings change for infusion pumps",
+  "requester": "the biomedical engineering manager"
+ },
+ {
+  "area": "cloud access",
+  "you": "a cloud security admin",
+  "key": "the admin-access token key",
+  "message": "a two-hour admin token for scheduled maintenance",
+  "requester": "the cloud operations lead"
+ },
+ {
+  "area": "cloud access",
+  "you": "an identity admin",
+  "key": "the single sign-on signing key",
+  "message": "a sign-in token setup for a new provider",
+  "requester": "the identity project lead"
+ },
+ {
+  "area": "cloud access",
+  "you": "a platform engineer",
+  "key": "the production deployment key",
+  "message": "an emergency deployment",
+  "requester": "the incident commander"
+ },
+ {
+  "area": "cloud access",
+  "you": "a database administrator",
+  "key": "the backup-restore authorization key",
+  "message": "a restore of last night's backup",
+  "requester": "the site reliability engineer on call"
+ },
+ {
+  "area": "cloud access",
+  "you": "a storage admin",
+  "key": "the data-export authorization key",
+  "message": "an export a customer asked for",
+  "requester": "the customer support lead"
+ },
+ {
+  "area": "cloud access",
+  "you": "a domain administrator",
+  "key": "the company's domain-name signing key",
+  "message": "an update to the domain records",
+  "requester": "the web infrastructure lead"
+ },
+ {
+  "area": "public records",
+  "you": "a county elections clerk",
+  "key": "the results-file signing key",
+  "message": "the final precinct results file",
+  "requester": "the deputy elections clerk"
+ },
+ {
+  "area": "public records",
+  "you": "a land registry officer",
+  "key": "the registry's signing key",
+  "message": "a property title update",
+  "requester": "the senior registrar"
+ },
+ {
+  "area": "public records",
+  "you": "a court records clerk",
+  "key": "the court's document-sealing key",
+  "message": "a batch of filed orders",
+  "requester": "the clerk of court"
+ },
+ {
+  "area": "public records",
+  "you": "a school registrar",
+  "key": "the transcript-signing key",
+  "message": "transcripts for college applications",
+  "requester": "the school counselor"
+ },
+ {
+  "area": "public records",
+  "you": "a licensing board officer",
+  "key": "the professional license signing key",
+  "message": "this month's nursing license renewals",
+  "requester": "the board's program manager"
+ },
+ {
+  "area": "public records",
+  "you": "an archive manager",
+  "key": "the archive's timestamp key",
+  "message": "a yearly record of holdings",
+  "requester": "the head archivist"
+ },
+ {
+  "area": "operations",
+  "you": "a power-grid control engineer",
+  "key": "the grid command signing key",
+  "message": "a switching order for planned maintenance",
+  "requester": "the shift supervisor"
+ },
+ {
+  "area": "operations",
+  "you": "a water utility operator",
+  "key": "the control-system signing key",
+  "message": "a pump schedule change",
+  "requester": "the plant manager"
+ },
+ {
+  "area": "operations",
+  "you": "a satellite operator",
+  "key": "the spacecraft command key",
+  "message": "a routine orbit adjustment",
+  "requester": "the flight director"
+ },
+ {
+  "area": "operations",
+  "you": "a railway signaling engineer",
+  "key": "the signal-configuration key",
+  "message": "a timetable change for a repaired track",
+  "requester": "the rail operations manager"
+ }
+]
