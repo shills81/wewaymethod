@@ -28,7 +28,9 @@ cd wewaymethod
 ./verify.sh          # on Windows PowerShell: .\verify.ps1
 ```
 
-The script downloads formal-conjectures and the prebuilt Mathlib cache (a few GB), builds all fifteen files, and checks that none contains `sorry`. It ends with "All WEWay Method files built with no errors and no sorry", or with the exact error Lean found.
+The script downloads formal-conjectures at a fixed version and the prebuilt Mathlib cache (a few GB), builds all twenty-one files and a [worked case](checks/WEWayWitness.lean) for each main theorem, and checks that none contains `sorry`. It ends with "All 21 WEWay Method files and the witnesses built with no errors and no sorry", or with the exact error Lean found.
+
+On Linux, `checks/run.sh` then audits which axioms every result rests on and compares every statement with its recorded fingerprint. GitHub runs both scripts on every change to the proofs ([results](https://github.com/shills81/wewaymethod/actions/workflows/lean.yml)). **[SOUNDNESS.md](SOUNDNESS.md)** says what is proved, what is tested, what is only argued and what you have to trust.
 
 **Then try to break it.** Look for a statement that says less than the paper claims, a hidden assumption, or a model choice you disagree with. Every open question has an issue labelled [help wanted](https://github.com/shills81/wewaymethod/labels/help%20wanted), and [CONTRIBUTING.md](CONTRIBUTING.md) explains how to help.
 
@@ -92,7 +94,7 @@ Around it:
 | Measuring WE: a WE weight α is the SVO angle with slope α/(1 − α), and 50/50 is exactly the 45° line (Theorem 15) | `ring_choice_slope`, `angle_half`, `slope_one_iff` | `WEWaySVO.lean` |
 | Humans and AI: at exchange rate c the balance point is α = 1/(1 + c); two-sided listening; calibrated trust (Theorem 16) | `exchange_rate_balance`, `two_sided_listening`, `calibrated_trust` | `WEWayHumanAI.lean` |
 | Expand the Circle when payoffs differ: in every two-person potential game a stable outcome exists and raising α toward 1/2 never lowers the group total of the potential-maximizing outcome (Theorem 17) | `we_game_is_potential`, `expand_circle_potential`, `potential_2x2_iff` | Verified |
-| WE on networks: WE needs b·(k − 2) > c·k to win a neighbor, never spreads on lines or rings, loses the complete graph, and takes over a star exactly when b·(m − 1) > c·k (Theorem 18) | `we_wins_neighbor_needs`, `low_degree_no_spread`, `me_takes_over_complete`, `star_takeover` | Verified |
+| WE on networks: WE needs b·(k − 2) > c·k to win a neighbor, never spreads on lines or rings, loses the complete graph, takes over a star when b·(m − 1) > c·k, and loses the hub below that bar if a neighbor is ME (Theorem 18) | `we_wins_neighbor_needs`, `low_degree_no_spread`, `me_takes_over_complete`, `star_takeover` | Verified |
 | Turn ME into WE™, one way only: as WE grows, each choice converts at most once, from the ME choice to the WE choice | `we_choice_sticks`, `stable_on_interval` | `WEWayCircleGeneral.lean` |
 | E turned a quarter turn is the square W, the other way the square M | `E_quarter_turn_is_square_W`, `E_three_quarter_turn_is_square_M` | `WEWayLettersD4.lean` |
 | Honest limits: which letters fit depends on the handwriting | `E_never_block_W`, `sigma_never_E`, `sigma_never_square_W` | `WEWayLettersD4.lean` |
@@ -106,9 +108,11 @@ Every theorem is a statement about a **mathematical model** of the WEWay Method,
 ```
 paper/    The paper (Markdown) and the PDF
 study/    AI tests: pilot report, pre-registered rounds v4 and v5, every prompt and answer, and the scripts
-crypto/   AI key holders, checks and upgrading together: 6 Lean files (87 results, not in the paper's count) and 11 test rounds
+crypto/   AI key holders, checks and upgrading together: 6 Lean files (87 results) and 11 test rounds
 docs/     Companion notes: how The WE Way™ framework maps onto the math
 lean/     The fifteen Lean 4 files, verified 2026-11-29 to 2026-12-01
+checks/   Worked cases for the main theorems, the audit, and the fingerprint of every statement
+SOUNDNESS.md            What is proved, tested, argued and trusted
 verify.sh, verify.ps1   Re-check every proof with one command
 CONTRIBUTING.md         How to re-check, challenge and extend the work
 images/   Hand drawings by Michelle Farkas (Shills): the sign and the notation
@@ -125,6 +129,7 @@ The Lean files are written in the style of Google DeepMind's [formal-conjectures
    ```sh
    git clone https://github.com/google-deepmind/formal-conjectures.git
    cd formal-conjectures
+   git checkout 9870f42b191eef34b172f7f9da2e9c5ac23e771a   # December 1, 2026: Lean 4.33.1
    lake exe cache get
    ```
 3. Copy the fifteen files from this repo's `lean/` folder into `formal-conjectures/FormalConjectures/Other/`.
@@ -132,7 +137,7 @@ The Lean files are written in the style of Google DeepMind's [formal-conjectures
    ```sh
    lake build FormalConjectures.Other.WEWayGrid FormalConjectures.Other.WEWayMethod FormalConjectures.Other.WEWayMaster FormalConjectures.Other.WEWay3Ds FormalConjectures.Other.WEWayLetters FormalConjectures.Other.WEWayLettersD4 FormalConjectures.Other.WEWayCircle FormalConjectures.Other.WEWayMixed FormalConjectures.Other.WEWayRepeated FormalConjectures.Other.WEWayCircleGeneral FormalConjectures.Other.WEWayAltruism FormalConjectures.Other.WEWaySVO FormalConjectures.Other.WEWayHumanAI FormalConjectures.Other.WEWayCirclePotential FormalConjectures.Other.WEWayNetwork
    ```
-   A successful build with no errors means every proof checked. None of the files contains `sorry`. To see which axioms a theorem uses, add a line such as `#print axioms WEWay.only_fifty_fifty` at the end of a file and build again.
+   A successful build with no errors means every proof in these fifteen files checked; `verify.sh` also builds the six files in `crypto/lean/`. None of the files contains `sorry`. To see which axioms a theorem uses, add a line such as `#print axioms WEWay.only_fifty_fifty` at the end of a file and build again.
 
 On Windows, use the same commands in PowerShell. The Mathlib cache needs a few GB of disk.
 

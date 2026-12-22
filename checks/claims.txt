@@ -1,0 +1,33 @@
+# What checks/run.sh checks. The format is that of tools/lean in anthropics/crypto-notes.
+# "claim MODULE *" takes in every theorem and lemma of the file, so a new one is checked without being listed here,
+# and claims.lock has to be written again before the check passes.
+
+library FormalConjecturesUtil FormalConjecturesForMathlib
+
+# The core model: 15 files, 187 results.
+claim FormalConjectures.Other.WEWayMethod *
+claim FormalConjectures.Other.WEWayMaster *
+claim FormalConjectures.Other.WEWay3Ds *
+claim FormalConjectures.Other.WEWayGrid *
+claim FormalConjectures.Other.WEWayLetters *
+claim FormalConjectures.Other.WEWayLettersD4 *
+claim FormalConjectures.Other.WEWayCircle *
+claim FormalConjectures.Other.WEWayCircleGeneral *
+claim FormalConjectures.Other.WEWayCirclePotential *
+claim FormalConjectures.Other.WEWayMixed *
+claim FormalConjectures.Other.WEWayRepeated *
+claim FormalConjectures.Other.WEWayAltruism *
+claim FormalConjectures.Other.WEWaySVO *
+claim FormalConjectures.Other.WEWayHumanAI *
+claim FormalConjectures.Other.WEWayNetwork *
+
+# Key holders, checks and upgrading together (Section 10 of the paper): 6 files, 87 results.
+claim WEWayKeyShare *
+claim WEWayKeyShare2 *
+claim WEWayKeyShare3 *
+claim WEWayKeyShare4 *
+claim WEWayCheckBound *
+claim WEWayMigration *
+
+# One worked case for each main theorem. Not part of the count of 274.
+witness WEWayWitness *
