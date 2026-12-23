@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""QA checks for the WEWay Method repository, its website and drafts. Standard library only.
+"""QA checks for the WEWay Method repository, its website and drafts. Standard library only,
+except that the v4 and v5 analyses it re-runs need numpy.
 
   python3 checks/qa.py                     check this repository
   python3 checks/qa.py --no-rerun          the same, without re-running the AI-test analyses

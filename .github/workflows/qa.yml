@@ -22,6 +22,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
+      - name: Install numpy (two of the saved analyses use it)
+        run: python3 -m venv --system-site-packages "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install --quiet numpy==2.5.3 && echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
       - name: Show that the checks catch planted mistakes
         run: python3 checks/test_qa.py
       - name: Check the repository
