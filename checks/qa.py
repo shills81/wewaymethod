@@ -14,7 +14,7 @@ FAIL: wrong, and must be fixed. WARN: a person or the QA reviewer has to look. E
 These checks find slips. They cannot tell whether a claim is true: that is the job of the QA reviewer
 (.claude/agents/qa-reviewer.md). Drafted by Claude (AI) for Michelle Farkas (Shills).
 """
-import argparse, concurrent.futures, hashlib, html, json, os, re, shutil, subprocess, sys, tempfile, zipfile
+import argparse, concurrent.futures, gzip, hashlib, html, json, os, re, shutil, subprocess, sys, tempfile, zipfile
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -122,6 +122,14 @@ def check_statements(path, text, facts, current=True):
         n = num(m.group(1))
         if n not in (facts["total"], facts["core"], facts["crypto"]) and n > 30:
             add("FAIL", "count", f"{path}:{line_of(text, m.start())}", f'says "{m.group(0)}"; the files give {facts["total"]}')
+    for pat, right in [(r"(\d+) machine-verified theorems", facts["total"]), (r"\bcount (?:of|stays) (\d+)", facts["total"]),
+                       (r"(\d+) in the core model", facts["core"]), (r"Lean files \((\d+) results\)", facts["crypto"]),
+                       (r"(?i)\bsix files, (\d+) results", facts["crypto"]), (r"(\d+) here, \d+ in all", facts["crypto"]),
+                       (r"(\d+) in all\b", facts["total"]), (r"across " + NUM + r" files", facts["files"]),
+                       (NUM + r" Lean 4 files with", facts["files"])]:
+        for m in re.finditer(pat, text):
+            if num(m.group(1)) != right:
+                add("FAIL", "count", f"{path}:{line_of(text, m.start())}", f'says "{m.group(0)}"; the files give {right}')
     for m in re.finditer(NUM + r" test rounds", text, re.I):
         if num(m.group(1)) != len(rounds()):
             add("WARN", "count", f"{path}:{line_of(text, m.start())}", f'says "{m.group(0)}"; crypto/ has {len(rounds())} rounds')
@@ -166,7 +174,7 @@ def verdicts(text):
 
 def check_ai_tests(do_rerun, only=None):
     jobs, plans = [], 0
-    readme = (ROOT / "crypto/README.md").read_text()
+    readme, updates = (ROOT / "crypto/README.md").read_text(), (ROOT / "UPDATES.md").read_text()
     for n in rounds():
         d = ROOT / f"crypto/round{n}"
         if not re.search(rf"^\| {n} \|", readme, re.M):
@@ -188,15 +196,28 @@ def check_ai_tests(do_rerun, only=None):
         tags = re.findall(r"^## (\S+)\s*$", text, re.M) if n >= 8 else []
         if do_rerun:
             jobs.append((d, f"analyze_r{n}.py", tags, [res.name]))
-        # "Haiku passed 33 of 42" in the README row and the summary, against the verdict lines.
+        # "Haiku passed 33 of 42 (19 of 21 ...)" in the README row, the summary and UPDATES.md, against the verdict lines.
         if n >= 9:
             blocks = re.split(r"^## (\S+)\s*$", text, flags=re.M)
             row = re.search(rf"^\| {n} \|.*$", readme, re.M)
-            totals = {"%d of %d" % (o, o + b) for o, b in (verdicts(t) for t in blocks[2::2])}
-            for page, body in [("crypto/README.md", row.group(0) if row else "")]:
-                said = set(re.findall(r"passed (\d+ of \d+)", body))
-                if said and not said <= totals:
-                    add("FAIL", "ai-tests", page, f"round {n}: says {sorted(said - totals)}; the verdict lines give {sorted(totals)}")
+            summary = d / f"round{n}-summary.md"
+            scores = {}   # model family -> its total and its totals per role
+            for tag, t in zip(blocks[1::2], blocks[2::2]):
+                parts = [t] + ["\n".join(l for l in t.splitlines() if re.match(rf"- \w+ {role}\b", l)) for role in ("you", "ai")]
+                family = next(w for w in ("Haiku", "Sonnet", "Opus", "Fable", tag) if w.lower() in tag)
+                scores.setdefault(family, set()).update("%d of %d" % (o, o + b) for o, b in map(verdicts, parts))
+            sizes = {s.split(" of ")[1] for v in scores.values() for s in v}
+            pages = [("crypto/README.md", row.group(0) if row else ""), (rel(summary), summary.read_text() if summary.exists() else "")]
+            for page, body in pages + [("UPDATES.md", "\n".join(re.findall(rf"^- \*\*Crypto round {n}\b.*$", updates, re.M)))]:
+                for m in re.finditer(r"\b\d+ of (\d+)\b", body):
+                    if m.group(1) not in sizes or int(m.group(1)) < 10:
+                        continue
+                    if re.search(r"round \d+: $", body[:m.start()]) or re.match(r" in round \d+", body[m.end():]):
+                        continue   # a score of another round, named as such
+                    named = re.findall(r"Haiku|Sonnet|Opus|Fable|\bBoth\b", body[:m.start()])
+                    ok = scores.get(named[-1] if named else "", set().union(*scores.values()))
+                    if m.group(0) not in ok:
+                        add("FAIL", "ai-tests", page, f"round {n}: says {m.group(0)}; the verdict lines give {sorted(ok)}")
     if do_rerun:
         for v, which, outs in [("v4", "open", ["v4-analysis-open.csv", "v4-hypotheses-open.md"]),
                                ("v4", "claude", ["v4-analysis-claude.csv", "v4-hypotheses-claude.md"]),
@@ -300,6 +321,12 @@ SECRETS = [
 ]
 
 
+def check_private(where, text, private):
+    for pat, why in SECRETS[:3] + [(p, "matches a private pattern (not printed)") for p in private]:
+        for m in re.finditer(pat, text):
+            add("FAIL", "private", f"{where}:{line_of(text, m.start())}", why)
+
+
 def check_wording(where, text, private=(), public=True):
     for level, pat, why in WORDING:
         for m in re.finditer(pat, text):
@@ -340,6 +367,9 @@ def check_repo(private, do_rerun, only=None):
     for f in tracked():
         r = rel(f)
         if r in skip or f.suffix in (".png", ".pdf", ".gz", ".csv") or f.name.startswith("LICENSE"):
+            if f.suffix in (".csv", ".gz"):   # raw answers: keys and private details only
+                data = gzip.decompress(f.read_bytes()) if f.suffix == ".gz" else f.read_bytes()
+                check_private(r, data.decode("utf-8", "replace"), private)
             continue
         try:
             text = f.read_text(encoding="utf-8")
@@ -354,12 +384,7 @@ def check_repo(private, do_rerun, only=None):
             pages += 1
             check_wording(r, text, private)
         else:   # code and data: secrets and private patterns only
-            for pat, why in SECRETS[:3]:
-                for m in re.finditer(pat, text):
-                    add("FAIL", "private", f"{r}:{line_of(text, m.start())}", why)
-            for pat in private:
-                for m in re.finditer(pat, text):
-                    add("FAIL", "private", f"{r}:{line_of(text, m.start())}", "matches a private pattern (not printed)")
+            check_private(r, text, private)
         if f.suffix == ".md":
             links += check_links(f, text)
         if r in ("README.md", "SOUNDNESS.md", "crypto/README.md"):
