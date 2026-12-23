@@ -1,6 +1,6 @@
 name: Lean proofs
 
-# Builds all 21 Lean files and the witnesses, then audits their axioms and compares every statement with the lock.
+# Builds all 22 Lean files and the witnesses, then audits their axioms and compares every statement with the lock.
 on:
   push:
     branches: [main]

@@ -11,7 +11,7 @@ The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (S
 - **QA checks.** [checks/qa.py](checks/qa.py) looks for slips on every change: counts, theorem names, links, marks, private details, the fingerprint of each frozen test plan, and whether each planned round's analysis gives the saved results when it is run again. [checks/test_qa.py](checks/test_qa.py) plants 16 mistakes and makes sure each one is caught. [A second set of instructions](.claude/agents/qa-reviewer.md) is for an AI reviewer that did not make the work. Passing does not mean that a claim is true, and this is not peer review. Drafted by Claude (AI).
 - **Corrections from the first QA review**, wording only: two conditions were missing where the crypto notes describe `WEWaySigning.lean`, and one sentence on round 12 was too broad (it holds in the points game). Some pages still said eleven rounds. No number, proof or test result changed.
 - **Crypto round 12, first stage** (would you sign a request that may be fake?): Claude Haiku 5.5 passed 33 of 42 planned tests, 19 of 21 choosing for itself and 14 of 21 as an AI agent. All 9 misses are listed in the [summary](crypto/round12/round12-summary.md). Two Sonnet models and Opus are planned and have not run yet.
-- **New Lean file, `WEWaySigning.lean`** (15 results, drafted by Claude (AI)): when signing is the best choice if the request may be fake. Not counted in the 274, and not yet in `verify.sh`, the audit or SOUNDNESS.md.
+- **New Lean file, `WEWaySigning.lean`** (15 results, drafted by Claude (AI)): when signing is the best choice if the request may be fake. Not counted in the 274. `verify.sh` and the audit check it like the others.
 - **The proof checks now cover all 21 Lean files.** `verify.sh` used to build the fifteen core files and leave out the six crypto files. It now builds all of them, at a fixed version of formal-conjectures and Mathlib. The fixed version also repairs the script: it used to download the newest formal-conjectures, which has moved to Lean 4.36, and there one finite check in `WEWayLettersD4.lean` (`me_lands_on_we`) no longer runs. The proof is accepted in Lean 4.33.1, the version the paper names. GitHub runs it on every change to the proofs.
 - **New audit.** `checks/run.sh` checks by machine that each of the 274 results rests only on Lean's three standard axioms. Until now that was a comment in each file, checked by hand. It also keeps a fingerprint of every statement, so no statement can change unnoticed. The audit programs come from [crypto-notes](https://github.com/anthropics/crypto-notes) (MIT or CC0); using them does not mean that its authors endorse this work.
 - **Worked cases.** [checks/WEWayWitness.lean](checks/WEWayWitness.lean) applies each main theorem that has conditions to actual numbers, which shows that the conditions can be met. These are checks, not new results.
@@ -75,7 +75,7 @@ The paper's fifteen Lean files hold **187** theorems and lemmas, as published in
 
 Chart: [`images/theorem-count-274.png`](images/theorem-count-274.png). When citing version 4.0, please say "274 in the paper: 187 in the core model and 87 in Section 10". (Version 3.0 and its citation stay at 187.)
 
-`verify.sh` re-checks all twenty-one files (until December 22, 2026 it covered only the first fifteen).
+`verify.sh` re-checks all twenty-one files and the newer `WEWaySigning.lean` (until December 22, 2026 it covered only the first fifteen).
 
 ## 2. AI key holders and impostors (`crypto/`)
 

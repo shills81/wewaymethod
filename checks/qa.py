@@ -87,23 +87,28 @@ def lean_facts():
     return results, names
 
 
+UNCOUNTED = {"WEWaySigning.lean"}   # checked like the others, but not part of the headline count
+
+
 def check_counts(results):
     """The headline count, from the Lean files, the lock and the tables."""
     claims = (ROOT / "checks/claims.txt").read_text()
     counted = {m.split(".")[-1] + ".lean" for m in re.findall(r"^claim (\S+)", claims, re.M)}
-    for name in sorted(set(results) - counted):
+    audited, counted = counted, counted - UNCOUNTED
+    for name in sorted(set(results) - audited):
         add("WARN", "count", rel(results[name][0] / name),
-            f"{results[name][1]} results are outside the proof audit (not in checks/claims.txt), so not in the headline count")
+            f"{results[name][1]} results are outside the proof audit (not in checks/claims.txt)")
     total = sum(results[n][1] for n in counted if n in results)
     core = sum(results[n][1] for n in counted if n in results and results[n][0].name == "lean" and results[n][0].parent == ROOT)
     lock = [l.split()[1] for l in (ROOT / "checks/claims.lock").read_text().splitlines() if re.match(r"[0-9a-f]{64} ", l)]
     locked = sum(not n.startswith("WEWayWitness") for n in lock)
-    if locked != total:
-        add("FAIL", "count", "checks/claims.lock", f"the lock has {locked} results, the Lean files have {total}")
+    expected = sum(results[n][1] for n in audited if n in results)
+    if locked != expected:
+        add("FAIL", "count", "checks/claims.lock", f"the lock has {locked} results, the audited Lean files have {expected}")
     for m in re.finditer(r"^\| `(\w+\.lean)` \| (\d+) \|", (ROOT / "crypto/README.md").read_text(), re.M):
         if m.group(1) in results and results[m.group(1)][1] != int(m.group(2)):
             add("FAIL", "count", "crypto/README.md", f"{m.group(1)}: table says {m.group(2)}, file has {results[m.group(1)][1]}")
-    RAN.append(("count", f"{total} results ({core} core + {total - core} crypto) in {len(counted)} audited files, against the lock and the tables"))
+    RAN.append(("count", f"{total} results ({core} core + {total - core} crypto) in {len(counted)} files, plus {expected - total} audited but not counted, against the lock and the tables"))
     return {"total": total, "core": core, "crypto": total - core, "files": len(counted)}
 
 

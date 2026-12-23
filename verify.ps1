@@ -1,5 +1,5 @@
 # Re-check every WEWay Method proof in Lean 4 (Windows PowerShell): the 15 core files in lean/,
-# the 6 files in crypto/lean/, and the witnesses in checks/.
+# the 7 files in crypto/lean/, and the witnesses in checks/.
 # Needs: git and elan (https://github.com/leanprover/elan). Uses a few GB of disk for the Mathlib cache.
 # Usage: .\verify.ps1            (optional: $env:FC_REF = "<branch, tag or commit>")
 $ErrorActionPreference = "Stop"
@@ -8,7 +8,7 @@ $Work = if ($env:WORK) { $env:WORK } else { Join-Path $Here ".verify" }
 # formal-conjectures as of December 1, 2026: Lean 4.33.1 and Mathlib v4.33.1, the versions the proofs were written for.
 $Ref = if ($env:FC_REF) { $env:FC_REF } else { "9870f42b191eef34b172f7f9da2e9c5ac23e771a" }
 $Modules = "WEWayGrid","WEWayMethod","WEWayMaster","WEWay3Ds","WEWayLetters","WEWayLettersD4","WEWayCircle","WEWayMixed","WEWayRepeated","WEWayCircleGeneral","WEWayAltruism","WEWaySVO","WEWayHumanAI","WEWayCirclePotential","WEWayNetwork"
-$Crypto = "WEWayKeyShare","WEWayKeyShare2","WEWayKeyShare3","WEWayKeyShare4","WEWayCheckBound","WEWayMigration"
+$Crypto = "WEWayKeyShare","WEWayKeyShare2","WEWayKeyShare3","WEWayKeyShare4","WEWayCheckBound","WEWayMigration","WEWaySigning"
 $Fc = Join-Path $Work "formal-conjectures"
 if (-not (Test-Path (Join-Path $Fc ".git"))) {
   New-Item -ItemType Directory -Force -Path $Work | Out-Null
@@ -32,4 +32,4 @@ lake build $Targets; if ($LASTEXITCODE) { exit 1 }
 $Files = (Join-Path $Here "lean\*.lean"), (Join-Path $Here "crypto\lean\*.lean"), (Join-Path $Here "checks\*.lean")
 $hits = Select-String -Path $Files -Pattern "sorry" | Where-Object { $_.Line -notmatch 'no `?sorry' }
 if ($hits) { $hits; Write-Error "Found 'sorry' above: not fully proved." }
-Write-Host "All 21 WEWay Method files and the witnesses built with no errors and no sorry."
+Write-Host "All 22 WEWay Method files and the witnesses built with no errors and no sorry."

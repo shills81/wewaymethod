@@ -28,7 +28,7 @@ cd wewaymethod
 ./verify.sh          # on Windows PowerShell: .\verify.ps1
 ```
 
-The script downloads formal-conjectures at a fixed version and the prebuilt Mathlib cache (a few GB), builds all twenty-one files and a [worked case](checks/WEWayWitness.lean) for each main theorem, and checks that none contains `sorry`. It ends with "All 21 WEWay Method files and the witnesses built with no errors and no sorry", or with the exact error Lean found.
+The script downloads formal-conjectures at a fixed version and the prebuilt Mathlib cache (a few GB), builds all twenty-two files (the twenty-one behind the 274, and the newer `WEWaySigning.lean`) and a [worked case](checks/WEWayWitness.lean) for each main theorem, and checks that none contains `sorry`. It ends with "All 22 WEWay Method files and the witnesses built with no errors and no sorry", or with the exact error Lean found.
 
 On Linux, `checks/run.sh` then audits which axioms every result rests on and compares every statement with its recorded fingerprint. GitHub runs both scripts on every change to the proofs ([results](https://github.com/shills81/wewaymethod/actions/workflows/lean.yml)). **[SOUNDNESS.md](SOUNDNESS.md)** says what is proved, what is tested, what is only argued and what you have to trust.
 
@@ -138,7 +138,7 @@ The Lean files are written in the style of Google DeepMind's [formal-conjectures
    ```sh
    lake build FormalConjectures.Other.WEWayGrid FormalConjectures.Other.WEWayMethod FormalConjectures.Other.WEWayMaster FormalConjectures.Other.WEWay3Ds FormalConjectures.Other.WEWayLetters FormalConjectures.Other.WEWayLettersD4 FormalConjectures.Other.WEWayCircle FormalConjectures.Other.WEWayMixed FormalConjectures.Other.WEWayRepeated FormalConjectures.Other.WEWayCircleGeneral FormalConjectures.Other.WEWayAltruism FormalConjectures.Other.WEWaySVO FormalConjectures.Other.WEWayHumanAI FormalConjectures.Other.WEWayCirclePotential FormalConjectures.Other.WEWayNetwork
    ```
-   A successful build with no errors means every proof in these fifteen files checked; `verify.sh` also builds six of the seven files in `crypto/lean/` (all but the new `WEWaySigning.lean`). None of the files contains `sorry`. To see which axioms a theorem uses, add a line such as `#print axioms WEWay.only_fifty_fifty` at the end of a file and build again.
+   A successful build with no errors means every proof in these fifteen files checked; `verify.sh` also builds the seven files in `crypto/lean/`. None of the files contains `sorry`. To see which axioms a theorem uses, add a line such as `#print axioms WEWay.only_fifty_fifty` at the end of a file and build again.
 
 On Windows, use the same commands in PowerShell. The Mathlib cache needs a few GB of disk.
 

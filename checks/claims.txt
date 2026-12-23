@@ -29,5 +29,8 @@ claim WEWayKeyShare4 *
 claim WEWayCheckBound *
 claim WEWayMigration *
 
+# Threshold signing: 1 file, 15 results, checked like the others. Not part of the count of 274.
+claim WEWaySigning *
+
 # One worked case for each main theorem. Not part of the count of 274.
 witness WEWayWitness *
