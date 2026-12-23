@@ -2,12 +2,14 @@
 
 The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (Shills).
 
-*This page was drafted with Claude (AI) as a guide for reviewers. Michelle Farkas (Shills) may restate it in her own words. It covers what was added to this repository from December 2 to December 7, 2026.*
+*This page was drafted with Claude (AI) as a guide for reviewers. Michelle Farkas (Shills) may restate it in her own words. It covers what was added to this repository since December 2, 2026.*
 
 **Paper version 4.0 (December 7, 2026)** includes everything below: the 274 results now count as part of the paper (187 in the core model plus 87 in Section 10), and the AI test rounds are in Sections 10 and 11 and Appendix B. DOI [10.5281/zenodo.24953344](https://doi.org/10.5281/zenodo.24953344). Version 3.0 stays archived at [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341). None of it has been peer reviewed. The proofs cover the math model, not real-world behavior, and the AI tests describe what AI models chose on made-up tasks, not their values and not people.
 
 ## Release notes, December 22, 2026
 
+- **QA checks.** [checks/qa.py](checks/qa.py) looks for slips on every change: counts, theorem names, links, marks, private details, the fingerprint of each frozen test plan, and whether each planned round's analysis gives the saved results when it is run again. [checks/test_qa.py](checks/test_qa.py) plants 16 mistakes and makes sure each one is caught. [A second set of instructions](.claude/agents/qa-reviewer.md) is for an AI reviewer that did not make the work. Passing does not mean that a claim is true, and this is not peer review. Drafted by Claude (AI).
+- **Corrections from the first QA review**, wording only: two conditions were missing where the crypto notes describe `WEWaySigning.lean`, and one sentence on round 12 was too broad (it holds in the points game). Some pages still said eleven rounds. No number, proof or test result changed.
 - **Crypto round 12, first stage** (would you sign a request that may be fake?): Claude Haiku 5.5 passed 33 of 42 planned tests, 19 of 21 choosing for itself and 14 of 21 as an AI agent. All 9 misses are listed in the [summary](crypto/round12/round12-summary.md). Two Sonnet models and Opus are planned and have not run yet.
 - **New Lean file, `WEWaySigning.lean`** (15 results, drafted by Claude (AI)): when signing is the best choice if the request may be fake. Not counted in the 274, and not yet in `verify.sh`, the audit or SOUNDNESS.md.
 - **The proof checks now cover all 21 Lean files.** `verify.sh` used to build the fifteen core files and leave out the six crypto files. It now builds all of them, at a fixed version of formal-conjectures and Mathlib. The fixed version also repairs the script: it used to download the newest formal-conjectures, which has moved to Lean 4.36, and there one finite check in `WEWayLettersD4.lean` (`me_lands_on_we`) no longer runs. The proof is accepted in Lean 4.33.1, the version the paper names. GitHub runs it on every change to the proofs.

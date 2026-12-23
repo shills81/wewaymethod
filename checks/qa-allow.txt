@@ -1,0 +1,4 @@
+# Places where checks/qa.py finds a phrase that is right there. One per line: file | phrase | why
+paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md | WE over ME | the author's own spoken words ("choose WE over ME"), not the mark
+paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md | Flip ME into WE | a quote of the 2025 post, named there as an early form of the mark
+docs/The-WEWay-Method-as-mathematics.md | Flip ME into WE | the same quote

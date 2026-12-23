@@ -1,0 +1,28 @@
+name: QA
+
+# Counts, plan fingerprints, AI-test analyses, links, marks and private details. It finds slips, not false claims.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Show that the checks catch planted mistakes
+        run: python3 checks/test_qa.py
+      - name: Check the repository
+        run: python3 checks/qa.py
