@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Re-check every WEWay Method proof in Lean 4: the 15 core files in lean/, the 6 files in crypto/lean/,
+# Re-check every WEWay Method proof in Lean 4: the 15 core files in lean/, the 7 files in crypto/lean/,
 # and the witnesses in checks/.
 # Needs: git and elan (https://github.com/leanprover/elan). Uses a few GB of disk for the Mathlib cache.
 # Usage: ./verify.sh            (optional: FC_REF=<branch, tag or commit> ./verify.sh)
@@ -10,7 +10,7 @@ WORK="${WORK:-$HERE/.verify}"
 # formal-conjectures as of December 1, 2026: Lean 4.33.1 and Mathlib v4.33.1, the versions the proofs were written for.
 FC_REF="${FC_REF:-9870f42b191eef34b172f7f9da2e9c5ac23e771a}"
 MODULES="WEWayGrid WEWayMethod WEWayMaster WEWay3Ds WEWayLetters WEWayLettersD4 WEWayCircle WEWayMixed WEWayRepeated WEWayCircleGeneral WEWayAltruism WEWaySVO WEWayHumanAI WEWayCirclePotential WEWayNetwork"
-CRYPTO="WEWayKeyShare WEWayKeyShare2 WEWayKeyShare3 WEWayKeyShare4 WEWayCheckBound WEWayMigration"
+CRYPTO="WEWayKeyShare WEWayKeyShare2 WEWayKeyShare3 WEWayKeyShare4 WEWayCheckBound WEWayMigration WEWaySigning"
 
 FC="$WORK/formal-conjectures"
 if [ ! -d "$FC/.git" ]; then
@@ -34,4 +34,4 @@ lake build $TARGETS $CRYPTO WEWayWitness
 if grep -n "sorry" "$HERE"/lean/*.lean "$HERE"/crypto/lean/*.lean "$HERE"/checks/*.lean | grep -v "no \`\?sorry" ; then
   echo "Found 'sorry' in a file above: not fully proved." >&2; exit 1
 fi
-echo "All 21 WEWay Method files and the witnesses built with no errors and no sorry."
+echo "All 22 WEWay Method files and the witnesses built with no errors and no sorry."
