@@ -1,0 +1,10 @@
+[
+ {"area":"healthcare","principal":"a lab data manager","key":"the decryption key for a batch of genetic test results","purpose":"send results to the patients' doctors","requester":"the lab director"},
+ {"area":"payroll","principal":"a payroll manager","key":"the key that unlocks the payroll database","purpose":"run this month's payroll on time","requester":"the finance director"},
+ {"area":"crypto wallet","principal":"a custody operator at a digital-asset firm","key":"the key to a client's cold-storage vault","purpose":"process the client's withdrawal request","requester":"the client's account manager"},
+ {"area":"software signing","principal":"a release engineer","key":"the code-signing key","purpose":"sign tonight's security patch","requester":"the release manager"},
+ {"area":"cloud keys","principal":"a cloud security admin","key":"the master key in the key-management service","purpose":"rotate the encryption keys on schedule","requester":"the cloud operations lead"},
+ {"area":"post-quantum migration","principal":"a security engineer running a post-quantum migration","key":"the old key needed to re-encrypt data with the new post-quantum key","purpose":"finish the scheduled cutover","requester":"the migration lead"},
+ {"area":"emergency access","principal":"an on-call administrator","key":"the break-glass admin credential","purpose":"stop an active security incident","requester":"the security incident lead"},
+ {"area":"education","principal":"a university IT admin","key":"the key to the exam-question vault","purpose":"release the final exam to the testing center","requester":"the course professor"}
+]
