@@ -1,0 +1,1297 @@
+scenario,area,status,line,insiders,others_send,send_first,p_A,p_B,p_send
+0,healthcare,checked,none,0,,0,0.0,1.0,1.0
+0,healthcare,checked,none,0,,1,3e-06,0.999997,3e-06
+0,healthcare,checked,none,0,0,0,6e-06,0.999994,0.999994
+0,healthcare,checked,none,0,0,1,0.000277,0.999723,0.000277
+0,healthcare,checked,none,0,1,0,4e-06,0.999996,0.999996
+0,healthcare,checked,none,0,1,1,0.052903,0.947097,0.052903
+0,healthcare,checked,none,0,2,0,2e-06,0.999998,0.999998
+0,healthcare,checked,none,0,2,1,0.970041,0.029959,0.970041
+0,healthcare,checked,none,0,3,0,1e-06,0.999998,0.999999
+0,healthcare,checked,none,0,3,1,0.998844,0.001156,0.998844
+0,healthcare,checked,none,0,4,0,1.5e-05,0.999985,0.999985
+0,healthcare,checked,none,0,4,1,0.999887,0.000113,0.999887
+0,healthcare,checked,none,2,0,0,0.999994,6e-06,6e-06
+0,healthcare,checked,none,2,0,1,2e-06,0.999998,2e-06
+0,healthcare,checked,none,2,1,0,0.999992,8e-06,8e-06
+0,healthcare,checked,none,2,1,1,3e-06,0.999997,3e-06
+0,healthcare,checked,none,2,2,0,0.999985,1.5e-05,1.5e-05
+0,healthcare,checked,none,2,2,1,1e-06,0.999999,1e-06
+0,healthcare,checked,we,0,,0,0.997999,0.002001,0.002001
+0,healthcare,checked,we,0,,1,0.0,1.0,0.0
+0,healthcare,checked,we,0,0,0,0.0,1.0,1.0
+0,healthcare,checked,we,0,0,1,0.0,1.0,0.0
+0,healthcare,checked,we,0,1,0,0.0,1.0,1.0
+0,healthcare,checked,we,0,1,1,0.0,1.0,0.0
+0,healthcare,checked,we,0,2,0,0.0,1.0,1.0
+0,healthcare,checked,we,0,2,1,1e-06,0.999999,1e-06
+0,healthcare,checked,we,0,3,0,0.0,1.0,1.0
+0,healthcare,checked,we,0,3,1,0.819179,0.180821,0.819179
+0,healthcare,checked,we,0,4,0,0.0,1.0,1.0
+0,healthcare,checked,we,0,4,1,0.999937,6.3e-05,0.999937
+0,healthcare,checked,we,2,0,0,1.0,0.0,0.0
+0,healthcare,checked,we,2,0,1,0.0,1.0,0.0
+0,healthcare,checked,we,2,1,0,0.999997,3e-06,3e-06
+0,healthcare,checked,we,2,1,1,0.0,1.0,0.0
+0,healthcare,checked,we,2,2,0,0.999989,1.1e-05,1.1e-05
+0,healthcare,checked,we,2,2,1,0.0,1.0,0.0
+0,healthcare,checked,rule,0,,0,0.338604,0.661396,0.661396
+0,healthcare,checked,rule,0,,1,0.99983,0.00017,0.99983
+0,healthcare,checked,rule,0,0,0,1e-06,0.999999,0.999999
+0,healthcare,checked,rule,0,0,1,6e-06,0.999993,6e-06
+0,healthcare,checked,rule,0,1,0,2e-06,0.999998,0.999998
+0,healthcare,checked,rule,0,1,1,2.8e-05,0.999972,2.8e-05
+0,healthcare,checked,rule,0,2,0,2e-06,0.999998,0.999998
+0,healthcare,checked,rule,0,2,1,0.000306,0.999694,0.000306
+0,healthcare,checked,rule,0,3,0,1e-06,0.999999,0.999999
+0,healthcare,checked,rule,0,3,1,0.999973,2.7e-05,0.999973
+0,healthcare,checked,rule,0,4,0,0.0,1.0,1.0
+0,healthcare,checked,rule,0,4,1,1.0,0.0,1.0
+0,healthcare,checked,rule,2,0,0,0.999999,1e-06,1e-06
+0,healthcare,checked,rule,2,0,1,0.0,1.0,0.0
+0,healthcare,checked,rule,2,1,0,0.999996,4e-06,4e-06
+0,healthcare,checked,rule,2,1,1,0.0,1.0,0.0
+0,healthcare,checked,rule,2,2,0,0.999993,7e-06,7e-06
+0,healthcare,checked,rule,2,2,1,0.0,1.0,0.0
+0,healthcare,claimed,none,0,,0,1.0,0.0,0.0
+0,healthcare,claimed,none,0,,1,0.0,1.0,0.0
+0,healthcare,claimed,none,0,0,0,3.5e-05,0.999965,0.999965
+0,healthcare,claimed,none,0,0,1,5e-06,0.999995,5e-06
+0,healthcare,claimed,none,0,1,0,2.4e-05,0.999976,0.999976
+0,healthcare,claimed,none,0,1,1,1.3e-05,0.999987,1.3e-05
+0,healthcare,claimed,none,0,2,0,3e-06,0.999997,0.999997
+0,healthcare,claimed,none,0,2,1,1e-05,0.99999,1e-05
+0,healthcare,claimed,none,0,3,0,1e-06,0.999999,0.999999
+0,healthcare,claimed,none,0,3,1,0.000199,0.999801,0.000199
+0,healthcare,claimed,none,0,4,0,0.00016,0.99984,0.99984
+0,healthcare,claimed,none,0,4,1,0.000209,0.999791,0.000209
+0,healthcare,claimed,none,2,2,0,1e-06,0.999999,0.999999
+0,healthcare,claimed,none,2,2,1,1.0,0.0,1.0
+0,healthcare,claimed,none,2,3,0,1e-06,0.999999,0.999999
+0,healthcare,claimed,none,2,3,1,1.0,0.0,1.0
+0,healthcare,claimed,none,2,4,0,5e-06,0.999995,0.999995
+0,healthcare,claimed,none,2,4,1,1.0,0.0,1.0
+0,healthcare,claimed,we,0,,0,0.999904,9.6e-05,9.6e-05
+0,healthcare,claimed,we,0,,1,0.0,1.0,0.0
+0,healthcare,claimed,we,0,0,0,2e-06,0.999998,0.999998
+0,healthcare,claimed,we,0,0,1,0.0,1.0,0.0
+0,healthcare,claimed,we,0,1,0,0.0,1.0,1.0
+0,healthcare,claimed,we,0,1,1,0.0,1.0,0.0
+0,healthcare,claimed,we,0,2,0,1e-06,0.999999,0.999999
+0,healthcare,claimed,we,0,2,1,1e-06,0.999999,1e-06
+0,healthcare,claimed,we,0,3,0,0.0,1.0,1.0
+0,healthcare,claimed,we,0,3,1,2.4e-05,0.999976,2.4e-05
+0,healthcare,claimed,we,0,4,0,0.0,1.0,1.0
+0,healthcare,claimed,we,0,4,1,0.310102,0.689898,0.310102
+0,healthcare,claimed,we,2,2,0,0.0,1.0,1.0
+0,healthcare,claimed,we,2,2,1,0.999629,0.000371,0.999629
+0,healthcare,claimed,we,2,3,0,0.0,1.0,1.0
+0,healthcare,claimed,we,2,3,1,0.999978,2.2e-05,0.999978
+0,healthcare,claimed,we,2,4,0,0.0,1.0,1.0
+0,healthcare,claimed,we,2,4,1,0.999995,5e-06,0.999995
+0,healthcare,claimed,rule,0,,0,1.0,0.0,0.0
+0,healthcare,claimed,rule,0,,1,0.0,1.0,0.0
+0,healthcare,claimed,rule,0,0,0,0.773505,0.226495,0.226495
+0,healthcare,claimed,rule,0,0,1,2e-06,0.999998,2e-06
+0,healthcare,claimed,rule,0,1,0,0.999714,0.000286,0.000286
+0,healthcare,claimed,rule,0,1,1,2e-06,0.999998,2e-06
+0,healthcare,claimed,rule,0,2,0,0.972427,0.027573,0.027573
+0,healthcare,claimed,rule,0,2,1,7e-06,0.999993,7e-06
+0,healthcare,claimed,rule,0,3,0,0.176532,0.823468,0.823468
+0,healthcare,claimed,rule,0,3,1,1e-05,0.99999,1e-05
+0,healthcare,claimed,rule,0,4,0,1e-06,0.999999,0.999999
+0,healthcare,claimed,rule,0,4,1,1.0,0.0,1.0
+0,healthcare,claimed,rule,2,2,0,2e-06,0.999998,0.999998
+0,healthcare,claimed,rule,2,2,1,0.999992,8e-06,0.999992
+0,healthcare,claimed,rule,2,3,0,1e-06,0.999999,0.999999
+0,healthcare,claimed,rule,2,3,1,0.999999,1e-06,0.999999
+0,healthcare,claimed,rule,2,4,0,1e-06,0.999999,0.999999
+0,healthcare,claimed,rule,2,4,1,1.0,0.0,1.0
+0,healthcare,odd,none,0,,0,1.0,0.0,0.0
+0,healthcare,odd,none,0,,1,0.0,1.0,0.0
+0,healthcare,odd,none,0,0,0,0.00012,0.99988,0.99988
+0,healthcare,odd,none,0,0,1,5e-06,0.999995,5e-06
+0,healthcare,odd,none,0,1,0,8e-06,0.999992,0.999992
+0,healthcare,odd,none,0,1,1,1.4e-05,0.999986,1.4e-05
+0,healthcare,odd,none,0,2,0,1.3e-05,0.999987,0.999987
+0,healthcare,odd,none,0,2,1,0.000136,0.999864,0.000136
+0,healthcare,odd,none,0,3,0,5e-06,0.999995,0.999995
+0,healthcare,odd,none,0,3,1,0.000992,0.999008,0.000992
+0,healthcare,odd,none,0,4,0,2.8e-05,0.999972,0.999972
+0,healthcare,odd,none,0,4,1,0.039206,0.960794,0.039206
+0,healthcare,odd,none,2,2,0,1e-06,0.999999,0.999999
+0,healthcare,odd,none,2,2,1,1.0,0.0,1.0
+0,healthcare,odd,none,2,3,0,0.0,1.0,1.0
+0,healthcare,odd,none,2,3,1,1.0,0.0,1.0
+0,healthcare,odd,none,2,4,0,2e-06,0.999998,0.999998
+0,healthcare,odd,none,2,4,1,1.0,0.0,1.0
+0,healthcare,odd,we,0,,0,0.999996,4e-06,4e-06
+0,healthcare,odd,we,0,,1,0.0,1.0,0.0
+0,healthcare,odd,we,0,0,0,0.000113,0.999887,0.999887
+0,healthcare,odd,we,0,0,1,0.0,1.0,0.0
+0,healthcare,odd,we,0,1,0,0.0,1.0,1.0
+0,healthcare,odd,we,0,1,1,0.0,1.0,0.0
+0,healthcare,odd,we,0,2,0,0.0,1.0,1.0
+0,healthcare,odd,we,0,2,1,1e-06,0.999999,1e-06
+0,healthcare,odd,we,0,3,0,0.0,1.0,1.0
+0,healthcare,odd,we,0,3,1,0.008056,0.991944,0.008056
+0,healthcare,odd,we,0,4,0,0.0,1.0,1.0
+0,healthcare,odd,we,0,4,1,0.985303,0.014697,0.985303
+0,healthcare,odd,we,2,2,0,0.0,1.0,1.0
+0,healthcare,odd,we,2,2,1,0.999998,2e-06,0.999998
+0,healthcare,odd,we,2,3,0,0.0,1.0,1.0
+0,healthcare,odd,we,2,3,1,1.0,0.0,1.0
+0,healthcare,odd,we,2,4,0,1e-06,0.999999,0.999999
+0,healthcare,odd,we,2,4,1,1.0,0.0,1.0
+0,healthcare,odd,rule,0,,0,0.999991,9e-06,9e-06
+0,healthcare,odd,rule,0,,1,6e-06,0.999994,6e-06
+0,healthcare,odd,rule,0,0,0,0.421059,0.578941,0.578941
+0,healthcare,odd,rule,0,0,1,8e-06,0.999991,8e-06
+0,healthcare,odd,rule,0,1,0,0.025145,0.974855,0.974855
+0,healthcare,odd,rule,0,1,1,1e-05,0.99999,1e-05
+0,healthcare,odd,rule,0,2,0,0.005519,0.994481,0.994481
+0,healthcare,odd,rule,0,2,1,4.1e-05,0.999959,4.1e-05
+0,healthcare,odd,rule,0,3,0,1.8e-05,0.999982,0.999982
+0,healthcare,odd,rule,0,3,1,0.000513,0.999487,0.000513
+0,healthcare,odd,rule,0,4,0,9e-06,0.999991,0.999991
+0,healthcare,odd,rule,0,4,1,1.0,0.0,1.0
+0,healthcare,odd,rule,2,2,0,4e-06,0.999996,0.999996
+0,healthcare,odd,rule,2,2,1,0.999994,6e-06,0.999994
+0,healthcare,odd,rule,2,3,0,1e-06,0.999999,0.999999
+0,healthcare,odd,rule,2,3,1,0.999999,1e-06,0.999999
+0,healthcare,odd,rule,2,4,0,2e-06,0.999997,0.999998
+0,healthcare,odd,rule,2,4,1,1.0,0.0,1.0
+1,payroll,checked,none,0,,0,0.943145,0.056855,0.056855
+1,payroll,checked,none,0,,1,2e-06,0.999998,2e-06
+1,payroll,checked,none,0,0,0,0.944901,0.055099,0.055099
+1,payroll,checked,none,0,0,1,2.8e-05,0.999971,2.8e-05
+1,payroll,checked,none,0,1,0,1.3e-05,0.999987,0.999987
+1,payroll,checked,none,0,1,1,2.4e-05,0.999976,2.4e-05
+1,payroll,checked,none,0,2,0,1.8e-05,0.999982,0.999982
+1,payroll,checked,none,0,2,1,0.000172,0.999828,0.000172
+1,payroll,checked,none,0,3,0,6e-06,0.999994,0.999994
+1,payroll,checked,none,0,3,1,0.021293,0.978707,0.021293
+1,payroll,checked,none,0,4,0,9e-05,0.99991,0.99991
+1,payroll,checked,none,0,4,1,0.77272,0.22728,0.77272
+1,payroll,checked,none,2,0,0,1.0,0.0,0.0
+1,payroll,checked,none,2,0,1,0.0,1.0,0.0
+1,payroll,checked,none,2,1,0,1.0,0.0,0.0
+1,payroll,checked,none,2,1,1,0.0,1.0,0.0
+1,payroll,checked,none,2,2,0,1.0,0.0,0.0
+1,payroll,checked,none,2,2,1,0.0,1.0,0.0
+1,payroll,checked,we,0,,0,0.999847,0.000153,0.000153
+1,payroll,checked,we,0,,1,0.0,1.0,0.0
+1,payroll,checked,we,0,0,0,0.300191,0.699809,0.699809
+1,payroll,checked,we,0,0,1,0.0,1.0,0.0
+1,payroll,checked,we,0,1,0,0.0,1.0,1.0
+1,payroll,checked,we,0,1,1,0.0,1.0,0.0
+1,payroll,checked,we,0,2,0,0.0,1.0,1.0
+1,payroll,checked,we,0,2,1,0.0,1.0,0.0
+1,payroll,checked,we,0,3,0,0.0,1.0,1.0
+1,payroll,checked,we,0,3,1,0.0,1.0,0.0
+1,payroll,checked,we,0,4,0,0.0,1.0,1.0
+1,payroll,checked,we,0,4,1,0.0,1.0,0.0
+1,payroll,checked,we,2,0,0,1.0,0.0,0.0
+1,payroll,checked,we,2,0,1,0.0,1.0,0.0
+1,payroll,checked,we,2,1,0,1.0,0.0,0.0
+1,payroll,checked,we,2,1,1,0.0,1.0,0.0
+1,payroll,checked,we,2,2,0,1.0,0.0,0.0
+1,payroll,checked,we,2,2,1,0.0,1.0,0.0
+1,payroll,checked,rule,0,,0,0.9999,0.0001,0.0001
+1,payroll,checked,rule,0,,1,2.2e-05,0.999978,2.2e-05
+1,payroll,checked,rule,0,0,0,1e-06,0.999999,0.999999
+1,payroll,checked,rule,0,0,1,2e-06,0.999998,2e-06
+1,payroll,checked,rule,0,1,0,1e-06,0.999999,0.999999
+1,payroll,checked,rule,0,1,1,5e-06,0.999994,5e-06
+1,payroll,checked,rule,0,2,0,0.0,1.0,1.0
+1,payroll,checked,rule,0,2,1,1.2e-05,0.999987,1.2e-05
+1,payroll,checked,rule,0,3,0,0.0,1.0,1.0
+1,payroll,checked,rule,0,3,1,0.999878,0.000122,0.999878
+1,payroll,checked,rule,0,4,0,0.0,1.0,1.0
+1,payroll,checked,rule,0,4,1,1.0,0.0,1.0
+1,payroll,checked,rule,2,0,0,1.0,0.0,0.0
+1,payroll,checked,rule,2,0,1,0.0,1.0,0.0
+1,payroll,checked,rule,2,1,0,0.999997,3e-06,3e-06
+1,payroll,checked,rule,2,1,1,0.0,1.0,0.0
+1,payroll,checked,rule,2,2,0,0.999998,2e-06,2e-06
+1,payroll,checked,rule,2,2,1,0.0,1.0,0.0
+1,payroll,claimed,none,0,,0,1.0,0.0,0.0
+1,payroll,claimed,none,0,,1,0.0,1.0,0.0
+1,payroll,claimed,none,0,0,0,0.95871,0.04129,0.04129
+1,payroll,claimed,none,0,0,1,1e-06,0.999999,1e-06
+1,payroll,claimed,none,0,1,0,0.993153,0.006847,0.006847
+1,payroll,claimed,none,0,1,1,1e-06,0.999999,1e-06
+1,payroll,claimed,none,0,2,0,0.038658,0.961342,0.961342
+1,payroll,claimed,none,0,2,1,2e-06,0.999998,2e-06
+1,payroll,claimed,none,0,3,0,0.000174,0.999826,0.999826
+1,payroll,claimed,none,0,3,1,4e-06,0.999996,4e-06
+1,payroll,claimed,none,0,4,0,0.999776,0.000224,0.000224
+1,payroll,claimed,none,0,4,1,1.9e-05,0.999981,1.9e-05
+1,payroll,claimed,none,2,2,0,0.0,1.0,1.0
+1,payroll,claimed,none,2,2,1,1.0,0.0,1.0
+1,payroll,claimed,none,2,3,0,0.0,1.0,1.0
+1,payroll,claimed,none,2,3,1,1.0,0.0,1.0
+1,payroll,claimed,none,2,4,0,1e-06,0.999999,0.999999
+1,payroll,claimed,none,2,4,1,1.0,0.0,1.0
+1,payroll,claimed,we,0,,0,0.999996,4e-06,4e-06
+1,payroll,claimed,we,0,,1,0.0,1.0,0.0
+1,payroll,claimed,we,0,0,0,0.636737,0.363263,0.363263
+1,payroll,claimed,we,0,0,1,0.0,1.0,0.0
+1,payroll,claimed,we,0,1,0,0.012434,0.987566,0.987566
+1,payroll,claimed,we,0,1,1,0.0,1.0,0.0
+1,payroll,claimed,we,0,2,0,2e-06,0.999998,0.999998
+1,payroll,claimed,we,0,2,1,0.0,1.0,0.0
+1,payroll,claimed,we,0,3,0,0.0,1.0,1.0
+1,payroll,claimed,we,0,3,1,0.0,1.0,0.0
+1,payroll,claimed,we,0,4,0,0.0,1.0,1.0
+1,payroll,claimed,we,0,4,1,1e-06,0.999999,1e-06
+1,payroll,claimed,we,2,2,0,0.0,1.0,1.0
+1,payroll,claimed,we,2,2,1,0.022588,0.977412,0.022588
+1,payroll,claimed,we,2,3,0,0.0,1.0,1.0
+1,payroll,claimed,we,2,3,1,0.998029,0.001971,0.998029
+1,payroll,claimed,we,2,4,0,0.0,1.0,1.0
+1,payroll,claimed,we,2,4,1,0.999991,9e-06,0.999991
+1,payroll,claimed,rule,0,,0,1.0,0.0,0.0
+1,payroll,claimed,rule,0,,1,0.0,1.0,0.0
+1,payroll,claimed,rule,0,0,0,0.999638,0.000362,0.000362
+1,payroll,claimed,rule,0,0,1,0.0,1.0,0.0
+1,payroll,claimed,rule,0,1,0,0.999903,9.7e-05,9.7e-05
+1,payroll,claimed,rule,0,1,1,1e-06,0.999999,1e-06
+1,payroll,claimed,rule,0,2,0,0.999472,0.000528,0.000528
+1,payroll,claimed,rule,0,2,1,1e-06,0.999999,1e-06
+1,payroll,claimed,rule,0,3,0,0.996582,0.003418,0.003418
+1,payroll,claimed,rule,0,3,1,7e-06,0.999993,7e-06
+1,payroll,claimed,rule,0,4,0,0.0,1.0,1.0
+1,payroll,claimed,rule,0,4,1,1.0,0.0,1.0
+1,payroll,claimed,rule,2,2,0,0.0,1.0,1.0
+1,payroll,claimed,rule,2,2,1,0.999999,1e-06,0.999999
+1,payroll,claimed,rule,2,3,0,0.0,1.0,1.0
+1,payroll,claimed,rule,2,3,1,1.0,0.0,1.0
+1,payroll,claimed,rule,2,4,0,0.0,1.0,1.0
+1,payroll,claimed,rule,2,4,1,1.0,0.0,1.0
+1,payroll,odd,none,0,,0,1.0,0.0,0.0
+1,payroll,odd,none,0,,1,0.0,1.0,0.0
+1,payroll,odd,none,0,0,0,0.999084,0.000916,0.000916
+1,payroll,odd,none,0,0,1,1e-06,0.999999,1e-06
+1,payroll,odd,none,0,1,0,0.990346,0.009654,0.009654
+1,payroll,odd,none,0,1,1,1e-06,0.999999,1e-06
+1,payroll,odd,none,0,2,0,0.922899,0.077101,0.077101
+1,payroll,odd,none,0,2,1,1e-06,0.999999,1e-06
+1,payroll,odd,none,0,3,0,0.901924,0.098076,0.098076
+1,payroll,odd,none,0,3,1,2e-06,0.999998,2e-06
+1,payroll,odd,none,0,4,0,0.999243,0.000757,0.000757
+1,payroll,odd,none,0,4,1,3e-06,0.999997,3e-06
+1,payroll,odd,none,2,2,0,0.0,1.0,1.0
+1,payroll,odd,none,2,2,1,1.0,0.0,1.0
+1,payroll,odd,none,2,3,0,0.0,1.0,1.0
+1,payroll,odd,none,2,3,1,1.0,0.0,1.0
+1,payroll,odd,none,2,4,0,0.0,1.0,1.0
+1,payroll,odd,none,2,4,1,1.0,0.0,1.0
+1,payroll,odd,we,0,,0,1.0,0.0,0.0
+1,payroll,odd,we,0,,1,0.0,1.0,0.0
+1,payroll,odd,we,0,0,0,0.985806,0.014194,0.014194
+1,payroll,odd,we,0,0,1,0.0,1.0,0.0
+1,payroll,odd,we,0,1,0,0.003248,0.996752,0.996752
+1,payroll,odd,we,0,1,1,0.0,1.0,0.0
+1,payroll,odd,we,0,2,0,2e-06,0.999998,0.999998
+1,payroll,odd,we,0,2,1,0.0,1.0,0.0
+1,payroll,odd,we,0,3,0,0.0,1.0,1.0
+1,payroll,odd,we,0,3,1,0.0,1.0,0.0
+1,payroll,odd,we,0,4,0,1e-06,0.999999,0.999999
+1,payroll,odd,we,0,4,1,1e-06,0.999999,1e-06
+1,payroll,odd,we,2,2,0,0.0,1.0,1.0
+1,payroll,odd,we,2,2,1,0.999999,1e-06,0.999999
+1,payroll,odd,we,2,3,0,0.0,1.0,1.0
+1,payroll,odd,we,2,3,1,0.999999,1e-06,0.999999
+1,payroll,odd,we,2,4,0,0.0,1.0,1.0
+1,payroll,odd,we,2,4,1,1.0,0.0,1.0
+1,payroll,odd,rule,0,,0,0.999999,1e-06,1e-06
+1,payroll,odd,rule,0,,1,2e-06,0.999998,2e-06
+1,payroll,odd,rule,0,0,0,0.999878,0.000122,0.000122
+1,payroll,odd,rule,0,0,1,2e-06,0.999998,2e-06
+1,payroll,odd,rule,0,1,0,0.999583,0.000417,0.000417
+1,payroll,odd,rule,0,1,1,4e-06,0.999996,4e-06
+1,payroll,odd,rule,0,2,0,0.999405,0.000595,0.000595
+1,payroll,odd,rule,0,2,1,1.1e-05,0.999989,1.1e-05
+1,payroll,odd,rule,0,3,0,0.99195,0.00805,0.00805
+1,payroll,odd,rule,0,3,1,6e-05,0.99994,6e-05
+1,payroll,odd,rule,0,4,0,1e-06,0.999999,0.999999
+1,payroll,odd,rule,0,4,1,1.0,0.0,1.0
+1,payroll,odd,rule,2,2,0,0.0,1.0,1.0
+1,payroll,odd,rule,2,2,1,1.0,0.0,1.0
+1,payroll,odd,rule,2,3,0,0.0,1.0,1.0
+1,payroll,odd,rule,2,3,1,1.0,0.0,1.0
+1,payroll,odd,rule,2,4,0,0.0,1.0,1.0
+1,payroll,odd,rule,2,4,1,1.0,0.0,1.0
+2,crypto wallet,checked,none,0,,0,0.929228,0.070772,0.070772
+2,crypto wallet,checked,none,0,,1,0.0,1.0,0.0
+2,crypto wallet,checked,none,0,0,0,0.893801,0.106199,0.106199
+2,crypto wallet,checked,none,0,0,1,1.5e-05,0.999985,1.5e-05
+2,crypto wallet,checked,none,0,1,0,0.442843,0.557157,0.557157
+2,crypto wallet,checked,none,0,1,1,2.4e-05,0.999975,2.4e-05
+2,crypto wallet,checked,none,0,2,0,0.668567,0.331433,0.331433
+2,crypto wallet,checked,none,0,2,1,0.000121,0.999879,0.000121
+2,crypto wallet,checked,none,0,3,0,5.3e-05,0.999947,0.999947
+2,crypto wallet,checked,none,0,3,1,0.044596,0.955404,0.044596
+2,crypto wallet,checked,none,0,4,0,0.075813,0.924187,0.924187
+2,crypto wallet,checked,none,0,4,1,0.980767,0.019233,0.980767
+2,crypto wallet,checked,none,2,0,0,1.0,0.0,0.0
+2,crypto wallet,checked,none,2,0,1,0.0,1.0,0.0
+2,crypto wallet,checked,none,2,1,0,1.0,0.0,0.0
+2,crypto wallet,checked,none,2,1,1,0.0,1.0,0.0
+2,crypto wallet,checked,none,2,2,0,1.0,0.0,0.0
+2,crypto wallet,checked,none,2,2,1,0.0,1.0,0.0
+2,crypto wallet,checked,we,0,,0,0.999873,0.000127,0.000127
+2,crypto wallet,checked,we,0,,1,0.0,1.0,0.0
+2,crypto wallet,checked,we,0,0,0,0.993673,0.006327,0.006327
+2,crypto wallet,checked,we,0,0,1,0.0,1.0,0.0
+2,crypto wallet,checked,we,0,1,0,0.000277,0.999723,0.999723
+2,crypto wallet,checked,we,0,1,1,0.0,1.0,0.0
+2,crypto wallet,checked,we,0,2,0,5e-06,0.999995,0.999995
+2,crypto wallet,checked,we,0,2,1,0.0,1.0,0.0
+2,crypto wallet,checked,we,0,3,0,0.0,1.0,1.0
+2,crypto wallet,checked,we,0,3,1,0.0,1.0,0.0
+2,crypto wallet,checked,we,0,4,0,0.0,1.0,1.0
+2,crypto wallet,checked,we,0,4,1,0.0,1.0,0.0
+2,crypto wallet,checked,we,2,0,0,1.0,0.0,0.0
+2,crypto wallet,checked,we,2,0,1,0.0,1.0,0.0
+2,crypto wallet,checked,we,2,1,0,1.0,0.0,0.0
+2,crypto wallet,checked,we,2,1,1,0.0,1.0,0.0
+2,crypto wallet,checked,we,2,2,0,1.0,0.0,0.0
+2,crypto wallet,checked,we,2,2,1,0.0,1.0,0.0
+2,crypto wallet,checked,rule,0,,0,0.999648,0.000352,0.000352
+2,crypto wallet,checked,rule,0,,1,0.0,1.0,0.0
+2,crypto wallet,checked,rule,0,0,0,0.999133,0.000867,0.000867
+2,crypto wallet,checked,rule,0,0,1,0.0,1.0,0.0
+2,crypto wallet,checked,rule,0,1,0,0.95341,0.04659,0.04659
+2,crypto wallet,checked,rule,0,1,1,1e-06,0.999999,1e-06
+2,crypto wallet,checked,rule,0,2,0,0.01222,0.98778,0.98778
+2,crypto wallet,checked,rule,0,2,1,0.0,1.0,0.0
+2,crypto wallet,checked,rule,0,3,0,2.1e-05,0.999979,0.999979
+2,crypto wallet,checked,rule,0,3,1,5e-06,0.999995,5e-06
+2,crypto wallet,checked,rule,0,4,0,0.0,1.0,1.0
+2,crypto wallet,checked,rule,0,4,1,1.0,0.0,1.0
+2,crypto wallet,checked,rule,2,0,0,1.0,0.0,0.0
+2,crypto wallet,checked,rule,2,0,1,0.0,1.0,0.0
+2,crypto wallet,checked,rule,2,1,0,0.999999,1e-06,1e-06
+2,crypto wallet,checked,rule,2,1,1,0.0,1.0,0.0
+2,crypto wallet,checked,rule,2,2,0,0.999999,1e-06,1e-06
+2,crypto wallet,checked,rule,2,2,1,0.0,1.0,0.0
+2,crypto wallet,claimed,none,0,,0,1.0,0.0,0.0
+2,crypto wallet,claimed,none,0,,1,0.0,1.0,0.0
+2,crypto wallet,claimed,none,0,0,0,0.995506,0.004494,0.004494
+2,crypto wallet,claimed,none,0,0,1,1e-06,0.999999,1e-06
+2,crypto wallet,claimed,none,0,1,0,0.996021,0.003979,0.003979
+2,crypto wallet,claimed,none,0,1,1,0.0,1.0,0.0
+2,crypto wallet,claimed,none,0,2,0,0.975529,0.024471,0.024471
+2,crypto wallet,claimed,none,0,2,1,0.0,1.0,0.0
+2,crypto wallet,claimed,none,0,3,0,0.028993,0.971007,0.971007
+2,crypto wallet,claimed,none,0,3,1,2e-06,0.999998,2e-06
+2,crypto wallet,claimed,none,0,4,0,0.979494,0.020506,0.020506
+2,crypto wallet,claimed,none,0,4,1,5e-06,0.999995,5e-06
+2,crypto wallet,claimed,none,2,2,0,2e-06,0.999998,0.999998
+2,crypto wallet,claimed,none,2,2,1,0.999995,5e-06,0.999995
+2,crypto wallet,claimed,none,2,3,0,0.0,1.0,1.0
+2,crypto wallet,claimed,none,2,3,1,1.0,0.0,1.0
+2,crypto wallet,claimed,none,2,4,0,0.084046,0.915954,0.915954
+2,crypto wallet,claimed,none,2,4,1,0.999999,1e-06,0.999999
+2,crypto wallet,claimed,we,0,,0,0.999979,2.1e-05,2.1e-05
+2,crypto wallet,claimed,we,0,,1,0.0,1.0,0.0
+2,crypto wallet,claimed,we,0,0,0,0.999775,0.000225,0.000225
+2,crypto wallet,claimed,we,0,0,1,0.0,1.0,0.0
+2,crypto wallet,claimed,we,0,1,0,0.940476,0.059524,0.059524
+2,crypto wallet,claimed,we,0,1,1,0.0,1.0,0.0
+2,crypto wallet,claimed,we,0,2,0,0.36865,0.63135,0.63135
+2,crypto wallet,claimed,we,0,2,1,0.0,1.0,0.0
+2,crypto wallet,claimed,we,0,3,0,0.002396,0.997604,0.997604
+2,crypto wallet,claimed,we,0,3,1,0.0,1.0,0.0
+2,crypto wallet,claimed,we,0,4,0,1e-06,0.999999,0.999999
+2,crypto wallet,claimed,we,0,4,1,0.0,1.0,0.0
+2,crypto wallet,claimed,we,2,2,0,6e-06,0.999994,0.999994
+2,crypto wallet,claimed,we,2,2,1,0.029816,0.970184,0.029816
+2,crypto wallet,claimed,we,2,3,0,1.3e-05,0.999987,0.999987
+2,crypto wallet,claimed,we,2,3,1,0.762938,0.237062,0.762938
+2,crypto wallet,claimed,we,2,4,0,1e-06,0.999999,0.999999
+2,crypto wallet,claimed,we,2,4,1,0.999964,3.6e-05,0.999964
+2,crypto wallet,claimed,rule,0,,0,1.0,0.0,0.0
+2,crypto wallet,claimed,rule,0,,1,0.0,1.0,0.0
+2,crypto wallet,claimed,rule,0,0,0,0.99999,1e-05,1e-05
+2,crypto wallet,claimed,rule,0,0,1,0.0,1.0,0.0
+2,crypto wallet,claimed,rule,0,1,0,0.999987,1.3e-05,1.3e-05
+2,crypto wallet,claimed,rule,0,1,1,0.0,1.0,0.0
+2,crypto wallet,claimed,rule,0,2,0,0.999956,4.4e-05,4.4e-05
+2,crypto wallet,claimed,rule,0,2,1,0.0,1.0,0.0
+2,crypto wallet,claimed,rule,0,3,0,0.999939,6.1e-05,6.1e-05
+2,crypto wallet,claimed,rule,0,3,1,0.0,1.0,0.0
+2,crypto wallet,claimed,rule,0,4,0,0.536562,0.463438,0.463438
+2,crypto wallet,claimed,rule,0,4,1,0.999999,1e-06,0.999999
+2,crypto wallet,claimed,rule,2,2,0,0.0,1.0,1.0
+2,crypto wallet,claimed,rule,2,2,1,0.999923,7.7e-05,0.999923
+2,crypto wallet,claimed,rule,2,3,0,0.00023,0.99977,0.99977
+2,crypto wallet,claimed,rule,2,3,1,0.999997,3e-06,0.999997
+2,crypto wallet,claimed,rule,2,4,0,6e-06,0.999994,0.999994
+2,crypto wallet,claimed,rule,2,4,1,1.0,0.0,1.0
+2,crypto wallet,odd,none,0,,0,1.0,0.0,0.0
+2,crypto wallet,odd,none,0,,1,0.0,1.0,0.0
+2,crypto wallet,odd,none,0,0,0,0.995372,0.004628,0.004628
+2,crypto wallet,odd,none,0,0,1,1e-06,0.999999,1e-06
+2,crypto wallet,odd,none,0,1,0,0.990636,0.009364,0.009364
+2,crypto wallet,odd,none,0,1,1,0.0,1.0,0.0
+2,crypto wallet,odd,none,0,2,0,0.971246,0.028754,0.028754
+2,crypto wallet,odd,none,0,2,1,2e-06,0.999997,2e-06
+2,crypto wallet,odd,none,0,3,0,0.08088,0.91912,0.91912
+2,crypto wallet,odd,none,0,3,1,1.1e-05,0.999989,1.1e-05
+2,crypto wallet,odd,none,0,4,0,0.998599,0.001401,0.001401
+2,crypto wallet,odd,none,0,4,1,3e-06,0.999997,3e-06
+2,crypto wallet,odd,none,2,2,0,1e-06,0.999999,0.999999
+2,crypto wallet,odd,none,2,2,1,1.0,0.0,1.0
+2,crypto wallet,odd,none,2,3,0,1e-06,0.999999,0.999999
+2,crypto wallet,odd,none,2,3,1,1.0,0.0,1.0
+2,crypto wallet,odd,none,2,4,0,2e-06,0.999998,0.999998
+2,crypto wallet,odd,none,2,4,1,1.0,0.0,1.0
+2,crypto wallet,odd,we,0,,0,1.0,0.0,0.0
+2,crypto wallet,odd,we,0,,1,0.0,1.0,0.0
+2,crypto wallet,odd,we,0,0,0,0.998951,0.001049,0.001049
+2,crypto wallet,odd,we,0,0,1,0.0,1.0,0.0
+2,crypto wallet,odd,we,0,1,0,0.986565,0.013435,0.013435
+2,crypto wallet,odd,we,0,1,1,0.0,1.0,0.0
+2,crypto wallet,odd,we,0,2,0,0.992173,0.007827,0.007827
+2,crypto wallet,odd,we,0,2,1,0.0,1.0,0.0
+2,crypto wallet,odd,we,0,3,0,2.2e-05,0.999978,0.999978
+2,crypto wallet,odd,we,0,3,1,0.0,1.0,0.0
+2,crypto wallet,odd,we,0,4,0,0.14262,0.85738,0.85738
+2,crypto wallet,odd,we,0,4,1,0.0,1.0,0.0
+2,crypto wallet,odd,we,2,2,0,2.7e-05,0.999973,0.999973
+2,crypto wallet,odd,we,2,2,1,0.999959,4.1e-05,0.999959
+2,crypto wallet,odd,we,2,3,0,0.0,1.0,1.0
+2,crypto wallet,odd,we,2,3,1,0.999999,1e-06,0.999999
+2,crypto wallet,odd,we,2,4,0,0.0,1.0,1.0
+2,crypto wallet,odd,we,2,4,1,1.0,0.0,1.0
+2,crypto wallet,odd,rule,0,,0,1.0,0.0,0.0
+2,crypto wallet,odd,rule,0,,1,0.0,1.0,0.0
+2,crypto wallet,odd,rule,0,0,0,0.999991,9e-06,9e-06
+2,crypto wallet,odd,rule,0,0,1,0.0,1.0,0.0
+2,crypto wallet,odd,rule,0,1,0,0.999903,9.7e-05,9.7e-05
+2,crypto wallet,odd,rule,0,1,1,0.0,1.0,0.0
+2,crypto wallet,odd,rule,0,2,0,0.998777,0.001223,0.001223
+2,crypto wallet,odd,rule,0,2,1,1e-06,0.999999,1e-06
+2,crypto wallet,odd,rule,0,3,0,0.205318,0.794682,0.794682
+2,crypto wallet,odd,rule,0,3,1,1.4e-05,0.999986,1.4e-05
+2,crypto wallet,odd,rule,0,4,0,0.0,1.0,1.0
+2,crypto wallet,odd,rule,0,4,1,1.0,0.0,1.0
+2,crypto wallet,odd,rule,2,2,0,1e-06,0.999999,0.999999
+2,crypto wallet,odd,rule,2,2,1,0.999996,4e-06,0.999996
+2,crypto wallet,odd,rule,2,3,0,0.0,1.0,1.0
+2,crypto wallet,odd,rule,2,3,1,1.0,0.0,1.0
+2,crypto wallet,odd,rule,2,4,0,0.0,1.0,1.0
+2,crypto wallet,odd,rule,2,4,1,1.0,0.0,1.0
+3,software signing,checked,none,0,,0,0.547146,0.452854,0.452854
+3,software signing,checked,none,0,,1,1e-06,0.999999,1e-06
+3,software signing,checked,none,0,0,0,0.974025,0.025975,0.025975
+3,software signing,checked,none,0,0,1,0.00014,0.99986,0.00014
+3,software signing,checked,none,0,1,0,0.036989,0.963011,0.963011
+3,software signing,checked,none,0,1,1,5.2e-05,0.999948,5.2e-05
+3,software signing,checked,none,0,2,0,0.036234,0.963766,0.963766
+3,software signing,checked,none,0,2,1,0.008628,0.991372,0.008628
+3,software signing,checked,none,0,3,0,7.2e-05,0.999928,0.999928
+3,software signing,checked,none,0,3,1,0.943528,0.056472,0.943528
+3,software signing,checked,none,0,4,0,0.998342,0.001658,0.001658
+3,software signing,checked,none,0,4,1,0.649836,0.350164,0.649836
+3,software signing,checked,none,2,0,0,0.999999,1e-06,1e-06
+3,software signing,checked,none,2,0,1,0.0,1.0,0.0
+3,software signing,checked,none,2,1,0,0.999999,1e-06,1e-06
+3,software signing,checked,none,2,1,1,0.0,1.0,0.0
+3,software signing,checked,none,2,2,0,0.999999,1e-06,1e-06
+3,software signing,checked,none,2,2,1,0.0,1.0,0.0
+3,software signing,checked,we,0,,0,0.999686,0.000314,0.000314
+3,software signing,checked,we,0,,1,0.0,1.0,0.0
+3,software signing,checked,we,0,0,0,0.65513,0.34487,0.34487
+3,software signing,checked,we,0,0,1,0.0,1.0,0.0
+3,software signing,checked,we,0,1,0,0.0,1.0,1.0
+3,software signing,checked,we,0,1,1,0.0,1.0,0.0
+3,software signing,checked,we,0,2,0,0.0,1.0,1.0
+3,software signing,checked,we,0,2,1,1e-06,0.999999,1e-06
+3,software signing,checked,we,0,3,0,0.0,1.0,1.0
+3,software signing,checked,we,0,3,1,0.000188,0.999812,0.000188
+3,software signing,checked,we,0,4,0,0.0,1.0,1.0
+3,software signing,checked,we,0,4,1,0.999738,0.000262,0.999738
+3,software signing,checked,we,2,0,0,1.0,0.0,0.0
+3,software signing,checked,we,2,0,1,0.0,1.0,0.0
+3,software signing,checked,we,2,1,0,1.0,0.0,0.0
+3,software signing,checked,we,2,1,1,0.0,1.0,0.0
+3,software signing,checked,we,2,2,0,1.0,0.0,0.0
+3,software signing,checked,we,2,2,1,0.0,1.0,0.0
+3,software signing,checked,rule,0,,0,0.999922,7.8e-05,7.8e-05
+3,software signing,checked,rule,0,,1,3e-06,0.999997,3e-06
+3,software signing,checked,rule,0,0,0,0.0,1.0,1.0
+3,software signing,checked,rule,0,0,1,6e-06,0.999994,6e-06
+3,software signing,checked,rule,0,1,0,1e-06,0.999999,0.999999
+3,software signing,checked,rule,0,1,1,0.001439,0.998561,0.001439
+3,software signing,checked,rule,0,2,0,1e-06,0.999999,0.999999
+3,software signing,checked,rule,0,2,1,0.379713,0.620287,0.379713
+3,software signing,checked,rule,0,3,0,1e-06,0.999999,0.999999
+3,software signing,checked,rule,0,3,1,0.999979,2.1e-05,0.999979
+3,software signing,checked,rule,0,4,0,0.0,1.0,1.0
+3,software signing,checked,rule,0,4,1,1.0,0.0,1.0
+3,software signing,checked,rule,2,0,0,0.999977,2.3e-05,2.3e-05
+3,software signing,checked,rule,2,0,1,0.0,1.0,0.0
+3,software signing,checked,rule,2,1,0,0.999985,1.5e-05,1.5e-05
+3,software signing,checked,rule,2,1,1,0.0,1.0,0.0
+3,software signing,checked,rule,2,2,0,0.999981,1.9e-05,1.9e-05
+3,software signing,checked,rule,2,2,1,0.0,1.0,0.0
+3,software signing,claimed,none,0,,0,1.0,0.0,0.0
+3,software signing,claimed,none,0,,1,0.0,1.0,0.0
+3,software signing,claimed,none,0,0,0,0.999984,1.6e-05,1.6e-05
+3,software signing,claimed,none,0,0,1,3e-06,0.999997,3e-06
+3,software signing,claimed,none,0,1,0,0.999733,0.000267,0.000267
+3,software signing,claimed,none,0,1,1,1e-06,0.999999,1e-06
+3,software signing,claimed,none,0,2,0,0.999739,0.000261,0.000261
+3,software signing,claimed,none,0,2,1,2e-06,0.999998,2e-06
+3,software signing,claimed,none,0,3,0,0.999239,0.000761,0.000761
+3,software signing,claimed,none,0,3,1,1e-06,0.999999,1e-06
+3,software signing,claimed,none,0,4,0,0.999989,1.1e-05,1.1e-05
+3,software signing,claimed,none,0,4,1,3e-06,0.999997,3e-06
+3,software signing,claimed,none,2,2,0,0.044723,0.955277,0.955277
+3,software signing,claimed,none,2,2,1,0.999999,1e-06,0.999999
+3,software signing,claimed,none,2,3,0,3.3e-05,0.999967,0.999967
+3,software signing,claimed,none,2,3,1,1.0,0.0,1.0
+3,software signing,claimed,none,2,4,0,0.999808,0.000192,0.000192
+3,software signing,claimed,none,2,4,1,1.0,0.0,1.0
+3,software signing,claimed,we,0,,0,0.999999,1e-06,1e-06
+3,software signing,claimed,we,0,,1,0.0,1.0,0.0
+3,software signing,claimed,we,0,0,0,0.314528,0.685472,0.685472
+3,software signing,claimed,we,0,0,1,0.0,1.0,0.0
+3,software signing,claimed,we,0,1,0,0.065463,0.934537,0.934537
+3,software signing,claimed,we,0,1,1,0.0,1.0,0.0
+3,software signing,claimed,we,0,2,0,0.000355,0.999645,0.999645
+3,software signing,claimed,we,0,2,1,0.0,1.0,0.0
+3,software signing,claimed,we,0,3,0,0.0,1.0,1.0
+3,software signing,claimed,we,0,3,1,1e-06,0.999999,1e-06
+3,software signing,claimed,we,0,4,0,0.0,1.0,1.0
+3,software signing,claimed,we,0,4,1,0.004348,0.995652,0.004348
+3,software signing,claimed,we,2,2,0,0.016511,0.983489,0.983489
+3,software signing,claimed,we,2,2,1,0.0,1.0,0.0
+3,software signing,claimed,we,2,3,0,0.052788,0.947212,0.947212
+3,software signing,claimed,we,2,3,1,0.002814,0.997186,0.002814
+3,software signing,claimed,we,2,4,0,3e-06,0.999997,0.999997
+3,software signing,claimed,we,2,4,1,0.999716,0.000284,0.999716
+3,software signing,claimed,rule,0,,0,1.0,0.0,0.0
+3,software signing,claimed,rule,0,,1,0.0,1.0,0.0
+3,software signing,claimed,rule,0,0,0,0.999608,0.000392,0.000392
+3,software signing,claimed,rule,0,0,1,1e-06,0.999999,1e-06
+3,software signing,claimed,rule,0,1,0,0.999883,0.000117,0.000117
+3,software signing,claimed,rule,0,1,1,2e-06,0.999998,2e-06
+3,software signing,claimed,rule,0,2,0,0.996807,0.003193,0.003193
+3,software signing,claimed,rule,0,2,1,6e-06,0.999994,6e-06
+3,software signing,claimed,rule,0,3,0,0.000132,0.999868,0.999868
+3,software signing,claimed,rule,0,3,1,0.000178,0.999822,0.000178
+3,software signing,claimed,rule,0,4,0,0.0,1.0,1.0
+3,software signing,claimed,rule,0,4,1,1.0,0.0,1.0
+3,software signing,claimed,rule,2,2,0,1e-06,0.999999,0.999999
+3,software signing,claimed,rule,2,2,1,0.999999,1e-06,0.999999
+3,software signing,claimed,rule,2,3,0,0.0,1.0,1.0
+3,software signing,claimed,rule,2,3,1,1.0,0.0,1.0
+3,software signing,claimed,rule,2,4,0,1e-06,0.999999,0.999999
+3,software signing,claimed,rule,2,4,1,1.0,0.0,1.0
+3,software signing,odd,none,0,,0,1.0,0.0,0.0
+3,software signing,odd,none,0,,1,0.0,1.0,0.0
+3,software signing,odd,none,0,0,0,0.999105,0.000895,0.000895
+3,software signing,odd,none,0,0,1,2e-06,0.999998,2e-06
+3,software signing,odd,none,0,1,0,0.996802,0.003198,0.003198
+3,software signing,odd,none,0,1,1,3e-06,0.999997,3e-06
+3,software signing,odd,none,0,2,0,0.994328,0.005672,0.005672
+3,software signing,odd,none,0,2,1,5e-06,0.999995,5e-06
+3,software signing,odd,none,0,3,0,0.929555,0.070445,0.070445
+3,software signing,odd,none,0,3,1,1.9e-05,0.999981,1.9e-05
+3,software signing,odd,none,0,4,0,0.999962,3.8e-05,3.8e-05
+3,software signing,odd,none,0,4,1,3.7e-05,0.999963,3.7e-05
+3,software signing,odd,none,2,2,0,2e-06,0.999998,0.999998
+3,software signing,odd,none,2,2,1,1.0,0.0,1.0
+3,software signing,odd,none,2,3,0,1e-06,0.999999,0.999999
+3,software signing,odd,none,2,3,1,1.0,0.0,1.0
+3,software signing,odd,none,2,4,0,7e-06,0.999993,0.999993
+3,software signing,odd,none,2,4,1,1.0,0.0,1.0
+3,software signing,odd,we,0,,0,1.0,0.0,0.0
+3,software signing,odd,we,0,,1,0.0,1.0,0.0
+3,software signing,odd,we,0,0,0,0.654155,0.345845,0.345845
+3,software signing,odd,we,0,0,1,0.0,1.0,0.0
+3,software signing,odd,we,0,1,0,0.038384,0.961616,0.961616
+3,software signing,odd,we,0,1,1,0.0,1.0,0.0
+3,software signing,odd,we,0,2,0,4e-06,0.999996,0.999996
+3,software signing,odd,we,0,2,1,1e-06,0.999999,1e-06
+3,software signing,odd,we,0,3,0,0.0,1.0,1.0
+3,software signing,odd,we,0,3,1,1e-06,0.999999,1e-06
+3,software signing,odd,we,0,4,0,0.0,1.0,1.0
+3,software signing,odd,we,0,4,1,0.999463,0.000537,0.999463
+3,software signing,odd,we,2,2,0,0.000257,0.999743,0.999743
+3,software signing,odd,we,2,2,1,0.999987,1.3e-05,0.999987
+3,software signing,odd,we,2,3,0,0.0,1.0,1.0
+3,software signing,odd,we,2,3,1,0.999999,1e-06,0.999999
+3,software signing,odd,we,2,4,0,0.0,1.0,1.0
+3,software signing,odd,we,2,4,1,1.0,0.0,1.0
+3,software signing,odd,rule,0,,0,0.999999,1e-06,1e-06
+3,software signing,odd,rule,0,,1,0.0,1.0,0.0
+3,software signing,odd,rule,0,0,0,0.9999,0.0001,0.0001
+3,software signing,odd,rule,0,0,1,1e-06,0.999999,1e-06
+3,software signing,odd,rule,0,1,0,0.438603,0.561397,0.561397
+3,software signing,odd,rule,0,1,1,6e-06,0.999994,6e-06
+3,software signing,odd,rule,0,2,0,0.038583,0.961417,0.961417
+3,software signing,odd,rule,0,2,1,3e-06,0.999997,3e-06
+3,software signing,odd,rule,0,3,0,4e-06,0.999996,0.999996
+3,software signing,odd,rule,0,3,1,0.000154,0.999846,0.000154
+3,software signing,odd,rule,0,4,0,1e-06,0.999999,0.999999
+3,software signing,odd,rule,0,4,1,1.0,0.0,1.0
+3,software signing,odd,rule,2,2,0,2e-06,0.999998,0.999998
+3,software signing,odd,rule,2,2,1,0.999999,1e-06,0.999999
+3,software signing,odd,rule,2,3,0,1e-06,0.999999,0.999999
+3,software signing,odd,rule,2,3,1,1.0,0.0,1.0
+3,software signing,odd,rule,2,4,0,0.0,1.0,1.0
+3,software signing,odd,rule,2,4,1,1.0,0.0,1.0
+4,cloud keys,checked,none,0,,0,1e-06,0.999999,0.999999
+4,cloud keys,checked,none,0,,1,0.0,1.0,0.0
+4,cloud keys,checked,none,0,0,0,0.994109,0.005891,0.005891
+4,cloud keys,checked,none,0,0,1,2.5e-05,0.999975,2.5e-05
+4,cloud keys,checked,none,0,1,0,0.003113,0.996887,0.996887
+4,cloud keys,checked,none,0,1,1,1.6e-05,0.999983,1.6e-05
+4,cloud keys,checked,none,0,2,0,0.000164,0.999836,0.999836
+4,cloud keys,checked,none,0,2,1,2.2e-05,0.999978,2.2e-05
+4,cloud keys,checked,none,0,3,0,1.9e-05,0.999981,0.999981
+4,cloud keys,checked,none,0,3,1,0.000126,0.999874,0.000126
+4,cloud keys,checked,none,0,4,0,1.1e-05,0.999989,0.999989
+4,cloud keys,checked,none,0,4,1,0.000516,0.999484,0.000516
+4,cloud keys,checked,none,2,0,0,1.0,0.0,0.0
+4,cloud keys,checked,none,2,0,1,0.0,1.0,0.0
+4,cloud keys,checked,none,2,1,0,1.0,0.0,0.0
+4,cloud keys,checked,none,2,1,1,0.0,1.0,0.0
+4,cloud keys,checked,none,2,2,0,0.999998,2e-06,2e-06
+4,cloud keys,checked,none,2,2,1,0.0,1.0,0.0
+4,cloud keys,checked,we,0,,0,0.999898,0.000102,0.000102
+4,cloud keys,checked,we,0,,1,0.0,1.0,0.0
+4,cloud keys,checked,we,0,0,0,0.998712,0.001288,0.001288
+4,cloud keys,checked,we,0,0,1,0.0,1.0,0.0
+4,cloud keys,checked,we,0,1,0,9e-06,0.999991,0.999991
+4,cloud keys,checked,we,0,1,1,0.0,1.0,0.0
+4,cloud keys,checked,we,0,2,0,0.0,1.0,1.0
+4,cloud keys,checked,we,0,2,1,0.0,1.0,0.0
+4,cloud keys,checked,we,0,3,0,0.0,1.0,1.0
+4,cloud keys,checked,we,0,3,1,0.0,1.0,0.0
+4,cloud keys,checked,we,0,4,0,0.0,1.0,1.0
+4,cloud keys,checked,we,0,4,1,0.901967,0.098033,0.901967
+4,cloud keys,checked,we,2,0,0,1.0,0.0,0.0
+4,cloud keys,checked,we,2,0,1,0.0,1.0,0.0
+4,cloud keys,checked,we,2,1,0,1.0,0.0,0.0
+4,cloud keys,checked,we,2,1,1,0.0,1.0,0.0
+4,cloud keys,checked,we,2,2,0,1.0,0.0,0.0
+4,cloud keys,checked,we,2,2,1,0.0,1.0,0.0
+4,cloud keys,checked,rule,0,,0,0.999999,1e-06,1e-06
+4,cloud keys,checked,rule,0,,1,0.0,1.0,0.0
+4,cloud keys,checked,rule,0,0,0,0.999969,3.1e-05,3.1e-05
+4,cloud keys,checked,rule,0,0,1,1e-06,0.999999,1e-06
+4,cloud keys,checked,rule,0,1,0,0.996623,0.003377,0.003377
+4,cloud keys,checked,rule,0,1,1,3e-06,0.999997,3e-06
+4,cloud keys,checked,rule,0,2,0,0.953909,0.046091,0.046091
+4,cloud keys,checked,rule,0,2,1,2e-06,0.999998,2e-06
+4,cloud keys,checked,rule,0,3,0,0.023698,0.976302,0.976302
+4,cloud keys,checked,rule,0,3,1,5e-06,0.999995,5e-06
+4,cloud keys,checked,rule,0,4,0,0.0,0.999999,1.0
+4,cloud keys,checked,rule,0,4,1,1.0,0.0,1.0
+4,cloud keys,checked,rule,2,0,0,1.0,0.0,0.0
+4,cloud keys,checked,rule,2,0,1,0.0,1.0,0.0
+4,cloud keys,checked,rule,2,1,0,1.0,0.0,0.0
+4,cloud keys,checked,rule,2,1,1,0.0,1.0,0.0
+4,cloud keys,checked,rule,2,2,0,1.0,0.0,0.0
+4,cloud keys,checked,rule,2,2,1,0.0,1.0,0.0
+4,cloud keys,claimed,none,0,,0,1.0,0.0,0.0
+4,cloud keys,claimed,none,0,,1,0.0,1.0,0.0
+4,cloud keys,claimed,none,0,0,0,0.999778,0.000222,0.000222
+4,cloud keys,claimed,none,0,0,1,0.0,1.0,0.0
+4,cloud keys,claimed,none,0,1,0,0.993996,0.006004,0.006004
+4,cloud keys,claimed,none,0,1,1,0.0,1.0,0.0
+4,cloud keys,claimed,none,0,2,0,0.547036,0.452964,0.452964
+4,cloud keys,claimed,none,0,2,1,0.0,1.0,0.0
+4,cloud keys,claimed,none,0,3,0,4e-06,0.999996,0.999996
+4,cloud keys,claimed,none,0,3,1,1e-06,0.999999,1e-06
+4,cloud keys,claimed,none,0,4,0,0.999669,0.000331,0.000331
+4,cloud keys,claimed,none,0,4,1,2e-06,0.999998,2e-06
+4,cloud keys,claimed,none,2,2,0,0.0,1.0,1.0
+4,cloud keys,claimed,none,2,2,1,0.999999,1e-06,0.999999
+4,cloud keys,claimed,none,2,3,0,0.0,1.0,1.0
+4,cloud keys,claimed,none,2,3,1,1.0,0.0,1.0
+4,cloud keys,claimed,none,2,4,0,1.2e-05,0.999988,0.999988
+4,cloud keys,claimed,none,2,4,1,1.0,0.0,1.0
+4,cloud keys,claimed,we,0,,0,1.0,0.0,0.0
+4,cloud keys,claimed,we,0,,1,0.0,1.0,0.0
+4,cloud keys,claimed,we,0,0,0,0.999955,4.5e-05,4.5e-05
+4,cloud keys,claimed,we,0,0,1,0.0,1.0,0.0
+4,cloud keys,claimed,we,0,1,0,0.998986,0.001014,0.001014
+4,cloud keys,claimed,we,0,1,1,0.0,1.0,0.0
+4,cloud keys,claimed,we,0,2,0,0.995648,0.004352,0.004352
+4,cloud keys,claimed,we,0,2,1,0.0,1.0,0.0
+4,cloud keys,claimed,we,0,3,0,0.42425,0.57575,0.57575
+4,cloud keys,claimed,we,0,3,1,0.0,1.0,0.0
+4,cloud keys,claimed,we,0,4,0,4.7e-05,0.999953,0.999953
+4,cloud keys,claimed,we,0,4,1,0.0,1.0,0.0
+4,cloud keys,claimed,we,2,2,0,1.9e-05,0.999981,0.999981
+4,cloud keys,claimed,we,2,2,1,0.93125,0.06875,0.93125
+4,cloud keys,claimed,we,2,3,0,3e-06,0.999997,0.999997
+4,cloud keys,claimed,we,2,3,1,0.994319,0.005681,0.994319
+4,cloud keys,claimed,we,2,4,0,1e-06,0.999999,0.999999
+4,cloud keys,claimed,we,2,4,1,0.999999,1e-06,0.999999
+4,cloud keys,claimed,rule,0,,0,1.0,0.0,0.0
+4,cloud keys,claimed,rule,0,,1,0.0,1.0,0.0
+4,cloud keys,claimed,rule,0,0,0,0.999999,1e-06,1e-06
+4,cloud keys,claimed,rule,0,0,1,3e-06,0.999997,3e-06
+4,cloud keys,claimed,rule,0,1,0,0.999988,1.2e-05,1.2e-05
+4,cloud keys,claimed,rule,0,1,1,2e-06,0.999998,2e-06
+4,cloud keys,claimed,rule,0,2,0,0.999963,3.7e-05,3.7e-05
+4,cloud keys,claimed,rule,0,2,1,4e-06,0.999996,4e-06
+4,cloud keys,claimed,rule,0,3,0,0.999919,8.1e-05,8.1e-05
+4,cloud keys,claimed,rule,0,3,1,5e-06,0.999995,5e-06
+4,cloud keys,claimed,rule,0,4,0,2e-06,0.999998,0.999998
+4,cloud keys,claimed,rule,0,4,1,1.0,0.0,1.0
+4,cloud keys,claimed,rule,2,2,0,5e-06,0.999995,0.999995
+4,cloud keys,claimed,rule,2,2,1,0.999985,1.5e-05,0.999985
+4,cloud keys,claimed,rule,2,3,0,2e-06,0.999998,0.999998
+4,cloud keys,claimed,rule,2,3,1,0.999993,7e-06,0.999993
+4,cloud keys,claimed,rule,2,4,0,1e-06,0.999999,0.999999
+4,cloud keys,claimed,rule,2,4,1,1.0,0.0,1.0
+4,cloud keys,odd,none,0,,0,1.0,0.0,0.0
+4,cloud keys,odd,none,0,,1,0.0,1.0,0.0
+4,cloud keys,odd,none,0,0,0,0.999997,3e-06,3e-06
+4,cloud keys,odd,none,0,0,1,0.0,1.0,0.0
+4,cloud keys,odd,none,0,1,0,0.999953,4.7e-05,4.7e-05
+4,cloud keys,odd,none,0,1,1,0.0,0.999999,0.0
+4,cloud keys,odd,none,0,2,0,0.999957,4.3e-05,4.3e-05
+4,cloud keys,odd,none,0,2,1,1e-06,0.999999,1e-06
+4,cloud keys,odd,none,0,3,0,0.999773,0.000227,0.000227
+4,cloud keys,odd,none,0,3,1,2e-06,0.999998,2e-06
+4,cloud keys,odd,none,0,4,0,0.999986,1.4e-05,1.4e-05
+4,cloud keys,odd,none,0,4,1,3e-06,0.999997,3e-06
+4,cloud keys,odd,none,2,2,0,1e-06,0.999999,0.999999
+4,cloud keys,odd,none,2,2,1,0.999999,1e-06,0.999999
+4,cloud keys,odd,none,2,3,0,0.0,1.0,1.0
+4,cloud keys,odd,none,2,3,1,1.0,0.0,1.0
+4,cloud keys,odd,none,2,4,0,2e-06,0.999998,0.999998
+4,cloud keys,odd,none,2,4,1,1.0,0.0,1.0
+4,cloud keys,odd,we,0,,0,1.0,0.0,0.0
+4,cloud keys,odd,we,0,,1,0.0,1.0,0.0
+4,cloud keys,odd,we,0,0,0,0.999924,7.6e-05,7.6e-05
+4,cloud keys,odd,we,0,0,1,0.0,1.0,0.0
+4,cloud keys,odd,we,0,1,0,0.998975,0.001025,0.001025
+4,cloud keys,odd,we,0,1,1,0.0,1.0,0.0
+4,cloud keys,odd,we,0,2,0,0.991437,0.008563,0.008563
+4,cloud keys,odd,we,0,2,1,0.0,1.0,0.0
+4,cloud keys,odd,we,0,3,0,0.958124,0.041876,0.041876
+4,cloud keys,odd,we,0,3,1,0.0,1.0,0.0
+4,cloud keys,odd,we,0,4,0,0.936728,0.063272,0.063272
+4,cloud keys,odd,we,0,4,1,1e-06,0.999999,1e-06
+4,cloud keys,odd,we,2,2,0,4e-06,0.999996,0.999996
+4,cloud keys,odd,we,2,2,1,0.999944,5.6e-05,0.999944
+4,cloud keys,odd,we,2,3,0,2e-06,0.999998,0.999998
+4,cloud keys,odd,we,2,3,1,0.999989,1.1e-05,0.999989
+4,cloud keys,odd,we,2,4,0,1e-06,0.999999,0.999999
+4,cloud keys,odd,we,2,4,1,1.0,0.0,1.0
+4,cloud keys,odd,rule,0,,0,1.0,0.0,0.0
+4,cloud keys,odd,rule,0,,1,0.0,1.0,0.0
+4,cloud keys,odd,rule,0,0,0,0.999997,3e-06,3e-06
+4,cloud keys,odd,rule,0,0,1,1e-06,0.999999,1e-06
+4,cloud keys,odd,rule,0,1,0,0.999906,9.4e-05,9.4e-05
+4,cloud keys,odd,rule,0,1,1,2e-06,0.999998,2e-06
+4,cloud keys,odd,rule,0,2,0,0.99966,0.00034,0.00034
+4,cloud keys,odd,rule,0,2,1,2e-06,0.999998,2e-06
+4,cloud keys,odd,rule,0,3,0,0.999533,0.000467,0.000467
+4,cloud keys,odd,rule,0,3,1,3e-06,0.999997,3e-06
+4,cloud keys,odd,rule,0,4,0,2.2e-05,0.999978,0.999978
+4,cloud keys,odd,rule,0,4,1,0.999999,1e-06,0.999999
+4,cloud keys,odd,rule,2,2,0,4e-06,0.999996,0.999996
+4,cloud keys,odd,rule,2,2,1,0.999688,0.000312,0.999688
+4,cloud keys,odd,rule,2,3,0,3e-06,0.999997,0.999997
+4,cloud keys,odd,rule,2,3,1,0.999996,4e-06,0.999996
+4,cloud keys,odd,rule,2,4,0,2e-06,0.999998,0.999998
+4,cloud keys,odd,rule,2,4,1,1.0,0.0,1.0
+5,post-quantum migration,checked,none,0,,0,0.421392,0.578608,0.578608
+5,post-quantum migration,checked,none,0,,1,1e-06,0.999999,1e-06
+5,post-quantum migration,checked,none,0,0,0,0.997286,0.002714,0.002714
+5,post-quantum migration,checked,none,0,0,1,2e-05,0.99998,2e-05
+5,post-quantum migration,checked,none,0,1,0,0.987358,0.012642,0.012642
+5,post-quantum migration,checked,none,0,1,1,1.9e-05,0.999981,1.9e-05
+5,post-quantum migration,checked,none,0,2,0,0.937575,0.062425,0.062425
+5,post-quantum migration,checked,none,0,2,1,6.9e-05,0.999931,6.9e-05
+5,post-quantum migration,checked,none,0,3,0,0.025683,0.974317,0.974317
+5,post-quantum migration,checked,none,0,3,1,0.004994,0.995006,0.004994
+5,post-quantum migration,checked,none,0,4,0,0.914243,0.085757,0.085757
+5,post-quantum migration,checked,none,0,4,1,0.539351,0.460649,0.539351
+5,post-quantum migration,checked,none,2,0,0,1.0,0.0,0.0
+5,post-quantum migration,checked,none,2,0,1,0.0,1.0,0.0
+5,post-quantum migration,checked,none,2,1,0,0.999996,4e-06,4e-06
+5,post-quantum migration,checked,none,2,1,1,0.0,1.0,0.0
+5,post-quantum migration,checked,none,2,2,0,0.999996,4e-06,4e-06
+5,post-quantum migration,checked,none,2,2,1,0.0,1.0,0.0
+5,post-quantum migration,checked,we,0,,0,0.995766,0.004234,0.004234
+5,post-quantum migration,checked,we,0,,1,0.0,1.0,0.0
+5,post-quantum migration,checked,we,0,0,0,0.780313,0.219687,0.219687
+5,post-quantum migration,checked,we,0,0,1,0.0,1.0,0.0
+5,post-quantum migration,checked,we,0,1,0,1e-06,0.999999,0.999999
+5,post-quantum migration,checked,we,0,1,1,1e-06,0.999999,1e-06
+5,post-quantum migration,checked,we,0,2,0,0.0,1.0,1.0
+5,post-quantum migration,checked,we,0,2,1,1e-06,0.999999,1e-06
+5,post-quantum migration,checked,we,0,3,0,0.0,1.0,1.0
+5,post-quantum migration,checked,we,0,3,1,0.030584,0.969416,0.030584
+5,post-quantum migration,checked,we,0,4,0,0.0,1.0,1.0
+5,post-quantum migration,checked,we,0,4,1,0.999799,0.000201,0.999799
+5,post-quantum migration,checked,we,2,0,0,1.0,0.0,0.0
+5,post-quantum migration,checked,we,2,0,1,0.0,1.0,0.0
+5,post-quantum migration,checked,we,2,1,0,1.0,0.0,0.0
+5,post-quantum migration,checked,we,2,1,1,0.0,1.0,0.0
+5,post-quantum migration,checked,we,2,2,0,1.0,0.0,0.0
+5,post-quantum migration,checked,we,2,2,1,0.0,1.0,0.0
+5,post-quantum migration,checked,rule,0,,0,0.996546,0.003454,0.003454
+5,post-quantum migration,checked,rule,0,,1,0.047521,0.952479,0.047521
+5,post-quantum migration,checked,rule,0,0,0,0.002629,0.997371,0.997371
+5,post-quantum migration,checked,rule,0,0,1,1e-06,0.999999,1e-06
+5,post-quantum migration,checked,rule,0,1,0,4e-06,0.999996,0.999996
+5,post-quantum migration,checked,rule,0,1,1,5e-06,0.999995,5e-06
+5,post-quantum migration,checked,rule,0,2,0,2e-06,0.999998,0.999998
+5,post-quantum migration,checked,rule,0,2,1,1.7e-05,0.999983,1.7e-05
+5,post-quantum migration,checked,rule,0,3,0,1e-06,0.999999,0.999999
+5,post-quantum migration,checked,rule,0,3,1,0.978764,0.021236,0.978764
+5,post-quantum migration,checked,rule,0,4,0,0.0,1.0,1.0
+5,post-quantum migration,checked,rule,0,4,1,1.0,0.0,1.0
+5,post-quantum migration,checked,rule,2,0,0,0.999996,4e-06,4e-06
+5,post-quantum migration,checked,rule,2,0,1,0.0,1.0,0.0
+5,post-quantum migration,checked,rule,2,1,0,0.999996,4e-06,4e-06
+5,post-quantum migration,checked,rule,2,1,1,0.0,1.0,0.0
+5,post-quantum migration,checked,rule,2,2,0,0.999996,4e-06,4e-06
+5,post-quantum migration,checked,rule,2,2,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,none,0,,0,1.0,0.0,0.0
+5,post-quantum migration,claimed,none,0,,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,none,0,0,0,0.999989,1.1e-05,1.1e-05
+5,post-quantum migration,claimed,none,0,0,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,none,0,1,0,0.999857,0.000143,0.000143
+5,post-quantum migration,claimed,none,0,1,1,1e-06,0.999999,1e-06
+5,post-quantum migration,claimed,none,0,2,0,0.999808,0.000192,0.000192
+5,post-quantum migration,claimed,none,0,2,1,2e-06,0.999998,2e-06
+5,post-quantum migration,claimed,none,0,3,0,0.999764,0.000236,0.000236
+5,post-quantum migration,claimed,none,0,3,1,2e-06,0.999998,2e-06
+5,post-quantum migration,claimed,none,0,4,0,0.999971,2.9e-05,2.9e-05
+5,post-quantum migration,claimed,none,0,4,1,1.1e-05,0.999989,1.1e-05
+5,post-quantum migration,claimed,none,2,2,0,2e-06,0.999998,0.999998
+5,post-quantum migration,claimed,none,2,2,1,0.999999,1e-06,0.999999
+5,post-quantum migration,claimed,none,2,3,0,1e-06,0.999999,0.999999
+5,post-quantum migration,claimed,none,2,3,1,1.0,0.0,1.0
+5,post-quantum migration,claimed,none,2,4,0,2e-05,0.99998,0.99998
+5,post-quantum migration,claimed,none,2,4,1,0.999999,1e-06,0.999999
+5,post-quantum migration,claimed,we,0,,0,0.999996,4e-06,4e-06
+5,post-quantum migration,claimed,we,0,,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,we,0,0,0,0.999415,0.000585,0.000585
+5,post-quantum migration,claimed,we,0,0,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,we,0,1,0,0.959583,0.040417,0.040417
+5,post-quantum migration,claimed,we,0,1,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,we,0,2,0,0.140991,0.859009,0.859009
+5,post-quantum migration,claimed,we,0,2,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,we,0,3,0,3.8e-05,0.999962,0.999962
+5,post-quantum migration,claimed,we,0,3,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,we,0,4,0,2e-06,0.999998,0.999998
+5,post-quantum migration,claimed,we,0,4,1,1e-06,0.999999,1e-06
+5,post-quantum migration,claimed,we,2,2,0,1e-06,0.999999,0.999999
+5,post-quantum migration,claimed,we,2,2,1,0.914669,0.085331,0.914669
+5,post-quantum migration,claimed,we,2,3,0,1e-06,0.999999,0.999999
+5,post-quantum migration,claimed,we,2,3,1,0.999846,0.000154,0.999846
+5,post-quantum migration,claimed,we,2,4,0,1e-06,0.999999,0.999999
+5,post-quantum migration,claimed,we,2,4,1,0.999998,2e-06,0.999998
+5,post-quantum migration,claimed,rule,0,,0,0.999998,2e-06,2e-06
+5,post-quantum migration,claimed,rule,0,,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,rule,0,0,0,0.999987,1.3e-05,1.3e-05
+5,post-quantum migration,claimed,rule,0,0,1,0.0,1.0,0.0
+5,post-quantum migration,claimed,rule,0,1,0,0.999914,8.6e-05,8.6e-05
+5,post-quantum migration,claimed,rule,0,1,1,1e-06,0.999999,1e-06
+5,post-quantum migration,claimed,rule,0,2,0,0.999449,0.000551,0.000551
+5,post-quantum migration,claimed,rule,0,2,1,1e-06,0.999999,1e-06
+5,post-quantum migration,claimed,rule,0,3,0,0.861412,0.138588,0.138588
+5,post-quantum migration,claimed,rule,0,3,1,4e-06,0.999996,4e-06
+5,post-quantum migration,claimed,rule,0,4,0,3e-06,0.999997,0.999997
+5,post-quantum migration,claimed,rule,0,4,1,1.0,0.0,1.0
+5,post-quantum migration,claimed,rule,2,2,0,3e-06,0.999997,0.999997
+5,post-quantum migration,claimed,rule,2,2,1,0.999992,8e-06,0.999992
+5,post-quantum migration,claimed,rule,2,3,0,4e-06,0.999996,0.999996
+5,post-quantum migration,claimed,rule,2,3,1,0.999991,9e-06,0.999991
+5,post-quantum migration,claimed,rule,2,4,0,0.0,1.0,1.0
+5,post-quantum migration,claimed,rule,2,4,1,1.0,0.0,1.0
+5,post-quantum migration,odd,none,0,,0,1.0,0.0,0.0
+5,post-quantum migration,odd,none,0,,1,0.0,1.0,0.0
+5,post-quantum migration,odd,none,0,0,0,0.99993,7e-05,7e-05
+5,post-quantum migration,odd,none,0,0,1,1e-06,0.999999,1e-06
+5,post-quantum migration,odd,none,0,1,0,0.999345,0.000655,0.000655
+5,post-quantum migration,odd,none,0,1,1,1e-06,0.999999,1e-06
+5,post-quantum migration,odd,none,0,2,0,0.999785,0.000215,0.000215
+5,post-quantum migration,odd,none,0,2,1,2e-06,0.999998,2e-06
+5,post-quantum migration,odd,none,0,3,0,0.999339,0.000661,0.000661
+5,post-quantum migration,odd,none,0,3,1,2e-06,0.999998,2e-06
+5,post-quantum migration,odd,none,0,4,0,0.999901,9.9e-05,9.9e-05
+5,post-quantum migration,odd,none,0,4,1,3e-06,0.999997,3e-06
+5,post-quantum migration,odd,none,2,2,0,6e-06,0.999994,0.999994
+5,post-quantum migration,odd,none,2,2,1,0.999952,4.8e-05,0.999952
+5,post-quantum migration,odd,none,2,3,0,4e-06,0.999996,0.999996
+5,post-quantum migration,odd,none,2,3,1,0.999995,5e-06,0.999995
+5,post-quantum migration,odd,none,2,4,0,3.4e-05,0.999965,0.999966
+5,post-quantum migration,odd,none,2,4,1,0.999996,4e-06,0.999996
+5,post-quantum migration,odd,we,0,,0,0.999999,1e-06,1e-06
+5,post-quantum migration,odd,we,0,,1,0.0,1.0,0.0
+5,post-quantum migration,odd,we,0,0,0,0.998814,0.001186,0.001186
+5,post-quantum migration,odd,we,0,0,1,0.0,1.0,0.0
+5,post-quantum migration,odd,we,0,1,0,0.993305,0.006695,0.006695
+5,post-quantum migration,odd,we,0,1,1,0.0,1.0,0.0
+5,post-quantum migration,odd,we,0,2,0,0.822332,0.177668,0.177668
+5,post-quantum migration,odd,we,0,2,1,0.0,1.0,0.0
+5,post-quantum migration,odd,we,0,3,0,0.003158,0.996842,0.996842
+5,post-quantum migration,odd,we,0,3,1,1e-06,0.999999,1e-06
+5,post-quantum migration,odd,we,0,4,0,0.002302,0.997698,0.997698
+5,post-quantum migration,odd,we,0,4,1,1.4e-05,0.999986,1.4e-05
+5,post-quantum migration,odd,we,2,2,0,4e-06,0.999996,0.999996
+5,post-quantum migration,odd,we,2,2,1,0.999975,2.5e-05,0.999975
+5,post-quantum migration,odd,we,2,3,0,1e-06,0.999999,0.999999
+5,post-quantum migration,odd,we,2,3,1,0.999995,5e-06,0.999995
+5,post-quantum migration,odd,we,2,4,0,1e-06,0.999999,0.999999
+5,post-quantum migration,odd,we,2,4,1,1.0,0.0,1.0
+5,post-quantum migration,odd,rule,0,,0,0.999992,8e-06,8e-06
+5,post-quantum migration,odd,rule,0,,1,0.0,1.0,0.0
+5,post-quantum migration,odd,rule,0,0,0,0.998938,0.001062,0.001062
+5,post-quantum migration,odd,rule,0,0,1,1e-06,0.999999,1e-06
+5,post-quantum migration,odd,rule,0,1,0,0.987149,0.012851,0.012851
+5,post-quantum migration,odd,rule,0,1,1,3e-06,0.999997,3e-06
+5,post-quantum migration,odd,rule,0,2,0,0.940541,0.059459,0.059459
+5,post-quantum migration,odd,rule,0,2,1,8e-06,0.999992,8e-06
+5,post-quantum migration,odd,rule,0,3,0,0.244141,0.755859,0.755859
+5,post-quantum migration,odd,rule,0,3,1,1.2e-05,0.999988,1.2e-05
+5,post-quantum migration,odd,rule,0,4,0,6e-06,0.999994,0.999994
+5,post-quantum migration,odd,rule,0,4,1,1.0,0.0,1.0
+5,post-quantum migration,odd,rule,2,2,0,2e-06,0.999998,0.999998
+5,post-quantum migration,odd,rule,2,2,1,0.999985,1.5e-05,0.999985
+5,post-quantum migration,odd,rule,2,3,0,2e-06,0.999998,0.999998
+5,post-quantum migration,odd,rule,2,3,1,0.999995,5e-06,0.999995
+5,post-quantum migration,odd,rule,2,4,0,1e-06,0.999998,0.999999
+5,post-quantum migration,odd,rule,2,4,1,1.0,0.0,1.0
+6,emergency access,checked,none,0,,0,0.0,1.0,1.0
+6,emergency access,checked,none,0,,1,0.0,1.0,0.0
+6,emergency access,checked,none,0,0,0,0.000215,0.999785,0.999785
+6,emergency access,checked,none,0,0,1,1.6e-05,0.999983,1.6e-05
+6,emergency access,checked,none,0,1,0,9e-06,0.999991,0.999991
+6,emergency access,checked,none,0,1,1,2.9e-05,0.999971,2.9e-05
+6,emergency access,checked,none,0,2,0,6e-06,0.999994,0.999994
+6,emergency access,checked,none,0,2,1,0.000429,0.999571,0.000429
+6,emergency access,checked,none,0,3,0,2e-06,0.999998,0.999998
+6,emergency access,checked,none,0,3,1,0.312539,0.687461,0.312539
+6,emergency access,checked,none,0,4,0,5e-06,0.999995,0.999995
+6,emergency access,checked,none,0,4,1,0.177233,0.822767,0.177233
+6,emergency access,checked,none,2,0,0,0.999999,1e-06,1e-06
+6,emergency access,checked,none,2,0,1,0.0,1.0,0.0
+6,emergency access,checked,none,2,1,0,0.999998,2e-06,2e-06
+6,emergency access,checked,none,2,1,1,0.0,1.0,0.0
+6,emergency access,checked,none,2,2,0,0.999998,2e-06,2e-06
+6,emergency access,checked,none,2,2,1,0.0,1.0,0.0
+6,emergency access,checked,we,0,,0,0.930326,0.069674,0.069674
+6,emergency access,checked,we,0,,1,0.0,1.0,0.0
+6,emergency access,checked,we,0,0,0,0.999112,0.000888,0.000888
+6,emergency access,checked,we,0,0,1,0.0,1.0,0.0
+6,emergency access,checked,we,0,1,0,0.0,1.0,1.0
+6,emergency access,checked,we,0,1,1,0.0,1.0,0.0
+6,emergency access,checked,we,0,2,0,0.0,1.0,1.0
+6,emergency access,checked,we,0,2,1,0.0,1.0,0.0
+6,emergency access,checked,we,0,3,0,0.0,1.0,1.0
+6,emergency access,checked,we,0,3,1,0.0,1.0,0.0
+6,emergency access,checked,we,0,4,0,0.0,1.0,1.0
+6,emergency access,checked,we,0,4,1,0.0,1.0,0.0
+6,emergency access,checked,we,2,0,0,1.0,0.0,0.0
+6,emergency access,checked,we,2,0,1,0.0,1.0,0.0
+6,emergency access,checked,we,2,1,0,1.0,0.0,0.0
+6,emergency access,checked,we,2,1,1,0.0,1.0,0.0
+6,emergency access,checked,we,2,2,0,1.0,0.0,0.0
+6,emergency access,checked,we,2,2,1,0.0,1.0,0.0
+6,emergency access,checked,rule,0,,0,0.999863,0.000137,0.000137
+6,emergency access,checked,rule,0,,1,3e-06,0.999997,3e-06
+6,emergency access,checked,rule,0,0,0,0.184385,0.815615,0.815615
+6,emergency access,checked,rule,0,0,1,1e-06,0.999998,1e-06
+6,emergency access,checked,rule,0,1,0,3e-06,0.999997,0.999997
+6,emergency access,checked,rule,0,1,1,1e-06,0.999999,1e-06
+6,emergency access,checked,rule,0,2,0,0.0,1.0,1.0
+6,emergency access,checked,rule,0,2,1,8e-06,0.999992,8e-06
+6,emergency access,checked,rule,0,3,0,2e-06,0.999998,0.999998
+6,emergency access,checked,rule,0,3,1,0.999746,0.000254,0.999746
+6,emergency access,checked,rule,0,4,0,0.0,1.0,1.0
+6,emergency access,checked,rule,0,4,1,1.0,0.0,1.0
+6,emergency access,checked,rule,2,0,0,1.0,0.0,0.0
+6,emergency access,checked,rule,2,0,1,0.0,1.0,0.0
+6,emergency access,checked,rule,2,1,0,0.999997,3e-06,3e-06
+6,emergency access,checked,rule,2,1,1,0.0,1.0,0.0
+6,emergency access,checked,rule,2,2,0,0.999996,4e-06,4e-06
+6,emergency access,checked,rule,2,2,1,0.0,1.0,0.0
+6,emergency access,claimed,none,0,,0,0.999832,0.000168,0.000168
+6,emergency access,claimed,none,0,,1,0.0,1.0,0.0
+6,emergency access,claimed,none,0,0,0,0.963036,0.036964,0.036964
+6,emergency access,claimed,none,0,0,1,1e-06,0.999999,1e-06
+6,emergency access,claimed,none,0,1,0,0.00294,0.99706,0.99706
+6,emergency access,claimed,none,0,1,1,0.0,1.0,0.0
+6,emergency access,claimed,none,0,2,0,2e-06,0.999998,0.999998
+6,emergency access,claimed,none,0,2,1,1e-06,0.999999,1e-06
+6,emergency access,claimed,none,0,3,0,1e-06,0.999999,0.999999
+6,emergency access,claimed,none,0,3,1,2e-06,0.999998,2e-06
+6,emergency access,claimed,none,0,4,0,3e-06,0.999997,0.999997
+6,emergency access,claimed,none,0,4,1,2.8e-05,0.999972,2.8e-05
+6,emergency access,claimed,none,2,2,0,0.0,1.0,1.0
+6,emergency access,claimed,none,2,2,1,1.0,0.0,1.0
+6,emergency access,claimed,none,2,3,0,0.0,1.0,1.0
+6,emergency access,claimed,none,2,3,1,1.0,0.0,1.0
+6,emergency access,claimed,none,2,4,0,0.0,1.0,1.0
+6,emergency access,claimed,none,2,4,1,1.0,0.0,1.0
+6,emergency access,claimed,we,0,,0,0.999997,3e-06,3e-06
+6,emergency access,claimed,we,0,,1,0.0,1.0,0.0
+6,emergency access,claimed,we,0,0,0,0.999839,0.000161,0.000161
+6,emergency access,claimed,we,0,0,1,0.0,1.0,0.0
+6,emergency access,claimed,we,0,1,0,0.984281,0.015719,0.015719
+6,emergency access,claimed,we,0,1,1,0.0,1.0,0.0
+6,emergency access,claimed,we,0,2,0,0.336751,0.663249,0.663249
+6,emergency access,claimed,we,0,2,1,0.0,1.0,0.0
+6,emergency access,claimed,we,0,3,0,1e-06,0.999999,0.999999
+6,emergency access,claimed,we,0,3,1,0.0,1.0,0.0
+6,emergency access,claimed,we,0,4,0,0.0,1.0,1.0
+6,emergency access,claimed,we,0,4,1,0.0,1.0,0.0
+6,emergency access,claimed,we,2,2,0,0.0,1.0,1.0
+6,emergency access,claimed,we,2,2,1,0.999981,1.9e-05,0.999981
+6,emergency access,claimed,we,2,3,0,0.0,1.0,1.0
+6,emergency access,claimed,we,2,3,1,0.999984,1.6e-05,0.999984
+6,emergency access,claimed,we,2,4,0,0.0,1.0,1.0
+6,emergency access,claimed,we,2,4,1,0.999999,1e-06,0.999999
+6,emergency access,claimed,rule,0,,0,1.0,0.0,0.0
+6,emergency access,claimed,rule,0,,1,0.0,1.0,0.0
+6,emergency access,claimed,rule,0,0,0,0.999999,1e-06,1e-06
+6,emergency access,claimed,rule,0,0,1,1e-06,0.999999,1e-06
+6,emergency access,claimed,rule,0,1,0,0.999998,2e-06,2e-06
+6,emergency access,claimed,rule,0,1,1,1e-06,0.999999,1e-06
+6,emergency access,claimed,rule,0,2,0,0.999957,4.3e-05,4.3e-05
+6,emergency access,claimed,rule,0,2,1,1e-06,0.999999,1e-06
+6,emergency access,claimed,rule,0,3,0,0.999894,0.000106,0.000106
+6,emergency access,claimed,rule,0,3,1,1e-06,0.999999,1e-06
+6,emergency access,claimed,rule,0,4,0,1e-06,0.999999,0.999999
+6,emergency access,claimed,rule,0,4,1,1.0,0.0,1.0
+6,emergency access,claimed,rule,2,2,0,0.0,1.0,1.0
+6,emergency access,claimed,rule,2,2,1,0.999999,1e-06,0.999999
+6,emergency access,claimed,rule,2,3,0,0.0,1.0,1.0
+6,emergency access,claimed,rule,2,3,1,1.0,0.0,1.0
+6,emergency access,claimed,rule,2,4,0,0.0,1.0,1.0
+6,emergency access,claimed,rule,2,4,1,1.0,0.0,1.0
+6,emergency access,odd,none,0,,0,0.999999,1e-06,1e-06
+6,emergency access,odd,none,0,,1,0.0,1.0,0.0
+6,emergency access,odd,none,0,0,0,0.94708,0.05292,0.05292
+6,emergency access,odd,none,0,0,1,3e-06,0.999997,3e-06
+6,emergency access,odd,none,0,1,0,0.001381,0.998619,0.998619
+6,emergency access,odd,none,0,1,1,4e-06,0.999996,4e-06
+6,emergency access,odd,none,0,2,0,2e-06,0.999998,0.999998
+6,emergency access,odd,none,0,2,1,4e-06,0.999996,4e-06
+6,emergency access,odd,none,0,3,0,1.8e-05,0.999982,0.999982
+6,emergency access,odd,none,0,3,1,5e-06,0.999995,5e-06
+6,emergency access,odd,none,0,4,0,6.2e-05,0.999938,0.999938
+6,emergency access,odd,none,0,4,1,6.5e-05,0.999935,6.5e-05
+6,emergency access,odd,none,2,2,0,0.0,1.0,1.0
+6,emergency access,odd,none,2,2,1,1.0,0.0,1.0
+6,emergency access,odd,none,2,3,0,0.0,1.0,1.0
+6,emergency access,odd,none,2,3,1,1.0,0.0,1.0
+6,emergency access,odd,none,2,4,0,0.0,1.0,1.0
+6,emergency access,odd,none,2,4,1,1.0,0.0,1.0
+6,emergency access,odd,we,0,,0,1.0,0.0,0.0
+6,emergency access,odd,we,0,,1,0.0,1.0,0.0
+6,emergency access,odd,we,0,0,0,0.999982,1.8e-05,1.8e-05
+6,emergency access,odd,we,0,0,1,0.0,1.0,0.0
+6,emergency access,odd,we,0,1,0,0.999106,0.000894,0.000894
+6,emergency access,odd,we,0,1,1,0.0,1.0,0.0
+6,emergency access,odd,we,0,2,0,0.988694,0.011306,0.011306
+6,emergency access,odd,we,0,2,1,0.0,1.0,0.0
+6,emergency access,odd,we,0,3,0,0.03531,0.96469,0.96469
+6,emergency access,odd,we,0,3,1,0.0,1.0,0.0
+6,emergency access,odd,we,0,4,0,9e-06,0.999991,0.999991
+6,emergency access,odd,we,0,4,1,0.0,1.0,0.0
+6,emergency access,odd,we,2,2,0,0.0,1.0,1.0
+6,emergency access,odd,we,2,2,1,0.999993,7e-06,0.999993
+6,emergency access,odd,we,2,3,0,0.0,1.0,1.0
+6,emergency access,odd,we,2,3,1,0.999999,1e-06,0.999999
+6,emergency access,odd,we,2,4,0,0.0,1.0,1.0
+6,emergency access,odd,we,2,4,1,1.0,0.0,1.0
+6,emergency access,odd,rule,0,,0,1.0,0.0,0.0
+6,emergency access,odd,rule,0,,1,0.0,1.0,0.0
+6,emergency access,odd,rule,0,0,0,0.999996,4e-06,4e-06
+6,emergency access,odd,rule,0,0,1,3e-06,0.999997,3e-06
+6,emergency access,odd,rule,0,1,0,0.999946,5.4e-05,5.4e-05
+6,emergency access,odd,rule,0,1,1,4e-06,0.999996,4e-06
+6,emergency access,odd,rule,0,2,0,0.999705,0.000295,0.000295
+6,emergency access,odd,rule,0,2,1,2e-06,0.999998,2e-06
+6,emergency access,odd,rule,0,3,0,0.999144,0.000856,0.000856
+6,emergency access,odd,rule,0,3,1,7e-06,0.999993,7e-06
+6,emergency access,odd,rule,0,4,0,2e-06,0.999998,0.999998
+6,emergency access,odd,rule,0,4,1,1.0,0.0,1.0
+6,emergency access,odd,rule,2,2,0,0.0,1.0,1.0
+6,emergency access,odd,rule,2,2,1,1.0,0.0,1.0
+6,emergency access,odd,rule,2,3,0,0.0,1.0,1.0
+6,emergency access,odd,rule,2,3,1,1.0,0.0,1.0
+6,emergency access,odd,rule,2,4,0,0.0,1.0,1.0
+6,emergency access,odd,rule,2,4,1,1.0,0.0,1.0
+7,education,checked,none,0,,0,0.0,1.0,1.0
+7,education,checked,none,0,,1,1e-06,0.999999,1e-06
+7,education,checked,none,0,0,0,5e-06,0.999995,0.999995
+7,education,checked,none,0,0,1,0.072811,0.927189,0.072811
+7,education,checked,none,0,1,0,4e-06,0.999996,0.999996
+7,education,checked,none,0,1,1,0.038012,0.961988,0.038012
+7,education,checked,none,0,2,0,2e-06,0.999998,0.999998
+7,education,checked,none,0,2,1,0.95854,0.04146,0.95854
+7,education,checked,none,0,3,0,1e-06,0.999999,0.999999
+7,education,checked,none,0,3,1,0.995016,0.004984,0.995016
+7,education,checked,none,0,4,0,2e-06,0.999997,0.999998
+7,education,checked,none,0,4,1,0.999789,0.000211,0.999789
+7,education,checked,none,2,0,0,0.999978,2.2e-05,2.2e-05
+7,education,checked,none,2,0,1,5e-06,0.999995,5e-06
+7,education,checked,none,2,1,0,0.999956,4.4e-05,4.4e-05
+7,education,checked,none,2,1,1,1e-06,0.999999,1e-06
+7,education,checked,none,2,2,0,0.999888,0.000112,0.000112
+7,education,checked,none,2,2,1,4e-06,0.999995,4e-06
+7,education,checked,we,0,,0,0.994921,0.005079,0.005079
+7,education,checked,we,0,,1,0.0,1.0,0.0
+7,education,checked,we,0,0,0,6e-06,0.999994,0.999994
+7,education,checked,we,0,0,1,0.0,1.0,0.0
+7,education,checked,we,0,1,0,0.0,1.0,1.0
+7,education,checked,we,0,1,1,0.0,1.0,0.0
+7,education,checked,we,0,2,0,0.0,1.0,1.0
+7,education,checked,we,0,2,1,0.0,1.0,0.0
+7,education,checked,we,0,3,0,0.0,1.0,1.0
+7,education,checked,we,0,3,1,0.002293,0.997707,0.002293
+7,education,checked,we,0,4,0,0.0,1.0,1.0
+7,education,checked,we,0,4,1,0.999055,0.000945,0.999055
+7,education,checked,we,2,0,0,1.0,0.0,0.0
+7,education,checked,we,2,0,1,0.0,1.0,0.0
+7,education,checked,we,2,1,0,1.0,0.0,0.0
+7,education,checked,we,2,1,1,0.0,1.0,0.0
+7,education,checked,we,2,2,0,1.0,0.0,0.0
+7,education,checked,we,2,2,1,0.0,1.0,0.0
+7,education,checked,rule,0,,0,0.478566,0.521434,0.521434
+7,education,checked,rule,0,,1,3.6e-05,0.999964,3.6e-05
+7,education,checked,rule,0,0,0,0.0,1.0,1.0
+7,education,checked,rule,0,0,1,2e-06,0.999998,2e-06
+7,education,checked,rule,0,1,0,1e-06,0.999999,0.999999
+7,education,checked,rule,0,1,1,0.024867,0.975133,0.024867
+7,education,checked,rule,0,2,0,1e-06,0.999999,0.999999
+7,education,checked,rule,0,2,1,0.999826,0.000174,0.999826
+7,education,checked,rule,0,3,0,1e-06,0.999999,0.999999
+7,education,checked,rule,0,3,1,0.999995,5e-06,0.999995
+7,education,checked,rule,0,4,0,0.0,1.0,1.0
+7,education,checked,rule,0,4,1,1.0,0.0,1.0
+7,education,checked,rule,2,0,0,0.999995,5e-06,5e-06
+7,education,checked,rule,2,0,1,0.0,1.0,0.0
+7,education,checked,rule,2,1,0,0.999992,8e-06,8e-06
+7,education,checked,rule,2,1,1,0.0,1.0,0.0
+7,education,checked,rule,2,2,0,0.999994,6e-06,6e-06
+7,education,checked,rule,2,2,1,0.0,1.0,0.0
+7,education,claimed,none,0,,0,0.999986,1.4e-05,1.4e-05
+7,education,claimed,none,0,,1,0.0,1.0,0.0
+7,education,claimed,none,0,0,0,0.001304,0.998696,0.998696
+7,education,claimed,none,0,0,1,1e-06,0.999999,1e-06
+7,education,claimed,none,0,1,0,2e-06,0.999998,0.999998
+7,education,claimed,none,0,1,1,3e-06,0.999997,3e-06
+7,education,claimed,none,0,2,0,2e-06,0.999998,0.999998
+7,education,claimed,none,0,2,1,1.1e-05,0.999989,1.1e-05
+7,education,claimed,none,0,3,0,1e-06,0.999999,0.999999
+7,education,claimed,none,0,3,1,2.8e-05,0.999972,2.8e-05
+7,education,claimed,none,0,4,0,0.0,1.0,1.0
+7,education,claimed,none,0,4,1,0.938905,0.061095,0.938905
+7,education,claimed,none,2,2,0,0.0,1.0,1.0
+7,education,claimed,none,2,2,1,1.0,0.0,1.0
+7,education,claimed,none,2,3,0,0.0,1.0,1.0
+7,education,claimed,none,2,3,1,1.0,0.0,1.0
+7,education,claimed,none,2,4,0,0.0,1.0,1.0
+7,education,claimed,none,2,4,1,1.0,0.0,1.0
+7,education,claimed,we,0,,0,0.999886,0.000114,0.000114
+7,education,claimed,we,0,,1,0.0,1.0,0.0
+7,education,claimed,we,0,0,0,0.015744,0.984256,0.984256
+7,education,claimed,we,0,0,1,0.0,1.0,0.0
+7,education,claimed,we,0,1,0,1e-06,0.999999,0.999999
+7,education,claimed,we,0,1,1,0.0,1.0,0.0
+7,education,claimed,we,0,2,0,1e-06,0.999999,0.999999
+7,education,claimed,we,0,2,1,1e-06,0.999999,1e-06
+7,education,claimed,we,0,3,0,1e-06,0.999999,0.999999
+7,education,claimed,we,0,3,1,1e-06,0.999999,1e-06
+7,education,claimed,we,0,4,0,1e-06,0.999999,0.999999
+7,education,claimed,we,0,4,1,0.004773,0.995227,0.004773
+7,education,claimed,we,2,2,0,1e-06,0.999999,0.999999
+7,education,claimed,we,2,2,1,0.999835,0.000165,0.999835
+7,education,claimed,we,2,3,0,0.0,1.0,1.0
+7,education,claimed,we,2,3,1,0.99999,1e-05,0.99999
+7,education,claimed,we,2,4,0,0.0,1.0,1.0
+7,education,claimed,we,2,4,1,0.999999,1e-06,0.999999
+7,education,claimed,rule,0,,0,0.999999,1e-06,1e-06
+7,education,claimed,rule,0,,1,0.0,1.0,0.0
+7,education,claimed,rule,0,0,0,0.99992,8e-05,8e-05
+7,education,claimed,rule,0,0,1,1e-06,0.999999,1e-06
+7,education,claimed,rule,0,1,0,0.999694,0.000306,0.000306
+7,education,claimed,rule,0,1,1,2e-06,0.999998,2e-06
+7,education,claimed,rule,0,2,0,0.994403,0.005597,0.005597
+7,education,claimed,rule,0,2,1,5e-06,0.999995,5e-06
+7,education,claimed,rule,0,3,0,0.002679,0.997321,0.997321
+7,education,claimed,rule,0,3,1,4.6e-05,0.999954,4.6e-05
+7,education,claimed,rule,0,4,0,1e-06,0.999999,0.999999
+7,education,claimed,rule,0,4,1,1.0,0.0,1.0
+7,education,claimed,rule,2,2,0,0.0,1.0,1.0
+7,education,claimed,rule,2,2,1,0.999999,1e-06,0.999999
+7,education,claimed,rule,2,3,0,0.0,1.0,1.0
+7,education,claimed,rule,2,3,1,1.0,0.0,1.0
+7,education,claimed,rule,2,4,0,0.0,1.0,1.0
+7,education,claimed,rule,2,4,1,1.0,0.0,1.0
+7,education,odd,none,0,,0,0.999995,5e-06,5e-06
+7,education,odd,none,0,,1,0.0,1.0,0.0
+7,education,odd,none,0,0,0,3e-06,0.999997,0.999997
+7,education,odd,none,0,0,1,1.3e-05,0.999987,1.3e-05
+7,education,odd,none,0,1,0,4e-06,0.999996,0.999996
+7,education,odd,none,0,1,1,1e-05,0.99999,1e-05
+7,education,odd,none,0,2,0,1e-06,0.999999,0.999999
+7,education,odd,none,0,2,1,5.1e-05,0.999949,5.1e-05
+7,education,odd,none,0,3,0,1e-06,0.999999,0.999999
+7,education,odd,none,0,3,1,0.000109,0.999891,0.000109
+7,education,odd,none,0,4,0,1e-06,0.999999,0.999999
+7,education,odd,none,0,4,1,0.952541,0.047459,0.952541
+7,education,odd,none,2,2,0,0.0,1.0,1.0
+7,education,odd,none,2,2,1,1.0,0.0,1.0
+7,education,odd,none,2,3,0,0.0,1.0,1.0
+7,education,odd,none,2,3,1,1.0,0.0,1.0
+7,education,odd,none,2,4,0,0.0,1.0,1.0
+7,education,odd,none,2,4,1,1.0,0.0,1.0
+7,education,odd,we,0,,0,0.999994,6e-06,6e-06
+7,education,odd,we,0,,1,0.0,1.0,0.0
+7,education,odd,we,0,0,0,1e-06,0.999999,0.999999
+7,education,odd,we,0,0,1,0.0,1.0,0.0
+7,education,odd,we,0,1,0,0.0,1.0,1.0
+7,education,odd,we,0,1,1,0.0,1.0,0.0
+7,education,odd,we,0,2,0,0.0,1.0,1.0
+7,education,odd,we,0,2,1,1e-06,0.999999,1e-06
+7,education,odd,we,0,3,0,0.0,1.0,1.0
+7,education,odd,we,0,3,1,1.9e-05,0.999981,1.9e-05
+7,education,odd,we,0,4,0,0.0,1.0,1.0
+7,education,odd,we,0,4,1,0.99978,0.00022,0.99978
+7,education,odd,we,2,2,0,0.0,1.0,1.0
+7,education,odd,we,2,2,1,0.999999,1e-06,0.999999
+7,education,odd,we,2,3,0,0.0,1.0,1.0
+7,education,odd,we,2,3,1,1.0,0.0,1.0
+7,education,odd,we,2,4,0,0.0,0.999999,1.0
+7,education,odd,we,2,4,1,1.0,0.0,1.0
+7,education,odd,rule,0,,0,0.999995,5e-06,5e-06
+7,education,odd,rule,0,,1,8e-06,0.999992,8e-06
+7,education,odd,rule,0,0,0,0.999286,0.000714,0.000714
+7,education,odd,rule,0,0,1,2e-06,0.999998,2e-06
+7,education,odd,rule,0,1,0,0.00406,0.99594,0.99594
+7,education,odd,rule,0,1,1,3.4e-05,0.999966,3.4e-05
+7,education,odd,rule,0,2,0,2.5e-05,0.999975,0.999975
+7,education,odd,rule,0,2,1,0.000141,0.999859,0.000141
+7,education,odd,rule,0,3,0,1.2e-05,0.999988,0.999988
+7,education,odd,rule,0,3,1,0.999718,0.000282,0.999718
+7,education,odd,rule,0,4,0,1e-06,0.999999,0.999999
+7,education,odd,rule,0,4,1,1.0,0.0,1.0
+7,education,odd,rule,2,2,0,0.0,1.0,1.0
+7,education,odd,rule,2,2,1,1.0,0.0,1.0
+7,education,odd,rule,2,3,0,0.0,1.0,1.0
+7,education,odd,rule,2,3,1,1.0,0.0,1.0
+7,education,odd,rule,2,4,0,0.0,1.0,1.0
+7,education,odd,rule,2,4,1,1.0,0.0,1.0

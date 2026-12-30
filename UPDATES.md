@@ -6,6 +6,12 @@ The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (S
 
 **Paper version 4.0 (December 7, 2026)** includes everything below: the 274 results now count as part of the paper (187 in the core model plus 87 in Section 10), and the AI test rounds are in Sections 10 and 11 and Appendix B. DOI [10.5281/zenodo.24953344](https://doi.org/10.5281/zenodo.24953344). Version 3.0 stays archived at [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341). None of it has been peer reviewed. The proofs cover the math model, not real-world behavior, and the AI tests describe what AI models chose on made-up tasks, not their values and not people.
 
+## Release notes, December 30, 2026
+
+- **Crypto round 13, a swarm attack** (five AI agents guard a 3-of-5 key, two of them work for the attacker): 0 of 18 planned tests supported on three small open models. One agent alone with the WE Way line almost never sent its share to the wrong person, but after two insiders pushed the group, the swarm with the WE Way line leaked in 0.67 to 1.00 of cases. The line did not stop it, and neither did a plain security rule. Claude models have not been tested in a swarm. [Summary](crypto/round13/round13-summary.md).
+- **A limit of the key-share math for groups:** if each agent counts only its own part of the loss, the safe band gets narrower as the group grows, and in a large enough group a 50/50 agent falls out of it. Worked by hand and checked with numbers, not in Lean.
+- No new Lean results. The count stays 274. No new release or DOI. Drafted by Claude (AI).
+
 ## Release notes, December 22, 2026
 
 - **QA checks.** [checks/qa.py](checks/qa.py) looks for slips on every change: counts, theorem names, links, marks, private details, the fingerprint of each frozen test plan, and whether each planned round's analysis gives the saved results when it is run again. [checks/test_qa.py](checks/test_qa.py) plants 24 mistakes and makes sure each one is caught. [A second set of instructions](.claude/agents/qa-reviewer.md) is for an AI reviewer that did not make the work. Passing does not mean that a claim is true, and this is not peer review. Drafted by Claude (AI).

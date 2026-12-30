@@ -4,7 +4,7 @@ except that the v4 and v5 analyses it re-runs need numpy.
 
   python3 checks/qa.py                     check this repository
   python3 checks/qa.py --no-rerun          the same, without re-running the AI-test analyses
-  python3 checks/qa.py --only round12      the same, re-running only that round (round2 ... round12, v4, v5)
+  python3 checks/qa.py --only round12      the same, re-running only that round (round2 ... round13, v4, v5)
   python3 checks/qa.py --site DIR          check a checkout of the gh-pages branch against this repository
   python3 checks/qa.py --draft FILE...     check drafts (.md .txt .html .docx .pdf) before they go out
   --private FILE                           also search for the patterns in FILE, one regular expression per line
@@ -185,7 +185,10 @@ def check_ai_tests(do_rerun, only=None):
                 add("FAIL", "ai-tests", rel(d), "no frozen plan (PREREGISTRATION.md)")
             continue
         text = res.read_text()
-        m = re.search(r"PREREGISTRATION\.md SHA-256: ([0-9a-f]{64})", text)
+        # Round 13's results file has no plan fingerprint (its script was frozen without that line), so its summary carries it.
+        summ = d / f"round{n}-summary.md"
+        m = re.search(r"PREREGISTRATION\.md SHA-256: ([0-9a-f]{64})", text) or (n == 13 and summ.exists() and
+            re.search(r"PREREGISTRATION\.md, SHA-256 ([0-9a-f]{64})", summ.read_text()))
         if not m or m.group(1) != sha(plan):
             add("FAIL", "ai-tests", rel(plan), "the plan is not the one whose fingerprint is in the results file")
         plans += 1
@@ -196,6 +199,16 @@ def check_ai_tests(do_rerun, only=None):
         tags = re.findall(r"^## (\S+)\s*$", text, re.M) if n >= 8 else []
         if do_rerun:
             jobs.append((d, f"analyze_r{n}.py", tags, [res.name]))
+        if n == 13:   # its verdicts are in tables: "x of 18" must match them wherever round 13 is reported
+            total = "%d of %d" % (len(re.findall(r"\| supported \|$", text, re.M)), len(re.findall(r"\| (?:supported|\*\*failed\*\*) \|$", text, re.M)))
+            lines = [("crypto/README.md", x) for x in re.findall(r"^\| 13 \|.*$", readme, re.M)]
+            lines += [("UPDATES.md", x) for x in re.findall(r"^- \*\*Crypto round 13\b.*$", updates, re.M)]
+            lines += [("SOUNDNESS.md", x) for x in (ROOT / "SOUNDNESS.md").read_text().splitlines() if "round13-summary" in x]
+            lines.append((rel(d / "round13-summary.md"), (d / "round13-summary.md").read_text()))
+            for page, body in lines:
+                for s in re.findall(r"\b\d+ of 18\b", body):
+                    if s != total:
+                        add("FAIL", "ai-tests", page, f"round 13: says {s}; the verdict tables give {total}")
         # "Haiku passed 33 of 42 (19 of 21 ...)" in the README row, the summary and UPDATES.md, against the verdict lines.
         if n >= 9:
             blocks = re.split(r"^## (\S+)\s*$", text, flags=re.M)

@@ -69,6 +69,7 @@ All of these are proved. Files are in [lean/](lean/) unless marked. "None needed
 | WE spreads on a network of AI players as in Theorem 18 | tested; **not shown on any of ten models** | paper Appendix B.4, Test 5 |
 | AI key holders share with checked partners and refuse others | tested in eleven rounds of key sharing, rounds 2 to 11 planned in advance; every failed test is listed | [crypto](crypto/README.md), paper Sections 10.2 and 11 |
 | AI key holders sign a request that may be fake only when the theorem says to | tested in round 12, planned in advance, on Claude Haiku 5.5 only so far; 33 of 42 planned tests passed; every failed test is listed | [round 12](crypto/round12/round12-summary.md) |
+| A swarm of AI key holders keeps the key safe when two of five are insiders | tested in round 13, planned in advance, on three small open models; **failed on all three** (0 of 18 planned tests supported) | [round 13](crypto/round13/round13-summary.md) |
 | Raising α fails to help in about one in four random 2×2 games | tested on 20,000 random games; the script is not in this repository | paper Section 9 |
 | WE on a ring and on a wrapped grid under copying | tested by simulation; the script is not in this repository | paper Section 7 |
 | People choose by a WE weight, and joint outcomes peak near α = 1/2 | **open**; the study is planned, not run | paper Section 9 |
