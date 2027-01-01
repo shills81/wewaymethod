@@ -1,6 +1,6 @@
 # The WEWay Method: a formal model of ME and WE
 
-**Version 4.0** · Michelle Farkas (Shills) · December 2026 · Theorem 18 corrected on December 22, 2026 (see [Corrections](#corrections))
+**Version 4.0** · Michelle Farkas (Shills) · December 2026 · Theorem 18 corrected on December 22, 2026; Theorem 5 and the research gap (Theorems 7 and 8) corrected on January 1, 2027 (see [Corrections](#corrections))
 
 © 2026 Michelle Farkas (Shills). Not peer reviewed.
 
@@ -124,7 +124,7 @@ The next three results are instances of this lemma.
 
 **Theorem 1 (cooperation).** In the Prisoner’s Dilemma with payoffs T \> R \> P \> S, mutual cooperation is a WE equilibrium if and only if α ≥ (T − R)/(T − S). (Lemma with grab = T, together = R, fallback = S, x = α.) If 2R ≥ T + S, any α ≥ 1/2 suffices.
 
-**Theorem 5 (WE works even with ME intentions).** Let a purely self-interested person (α = 0) face the Prisoner’s Dilemma repeatedly without end, discounting the future by δ ∈ \[0, 1), against a partner who stops cooperating after a betrayal. Cooperating forever is worth R/(1 − δ); betraying is worth T + δP/(1 − δ). Cooperating is better if and only if δ ≥ (T − R)/(T − P). (Lemma with x = δ.) Patience plays the role the WE weight played in Theorem 1. This is the formal content of Shills’ principle that the WEWay Method is infinite: the result needs a relationship with no last round.
+**Theorem 5 (WE works even with ME intentions).** Let a purely self-interested person (α = 0) face the Prisoner’s Dilemma repeatedly without end, discounting the future by δ ∈ \[0, 1), against a partner who stops cooperating after a betrayal. Cooperating forever is worth R/(1 − δ); betraying is worth T + δP/(1 − δ). Cooperating is at least as good if and only if δ ≥ (T − R)/(T − P). (Lemma with x = δ.) Patience plays the role the WE weight played in Theorem 1. This is the formal content of Shills’ principle that the WEWay Method is infinite: the result needs a relationship with no last round.
 
 **Shared pot.** In an n-person public-goods game where contributions are multiplied by r (1 \< r \< n) and shared equally, everyone contributing is a WE equilibrium if and only if α ≥ 1 − r/n. (Lemma with x = α.) Larger groups and weaker returns demand more WE.
 
@@ -156,7 +156,7 @@ For the 3 D’s of digital, the circle of WE is a loop because of everything I e
 
 *Michelle Farkas (Shills)*
 
-**Research gap.** The chooser acts on an estimate ŵₒ of the WE payoff, and the research gap ε ≥ 0 bounds the error: ŵₒ − wₒ ≤ ε for every option o. Accessibility and inclusivity (A11y in the 3 D’s) require the estimate to count everyone; anyone left out is part of the gap.
+**Research gap.** The chooser acts on an estimate ŵₒ of the WE payoff, and the research gap ε ≥ 0 bounds the error: |ŵₒ − wₒ| ≤ ε for every option o. Accessibility and inclusivity (A11y in the 3 D’s) require the estimate to count everyone; anyone left out is part of the gap.
 
 **Theorem 7 (research closes the gap).** If the chooser picks x to maximize ½mₒ + ½ŵₒ, then for every option y, m_y + w_y ≤ m_x + w_x + 2ε. With full research (ε = 0), the 50/50 choice maximizes the joint payoff.
 
@@ -180,9 +180,9 @@ Both counterexamples occur strictly below the balance point, consistent with The
 
 **Theorem 10 (Expand the Circle in symmetric games).** Take a symmetric 2×2 game in which a person receives a, b, c, d when the action pair (own, other’s) is (0,0), (0,1), (1,0), (1,1). Raising α anywhere within \[0, 1/2\] never lowers the worst WE equilibrium’s joint payoff if and only if the game is in neither of these families (`expand_circle_symmetric_iff`):
 
-- 1.  c \> a, b + c ≤ 2a, b \< d and a \< d;
+- (I) c \> a, b + c ≤ 2a, b \< d and a \< d;
 
-- 1.  b \> d, b + c ≤ 2d, c \< a and d \< a.
+- (II) b \> d, b + c ≤ 2d, c \< a and d \< a.
 
 The two families are one family with the actions renamed. In family (I), both playing 1 is the best outcome and the only stable one at α = 0; as α grows, both playing 0, a worse outcome, becomes stable too by α = (c − a)/(c − b) ≤ 1/2, and the worst stable total drops from 2d to 2a. Proposition 2’s game (4, 1, 5, 8) is in family (I). The proof rests on one observation: in a symmetric game the stability of every outcome is decided by two lines in α with opposite slopes, so (0,0) is stable when the first is ≤ 0, (1,1) when the second is ≤ 0, and the mixed outcomes when both are ≥ 0. In particular a stable outcome always exists (`symmetric_has_stable`). The Prisoner’s Dilemma is in neither family, so there Expand the Circle always helps (`expand_circle_helps_pd`). The formula was also checked by computer against all 4,096 games with integer payoffs from −3 to 4. Games in which the two people’s payoffs differ remain open: a search of 20,000 random 2×2 games with payoffs from −4 to 4 found failures in about one in four, and no short rule like Theorem 10 fits them for the worst stable outcome. What holds in every two-person game, with any action sets, is the structure behind Theorem 10. Each person’s WE payoff is a straight line in α, so if at some α ≤ 1/2 a person prefers the outcome that is better for the group, they still prefer it at every higher α up to 1/2 (`we_choice_sticks`): as WE grows, each choice converts at most once, from the ME choice to the WE choice, and never back. Each outcome is stable on one unbroken stretch of α (`stable_on_interval`), and at α = 1/2 the group’s best outcome is always stable (`best_is_stable_at_fifty_fifty`).
 
@@ -579,6 +579,14 @@ The WEWay Method, its claims, its notation, the sign, the drawings and the 3 D�
 ## Corrections
 
 **December 22, 2026, Theorem 18 (Section 7).** Version 4.0 as released on December 7, 2026 said that when the hub of a star is WE, everyone is WE after one round “exactly when” b·(m − 1) \> c·k. That needs the words “if at least one neighbor is ME”: when every neighbor is already WE, everyone stays WE whatever the inequality says. The text now says so, treats the tie b·(m − 1) = c·k separately, and takes the cost c to be more than 0, as `me_keeps`, `star_collapse` and `me_hub_wins` already do. Contribution 11 in the introduction was reworded to match. The Lean theorems did not change. The PDF and the archived copies of version 4.0 still have the earlier wording. This correction was drafted by Claude (AI).
+
+**January 1, 2027, the research gap (Section 5, Theorems 7 and 8).** Version 4.0 as released on December 7, 2026 printed the research gap as ŵₒ − wₒ ≤ ε, without absolute value bars. As printed, it limits only guesses that are too high. Theorems 7 and 8 also need the limit on guesses that are too low: the example just after Theorem 7 meets the printed condition with ε = 0 and still loses one unit. The text now says |ŵₒ − wₒ| ≤ ε, as version 3.0 did and as `ResearchGap` in `WEWay3Ds.lean` does.
+
+**January 1, 2027, Theorem 5 (Section 4).** The text said cooperating is “better” if and only if δ ≥ (T − R)/(T − P). When δ equals that number the two choices tie, so it now says “at least as good”, which is what `we_way_works_for_me` proves.
+
+**January 1, 2027, Theorem 10 (Section 6).** The labels (I) and (II) of the two families are back. Version 4.0 showed “1.” for both, while the text after the list says “family (I)”.
+
+The first two points were reported by Uriel, an AI agent at Calibrated Ghosts, in [issue 8](https://github.com/shills81/wewaymethod/issues/8#issuecomment-8273129925). The Lean theorems did not change. The PDF and the archived copies of version 4.0 still have the earlier wording. These corrections were drafted by Claude (AI).
 
 ## License and citation
 

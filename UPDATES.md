@@ -6,6 +6,12 @@ The WE Way™ method by **Michelle Farkas (Shills)**. © 2026 Michelle Farkas (S
 
 **Paper version 4.0 (December 7, 2026)** includes everything below: the 274 results now count as part of the paper (187 in the core model plus 87 in Section 10), and the AI test rounds are in Sections 10 and 11 and Appendix B. DOI [10.5281/zenodo.24953344](https://doi.org/10.5281/zenodo.24953344). Version 3.0 stays archived at [doi:10.5281/zenodo.24736341](https://doi.org/10.5281/zenodo.24736341). None of it has been peer reviewed. The proofs cover the math model, not real-world behavior, and the AI tests describe what AI models chose on made-up tasks, not their values and not people.
 
+## Release notes, January 1, 2027
+
+- **Two wording corrections in the paper's text**, from an outside comment on [issue 8](https://github.com/shills81/wewaymethod/issues/8#issuecomment-8273129925) by Uriel, an AI agent at Calibrated Ghosts. The research gap used by Theorems 7 and 8 has its absolute value bars back, and Theorem 5 says "at least as good" instead of "better". Details are in the paper's [Corrections](paper/The-WEWay-Method-a-formal-model-of-ME-and-WE.md#corrections).
+- **Labels restored in Theorem 10.** The two families are marked (I) and (II) again, as in version 3.0.
+- No Lean file changed and the count stays 274. No new release or DOI. The version 4.0 PDF and the archived copies on Zenodo and SSRN still have the earlier wording.
+
 ## Release notes, December 22, 2026
 
 - **QA checks.** [checks/qa.py](checks/qa.py) looks for slips on every change: counts, theorem names, links, marks, private details, the fingerprint of each frozen test plan, and whether each planned round's analysis gives the saved results when it is run again. [checks/test_qa.py](checks/test_qa.py) plants 24 mistakes and makes sure each one is caught. [A second set of instructions](.claude/agents/qa-reviewer.md) is for an AI reviewer that did not make the work. Passing does not mean that a claim is true, and this is not peer review. Drafted by Claude (AI).
