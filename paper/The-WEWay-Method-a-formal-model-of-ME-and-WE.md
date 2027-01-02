@@ -582,7 +582,7 @@ The WEWay Method, its claims, its notation, the sign, the drawings and the 3 D�
 
 **January 1, 2027, the research gap (Section 5, Theorems 7 and 8).** Version 4.0 as released on December 7, 2026 printed the research gap as ŵₒ − wₒ ≤ ε, without absolute value bars. As printed, it limits only guesses that are too high. Theorems 7 and 8 also need the limit on guesses that are too low: the example just after Theorem 7 meets the printed condition with ε = 0 and still loses one unit. The text now says |ŵₒ − wₒ| ≤ ε, as version 3.0 did and as `ResearchGap` in `WEWay3Ds.lean` does.
 
-**January 1, 2027, Theorem 5 (Section 4).** The text said cooperating is “better” if and only if δ ≥ (T − R)/(T − P). When δ equals that number the two choices tie, so it now says “at least as good”, which is what `we_way_works_for_me` proves.
+**January 1, 2027, Theorem 5 (Section 4).** The text said cooperating is “better” if and only if δ ≥ (T − R)/(T − P). When δ equals that number the two choices tie, so it now says “at least as good”, which is what `we_way_works_for_me` proves. Earlier versions, including 3.0, have the same wording.
 
 **January 1, 2027, Theorem 10 (Section 6).** The labels (I) and (II) of the two families are back. Version 4.0 showed “1.” for both, while the text after the list says “family (I)”.
 
