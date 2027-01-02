@@ -8,7 +8,7 @@ Nov 29, 2026 · @Shills
 
 ## Bottom line
 
-**The central claim (Shills): only the 50/50 split between ME and WE works.** Too much ME or too much WE both break it. This is Theorem 6 (`only_fifty_fifty`), the result the rest of this document builds toward. Machine-verified in Lean 4 on 2026-11-29, using only Lean's standard axioms. It is one of 15 verified theorems in WEWayMethod.lean. The paper's fifteen Lean files hold 187 verified theorems and lemmas, none unproven (see Section 8 of the paper for the full list). With the four crypto key-holder files (44 more, not part of the paper), the total across all the work is 231.
+**The central claim (Shills): only the 50/50 split between ME and WE works.** Too much ME or too much WE both break it. This is Theorem 6 (`only_fifty_fifty`), the result the rest of this document builds toward. Machine-verified in Lean 4 on 2026-11-29, using only Lean's standard axioms. It is one of 15 verified theorems in WEWayMethod.lean. The paper's fifteen Lean files hold 187 verified theorems and lemmas, none unproven (see Section 8 of the paper for the full list). With the 87 in the six crypto files (Section 10 of the paper), the total is 274.
 
 The heart of the WEWay Method, putting the other person's needs at least level with your own, can be written as one precise number: a **WE weight** α between 0 and 1 that says how much each person counts everyone else's good next to their own. "WE > ME™" means α is at least 1/2.
 
@@ -245,7 +245,7 @@ Shills' rule says reaching WE changes the ME. In the model, each time the pair a
 
 The ME also does not lose anything by converting: at WE each person gets R, which is more than the P they get when both play ME. So in this model the ME's own interest is served by WE, which is the WEWay Method's central promise written as an inequality, R > P. The open question for the swarm is the other direction: starting below the threshold, how much Offer before Ask (Theorem 3) does it take to push a pair through the door?
 
-**Theorem 5 (The WE Way™ works even with ME intentions).** Take a purely selfish person, α = 0, in a relationship that repeats. They value the future by a factor δ each round (their patience). Betraying gives T once, then the other person stops cooperating. Cooperating forever beats betraying exactly when:
+**Theorem 5 (The WE Way™ works even with ME intentions).** Take a purely selfish person, α = 0, in a relationship that repeats. They value the future by a factor δ each round (their patience). Betraying gives T once, then the other person stops cooperating. Cooperating forever is at least as good as betraying exactly when:
 
 ```math
 \delta \;\ge\; \frac{T-R}{T-P}
@@ -253,7 +253,7 @@ The ME also does not lose anything by converting: at WE each person gets R, whic
 
 This is the same shape as Theorem 1, with patience δ standing where the WE weight α stood. So someone who cares only about ME still does best by acting WE, as long as the relationship lasts long enough for them to value it. The proof is in the Lean file as `we_way_works_for_me`.
 
-Shills' principle that **the WEWay Method is infinite** is exactly the assumption this theorem uses: the relationship has no last round. Grabbing can only win in a game with a known final round, and an infinite WE never reaches one.
+Shills' principle that **the WEWay Method is infinite** is exactly the assumption this theorem uses: the relationship has no last round. With no last round, a person who is patient enough (δ at or above the bar) never does better by grabbing. Below the bar, grabbing can still win.
 
 ## What is not math yet
 
